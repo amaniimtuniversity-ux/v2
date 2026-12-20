@@ -1,0 +1,55 @@
+UNSEEN REALITY — EPISODE 72 — CREDITS AND LICENSES
+"Voyager 1: One Light-Day From Home"
+
+IMAGES (real spacecraft data and real hardware photographs; no artist's
+impressions are used as hero plates)
+-------------------------------------------------------------------------------
+paleblue  "Pale Blue Dot", Voyager 1, 14 Feb 1990 — PIA23645
+          NASA/JPL-Caltech — Public domain — cropped and graded to bring Earth
+          and the scattered-light band into frame; no pixels added or removed
+launch    Titan IIIE/Centaur carrying Voyager 1, 5 Sep 1977
+          NASA — Public domain
+cleanroom Voyager in SAEF II, Kennedy Space Center clean room
+          NASA — Public domain (source is a low-resolution archival frame,
+          used once, in a montage, at reduced size)
+golden    "The Sounds of Earth" Golden Record cover, GPN-2000-001978
+          NASA/JPL — Public domain
+golden2   Voyager Golden Record on display, Udvar-Hazy Center
+          Daderot — Public domain
+grs       Jupiter's Great Red Spot, Voyager 1 — NASA — Public domain
+jupiter   Jupiter, Voyager 1 — NASA/Caltech-JPL — Public domain
+io        Io, Voyager 2 image processed by Justin Cowart — Public domain
+saturn    Saturn's rings, close-up, Voyager 1 — NASA — Public domain
+rtg       Voyager RTG close-up — NASA/JPL — Public domain
+canberra  Canberra Deep Space Communication Complex (DSS-43 site)
+          Ryan Wick — CC BY 2.0 — cropped, graded
+helio     Voyager programme and heliosphere chart, PIA22835 (2018)
+          NASA/JPL-Caltech — Public domain (diagram, used as a chart, not as a
+          photograph of a real scene)
+
+All plates cropped, colour-graded, vignetted and lettered by the Unseen Reality
+plate pipeline. Nothing was composited or invented.
+
+MUSIC
+-----
+"Snowdrop", "Fretless", "Crypto", "Decline" — Kevin MacLeod (incompetech.com)
+CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+Edited into one continuous bed with dynamic ducking under the narration.
+
+NARRATION
+---------
+Synthetic voice (Hinglish), generated for this channel.
+
+FACTS
+-----
+NASA/JPL Voyager mission pages, JPL instrument-status updates, and the 18 Nov
+2026 one-light-day coverage. Full list in ep72_fact_check_and_sources.txt.
+
+ATTRIBUTION BLOCK FOR THE DESCRIPTION
+-------------------------------------
+Images: NASA/JPL-Caltech (Pale Blue Dot, PIA23645); NASA (Titan IIIE launch,
+Jupiter, Great Red Spot, Saturn rings, Voyager clean room); NASA/JPL (Golden
+Record cover, RTG); Daderot (public domain); Justin Cowart (public domain);
+Ryan Wick (CC BY 2.0); NASA/JPL-Caltech heliosphere chart (PIA22835).
+Music: Kevin MacLeod — incompetech.com (CC BY 4.0).
+Mission data: NASA/JPL-Caltech.

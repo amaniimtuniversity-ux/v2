@@ -1,0 +1,104 @@
+UNSEEN REALITY — EPISODE 72
+COMPLETION RECORD
+"Voyager 1: One Light-Day From Home"
+Closed 2026-12-20. Ninth episode under publish-then-delete (delivered locally).
+
+====================================================================
+1. DELIVERED
+====================================================================
+MASTER
+  ep72_voyager.mp4
+  1920x1080 · 30 fps · 632.30 s (10 min 32 s) · 37,136,566 B (35.4 MiB)
+  ~470 kb/s average · H.264 High @ 4.1 + AAC 128k 48 kHz stereo, faststart
+  Integrated loudness -17.0 LUFS
+
+SHORTS (1080x1920)
+  ep72_short1.mp4  24.90 s  1.7 MB  the launch        (S02)
+  ep72_short2.mp4  28.45 s  1.3 MB  Pale Blue Dot     (S04)
+  ep72_short3.mp4  37.09 s  2.5 MB  the power problem (S06)
+
+THUMBNAIL
+  ep72_thumbnail.jpg 1280x720 — Voyager 1's own Jupiter (Great Red Spot
+  region) on the right; "VOYAGER 1 · 18 NOV 2026 / ONE LIGHT-DAY /
+  FROM HOME / 25.9 billion km. The reply takes two days. / 49 YEARS OUT".
+
+TEXT
+  ep72_youtube_upload_kit.txt · ep72_shorts_reels_kit.txt
+  ep72_fact_check_and_sources.txt · ep72_CREDITS_AND_LICENSES.txt
+  ep72_duplicate_check.txt · ep72_production_notes/
+  NARRATION_HINGLISH_voice00.txt · ur_studio/ep72_spec.json
+
+====================================================================
+2. STRUCTURE (14 chapters, 42 shots, 12 plates)
+====================================================================
+  0:00  opener, EPISODE 72
+  0:11  athaarah November, do hazaar chhabbis          (hook)
+  0:42  light-day: doori, waqt nahi
+  1:19  interlude: ek din, ek signal, ek antenna
+  2:23  paanch September 1977: launch                  <- Short 1
+  2:49  Jupiter, Io, aur Saturn ne rasta badla
+  3:27  Pale Blue Dot                                  <- Short 2
+  3:56  interlude: ek bindi
+  5:00  termination shock aur heliopause
+  5:36  teen RTG: chaar sau sattar watt                <- Short 3
+  6:14  Golden Record
+  6:49  interlude: pachpan zubanein
+  7:52  ek hazaar tees tak signal
+  8:27  ek machine, pachaas saal
+  8:54  interlude: paanch saal ka design
+  9:58  end card
+
+====================================================================
+3. EDITORIAL NOTES
+====================================================================
+- Topic choice: the slate is empty, so EP72 was picked by the assistant on
+  the standing "next" instruction. Gaganyaan G1 was the obvious December
+  2026 hook, but EP63 already covered Gaganyaan, so the peg became Voyager
+  1's one-light-day crossing (18 Nov 2026) — no prior coverage, real NASA
+  data, and a subject the channel has never used.
+- The narration says explicitly that the milestone changed nothing on the
+  spacecraft ("Sirf hamaare paimane badle") and quotes the JPL position
+  that power supports a signal into the early 2030s — no doom framing.
+- Numbers that were easy to get wrong and were checked twice: 25.9 billion
+  km = 173 AU (not 75 arab km — the first draft of S01 had this wrong and
+  was fixed before recording); 61,000 km/h; 470 W at launch, ~210 W now;
+  160 bit/s; 23 W transmitter; CRS off 25 Feb 2025; LECP off 17 Apr 2026.
+- Pale Blue Dot plate: the full PIA23645 frame is mostly empty sky, so the
+  plate is a crop centred on Earth and the scattered-light band. Nothing
+  was added; the dot is the original pixel.
+
+====================================================================
+4. QC PERFORMED
+====================================================================
+- Plate contact sheet (12 plates) reviewed before assembly.
+- Master spot-check sheet at 13 timestamps — captions, stat cards, plates.
+- Shorts frame sheet at 3 s and 14 s of each clip — 1080x1920 confirmed.
+- ffprobe on all four files; loudness measured with ebur128.
+- Duplicate scan: 0 caption hits against 1,319 prior captions; 0 shared
+  plate basenames.
+
+====================================================================
+5. PUBLISH — LOCAL DELIVERY
+====================================================================
+Delivered inside the workspace, not uploaded: the sandbox has no GitHub
+credentials (.git/config and token files are excluded from snapshots), and
+the user asked for the video to stay in the workspace. EP71 files remain
+here as well: ep71_europa.mp4, ep71_short1/2/3.mp4, ep71_thumbnail.jpg.
+
+Space note: the workspace holds two masters and six shorts. Shorts were
+re-encoded at crf 31/32 to stay well inside the snapshot budget; the two
+masters are at full delivered quality (52.4 MB and 35.4 MB). If a third
+master is added, older MP4s should be downloaded and removed first.
+
+Repo: the EP72 text material is committed locally in /home/user/ur_repo and
+pushes in one command when credentials are restored.
+
+====================================================================
+6. SLATE STATUS
+====================================================================
+Empty again. Candidates considered and parked for the next pick:
+  1. BepiColombo at Mercury — orbit insertion 21 Nov 2026, two spacecraft
+     separated in December 2026, science from April 2027. Strong, timely,
+     good real imagery.
+  2. Roman Space Telescope first images (December 2026).
+  3. Gaganyaan G1 — blocked by EP63; only viable as a launch-day episode.

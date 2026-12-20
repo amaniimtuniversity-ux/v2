@@ -1,0 +1,32 @@
+UNSEEN REALITY — EPISODE 72 — DUPLICATE CHECK
+Run 2026-12-20, before render. Compared with all 29 archived specs
+(ep37…ep71): 1,319 previously used captions and their plate references.
+
+1) TOPIC
+   "Voyager" appears in exactly one prior spec: EP50 (Saturn's Hexagon), where
+   Voyager 1/2 are named only as the spacecraft that photographed the hexagon in
+   1980–81. No episode has been made about Voyager itself, the Grand Tour,
+   interstellar space, the Golden Record or the Pale Blue Dot. CLEAR.
+
+2) CAPTIONS
+   Exact and substring scan of all 42 EP72 captions against 1,319 prior captions:
+   0 hits. No rewriting needed.
+   Deliberate wording choices to keep it that way: the series already uses
+   date-card openings, so EP72's opener is anchored to "Athaarah November, do
+   hazaar chhabbis" — a date no earlier episode uses.
+
+3) PLATES
+   12 unique plates / 42 shots:
+     paleblue 7 · helio 5 · gold 5 · gold2 4 · rtg 3 · canberra 3 · launch 1 ·
+     cleanroom 2 · jupiter 1 · grs 1 · io 1 · saturn 1
+   No filename shared with any prior spec (checked by basename). The Jupiter,
+   Saturn and Io imagery is from the Voyager encounters; EP50 used Saturn's
+   polar hexagon image specifically, which is a different frame, and EP71's
+   Jupiter image was JWST NIRCam — different instrument, different picture.
+
+4) STRUCTURE
+   Same 14-chapter / 42-shot series shape, four narration-free interludes, one
+   closing question. Not a template repeat of EP71: the interludes here are
+   single-image holds (dot, beam) rather than object montages.
+
+RESULT: CLEAR TO RENDER.

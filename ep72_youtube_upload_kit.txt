@@ -1,0 +1,108 @@
+UNSEEN REALITY — EPISODE 72
+YOUTUBE UPLOAD KIT
+File: ep72_voyager.mp4  (1080p30, 10:32)
+Thumbnail: ep72_thumbnail.jpg
+
+====================================================================
+1. TITLE
+====================================================================
+Voyager 1: One Light-Day From Home
+
+====================================================================
+2. DESCRIPTION
+====================================================================
+At 10:16 UTC on 18 November 2026, Voyager 1 became the first object made
+by humans to be one light-day from Earth. Not one light-year — one day.
+25.9 billion km, 173 times the distance from Earth to the Sun, after 49
+years, 2 months and 11 days of flying.
+
+Which means something simple and strange: a radio command sent now
+arrives tomorrow. The answer comes the day after. The spacecraft is
+answering on a transmitter that radiates about 23 watts — roughly a
+refrigerator light bulb — and the data reaches Earth at about 160 bits
+per second. Only the 70-metre dish at Canberra can even send commands.
+
+This is the story of how a spacecraft built to last five years is still
+talking after fifty: the Titan IIIE launch in September 1977, the
+Grand Tour that ended early because of Titan, the volcanoes of Io, and
+the 14 February 1990 afternoon when Carl Sagan asked the team to turn
+the cameras around one last time — the Pale Blue Dot.
+
+Then the part nobody planned: crossing the termination shock in 2004
+and the heliopause on 25 August 2012, becoming the first machine in
+interstellar space. And now the arithmetic that will end it, four watts
+at a time. Two of ten instruments are still on. In September 2026
+engineers pulled off the "Big Bang" — swapping three power-hungry
+devices for cheaper ones — and in October the spacecraft went quiet for
+two days before coming back on its own.
+
+And riding along: a 12-inch gold-plated copper record with greetings in
+55 languages, 90 minutes of music, 115 images, and a uranium-238 clock
+on the cover that will keep time for millions of years.
+
+Chapters / timestamps (master runs 10:32):
+00:00 Opening
+00:11 Athaarah November, do hazaar chhabbis
+00:42 Light-day: doori, waqt nahi
+01:19 Ek din. Ek signal. Ek antenna
+02:23 Paanch September 1977: launch
+02:49 Jupiter, Io, aur Saturn ne rasta badla
+03:27 Pale Blue Dot
+03:56 Ek bindi
+05:00 Termination shock aur heliopause
+05:36 Teen RTG: chaar sau sattar watt
+06:14 Golden Record
+06:49 Pachpan zubanein
+07:52 Ek hazaar tees tak signal
+08:27 Ek machine, pachaas saal
+08:54 Paanch saal ka design
+10:32 End card
+
+Sources: NASA/JPL Voyager mission pages, JPL instrument-status updates, and
+the 18 November 2026 one-light-day coverage.
+Image credits in the pinned comment and EP72_CREDITS_AND_LICENSES.txt.
+Music: Kevin MacLeod (incompetech.com) — CC BY 4.0.
+
+Sawaal: agar aapko Voyager ke saath ek hi cheez bhejni ho — sangeet,
+tasveer, ya insaan ki awaaz — aap kya bhejte? Comments mein likhiye.
+
+#Voyager #Voyager1 #NASA #InterstellarSpace #PaleBlueDot #GoldenRecord
+#Hinglish #unseenreality #scienceinhindi
+
+====================================================================
+3. TAGS
+====================================================================
+Voyager 1, Voyager one light day, one light day, interstellar space,
+heliopause, Pale Blue Dot, Carl Sagan, Golden Record, Voyager Golden
+Record, Jupiter Great Red Spot, Io volcano, Titan IIIE, RTG plutonium,
+Deep Space Network, Canberra DSS-43, Voyager 2, 1977, NASA, science in
+hindi, unseen reality
+
+====================================================================
+4. PINNED COMMENT (credits)
+====================================================================
+Images: Pale Blue Dot, PIA23645 (NASA/JPL-Caltech, public domain); Titan
+IIIE/Centaur launch of Voyager 1 (NASA, public domain); Voyager in the
+SAEF II clean room (NASA, public domain); Golden Record cover
+(NASA/JPL, public domain); Golden Record at Udvar-Hazy (Daderot, public
+domain); Jupiter and the Great Red Spot, Saturn's rings (NASA, public
+domain); Io processed by Justin Cowart (public domain); Voyager RTG
+(NASA/JPL, public domain); Canberra Deep Space Communication Complex
+(Ryan Wick, CC BY 2.0); Voyager/heliosphere chart PIA22835
+(NASA/JPL-Caltech). Music: Kevin MacLeod (CC BY 4.0).
+Full list: EP72_CREDITS_AND_LICENSES.txt
+
+====================================================================
+5. END SCREEN / CARDS
+====================================================================
+- End screen: link EP71 (Europa Clipper) and EP53 (Sputnik) — the two ends
+  of the same arc: first object in orbit, first object a light-day out.
+- Card at 02:23 to the launch chapter (the 1977 hardware).
+- Playlist: "Space Missions".
+
+====================================================================
+6. UPLOAD SETTINGS
+====================================================================
+Category: Science & Technology. Language: Hindi. Captions: manual (Hinglish
+script in ep72_production_notes). Visibility: public, not made for kids.
+Thumbnail 1280x720: ep72_thumbnail.jpg

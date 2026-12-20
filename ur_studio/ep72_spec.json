@@ -1,0 +1,538 @@
+{
+ "ep": 72,
+ "title": "Voyager 1: One Light-Day From Home",
+ "tagline": "18 November 2026 \u2014 aur uske aage",
+ "cta": "Ek hi cheez bhejni ho \u2014 sangeet, tasveer, ya insaan ki awaaz? Comments mein likhiye.",
+ "outro_sub": "Sources and image credits: description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep72",
+ "music": "/home/user/.cache/ep72/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 34.0,
+ "gap": 5.5,
+ "out": "/home/user/ep72_voyager.mp4",
+ "short_prefix": "/home/user/ep72_short",
+ "short_chapters": [
+  "S02",
+  "S04",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/home/user/.cache/ep72/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/paleblue.jpg",
+     "caption": "Athaarah November, do hazaar chhabbis.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "18 Nov 2026",
+      "10:16 UTC"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/helio.jpg",
+     "caption": "Ek din ki roshni ka faasla.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "25.9 billion km",
+      "= 173 AU"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/golden.jpg",
+     "caption": "Aur saath mein: duniya ka sangeet.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "115",
+      "tasveerein, ek disc par"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/home/user/.cache/ep72/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/paleblue.jpg",
+     "caption": "Light-day: doori, waqt nahi.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "24 h",
+      "signal, one way"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/canberra.jpg",
+     "caption": "Sabse bade antennas hi sun sakte hain.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "160 bit/s",
+      "data rate"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/helio.jpg",
+     "caption": "Command kal, jawab parso.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "audio": "/home/user/.cache/ep72/audio/X1.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/helio.jpg",
+     "caption": "Ek din.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/paleblue.jpg",
+     "caption": "Ek signal.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/canberra.jpg",
+     "caption": "Ek antenna.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep72/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/launch.jpg",
+     "caption": "Paanch September, unnees sau sattahtar.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "5 Sep 1977",
+      "launch"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/cleanroom.jpg",
+     "caption": "Voyager Two solah din pehle gayi thi.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/jupiter.jpg",
+     "caption": "Design: paanch saal. Chal rahi hai pachaas.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/home/user/.cache/ep72/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/grs.jpg",
+     "caption": "March 1979: Jupiter ka Great Red Spot.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "5 Mar 1979",
+      "closest approach"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/io.jpg",
+     "caption": "Io par pehli baar jaalti hui volcano.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "pehli",
+      "active volcanism"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/saturn.jpg",
+     "caption": "November 1980: Saturn. Titan ne rasta badla.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "12 Nov 1980",
+      "Saturn flyby"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep72/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/paleblue.jpg",
+     "caption": "Chaudah February, unnees sau nabbe.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/paleblue.jpg",
+     "caption": "Duniya: ek pixel ka baraah percent.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "0.12",
+      "pixel"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/golden2.jpg",
+     "caption": "Cameras band. Woh aakhri tasveer thi.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "audio": "/home/user/.cache/ep72/audio/X2.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/paleblue.jpg",
+     "caption": "Ek bindi.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/paleblue.jpg",
+     "caption": "Roshni ki ek patti.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/golden2.jpg",
+     "caption": "Aur uske baad, chup.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep72/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/helio.jpg",
+     "caption": "Do hazaar chaar: termination shock.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Dec 2004",
+      "94 AU"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/helio.jpg",
+     "caption": "Pachchees August 2012: heliopause.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "25 Aug 2012",
+      "121 AU"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/rtg.jpg",
+     "caption": "Plasma wave ne suna: density badal gayi.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep72/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/rtg.jpg",
+     "caption": "Teen RTG: chaar sau sattar watt, launch par.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "470 W",
+      "-4 W / year"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/rtg.jpg",
+     "caption": "Aaj sirf do instrument: MAG aur PWS.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2 of 10",
+      "instrument on"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/canberra.jpg",
+     "caption": "October: do din ka silence.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/home/user/.cache/ep72/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/golden.jpg",
+     "caption": "Golden Record: sonay ki copper disc.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "12 inch",
+      "gold-plated copper"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/golden2.jpg",
+     "caption": "Pachpan zubanein, nabbe minute sangeet.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "55",
+      "zubanein"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/golden.jpg",
+     "caption": "Cover par uranium-238: ek kabhi na khatam hone wali ghadi.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "audio": "/home/user/.cache/ep72/audio/X3.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/golden2.jpg",
+     "caption": "Pachpan zubanein.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/golden.jpg",
+     "caption": "Nabbe minute sangeet.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/helio.jpg",
+     "caption": "Aur ek naqsha: pulsars.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/home/user/.cache/ep72/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/helio.jpg",
+     "caption": "Ek hazaar tees ke shuru tak signal. Uske baad chup.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2030s",
+      "expected end of link"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/paleblue.jpg",
+     "caption": "Voyager Two: do hazaar paintees mein.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/helio.jpg",
+     "caption": "Isse Voyager par kuch nahi badla.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/home/user/.cache/ep72/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/paleblue.jpg",
+     "caption": "Ek machine. Pachaas saal.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/golden2.jpg",
+     "caption": "Ek plate, duniya ka sangeet.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/helio.jpg",
+     "caption": "Aur ek chhoti si neeli bindi.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "audio": "/home/user/.cache/ep72/audio/X4.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/cleanroom.jpg",
+     "caption": "Paanch saal ka design.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/canberra.jpg",
+     "caption": "Pachaas saal ki seva.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep72/plate/paleblue.jpg",
+     "caption": "Ek din ki roshni.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+UNSEEN REALITY — EPISODE 72 — FACT CHECK AND SOURCES
+Title: "Voyager 1: One Light-Day From Home"
+Peg: 18 November 2026, 10:16:07 UTC — Voyager 1 became the first human-made
+object one light-day from Earth.
+Checked 2026-12-20 (live clock verified against network time before recording).
+
+CLAIM BY CLAIM
+--------------
+1. Crossing time 10:16:07 UTC on 18 Nov 2026, announced by JPL; distance
+   25.9 billion km (16.1 billion mi), 173.14 AU. Light takes 24 hours one way.
+   It took 49 years, 2 months, 11 days from launch. — NASA/JPL; Spaceflight Now;
+   EarthSky; NASA "Where are Voyager 1 and 2 now?".
+2. Voyager 1 launched 5 September 1977 on a Titan IIIE/Centaur from Cape
+   Canaveral; Voyager 2 launched 20 August 1977, 16 days earlier. Voyager 1 was
+   given the faster trajectory and overtook Voyager 2. — NASA.
+3. Jupiter closest approach 5 March 1979 at ~349,000 km; discovered active
+   volcanism on Io (the Pele plume) — the first active volcanism found beyond
+   Earth — and found Jupiter's rings. — NASA/JPL Voyager mission pages.
+4. Saturn flyby 12 November 1980. The Titan flyby required a trajectory change
+   that threw Voyager 1 out of the ecliptic, ending its planetary tour; Uranus
+   and Neptune were left to Voyager 2. — NASA.
+5. Pale Blue Dot: taken 14 February 1990 from about 6 billion km (~40 AU), at
+   Carl Sagan's request, with Earth occupying about 0.12 pixel. The cameras were
+   switched off afterwards (14 Feb 1990) to save power. — NASA/JPL.
+6. Termination shock crossed December 2004 at ~94 AU. Heliopause crossed
+   25 August 2012 at ~121 AU — first spacecraft in interstellar space. The
+   plasma wave instrument's density measurements confirmed the crossing. — NASA.
+7. Power: three MHW-RTGs, ~470 W at launch, output falls ~4 W per year; roughly
+   210 W today. Cosmic Ray Subsystem switched off 25 Feb 2025; Low-Energy
+   Charged Particle instrument switched off 17 Apr 2026. Two instruments remain
+   on: magnetometer (MAG) and Plasma Wave Subsystem (PWS). — JPL, 5 Mar 2025 and
+   Apr 2026 instrument status.
+8. September 2026 "Big Bang" operation: three power-hungry devices (two primary
+   heaters and the digital tape recorder) replaced with lower-power substitutes.
+   Without it another instrument might have gone off as early as summer 2027.
+   — JPL via Spaceflight Now, 18 Nov 2026.
+9. 18–19 October 2026: two scheduled DSN passes with no signal; contact resumed
+   20 Oct 2026, fault protection had switched to backup thrusters. — JPL update
+   via Spaceflight Now.
+10. Power is expected to allow at least one instrument to operate into the early
+    2030s. Voyager 2 reaches one light-day from Earth in November 2035 and can
+    never catch Voyager 1 (different speeds and directions). — NASA/JPL.
+11. Speeds: ~61,000 km/h relative to the Sun today (Voyager 1 gained this after
+    the 1980 Saturn flyby). Data rate from Voyager 1 today is on the order of
+    160 bit/s; the transmitter radiates ~23 W; the high-gain antenna is 3.7 m;
+    only DSS-43 (70 m, Canberra) can command the Voyagers. — NASA/JPL.
+12. Golden Record: 12-inch gold-plated copper disc; 115 images encoded in analog
+    form; greetings in 55 languages; 90 minutes of music; natural sounds of
+    Earth; the aluminium cover carries an electroplated ultra-pure uranium-238
+    sample so a finder could date it from the decay; the cover has a pulsar map
+    giving Earth's location. — NASA/JPL.
+
+THINGS THIS EPISODE DELIBERATELY DOES NOT SAY
+---------------------------------------------
+- That Voyager "left the solar system". It crossed the heliopause and is in
+  interstellar space; the Oort cloud is still far ahead (~300 years to reach it,
+  tens of thousands of years to cross).
+- That the spacecraft is "lost" or "dying" this year. Power is the limit, and the
+  team expects a signal into the early 2030s.
+- That the Golden Record was meant as a message to aliens in any practical
+  sense; it is a statement about who sent it, and it will outlast everything else.
+
+SOURCES
+-------
+- NASA/JPL, "Where Are Voyager 1 and Voyager 2 Now?" —
+  https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/
+- Spaceflight Now, "NASA's Voyager 1 is one light-day from Earth", 18 Nov 2026 —
+  https://spaceflightnow.com/2026/11/18/nasas-voyager-1-is-one-light-day-from-earth/
+- EarthSky, "Voyager 1 reaches 1 light-day from Earth" —
+  https://earthsky.org/space/voyager-1-1-light-day-from-earth-november-17-18-2026/
+- NASA Science, "NASA Turns Off 2 Voyager Science Instruments to Extend Mission",
+  5 Mar 2025 —
+  https://science.nasa.gov/blogs/voyager/2025/03/05/nasa-turns-off-2-voyager-science-instruments-to-extend-mission/
+- NASA/JPL Voyager mission overview (launch, flybys, Golden Record) —
+  https://science.nasa.gov/mission/voyager/
+- Wikipedia, Voyager 1 (instrument off-dates and 2026 timeline), used only as an
+  index to the JPL entries, which are the primary source.
