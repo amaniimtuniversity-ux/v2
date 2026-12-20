@@ -1,0 +1,112 @@
+UNSEEN REALITY — EPISODE 71
+YOUTUBE UPLOAD KIT
+File: ep71_europa.mp4  (1080p30, 10:33)
+Thumbnail: ep71_thumbnail.jpg
+
+====================================================================
+1. TITLE
+====================================================================
+Europa Clipper: The Last Goodbye to Earth
+
+====================================================================
+2. DESCRIPTION
+====================================================================
+On 3 December 2026 a spacecraft the size of a basketball court passed
+3,228 km above the Atlantic, west of Africa, and let Earth's gravity
+throw it towards Jupiter. It was the last time Europa Clipper will see
+our planet.
+
+Clipper launched on 14 October 2024 on a Falcon Heavy — the largest
+spacecraft NASA has ever sent to another planet, about 6,000 kg, with
+solar arrays 30 metres across. It carries only enough propellant for
+about half its mass, so it borrows speed instead: Mars in March 2025
+(884 km, braking), Earth in December 2026 (a slingshot), Jupiter orbit
+insertion in April 2030 after a Ganymede flyby, and the first Europa
+flyby in March 2031. Forty-nine flybys in all, from 25 km up to 2,700 km.
+
+Why not simply orbit Europa? Because Jupiter's radiation belt would
+kill a spacecraft parked there within weeks. So Clipper dives, looks,
+and leaves — again and again.
+
+The target: an ice shell 15-25 km thick, and beneath it an ocean
+60-150 km deep holding more than twice the water of all Earth's
+oceans. Galileo felt that ocean's fingerprint in 1996, as an induced
+magnetic field. Hubble reported possible water-vapour plumes between
+2013 and 2017; JWST looked in 2022, found no plume, but found carbon
+dioxide concentrated in Tara Regio — carbon that most likely came up
+from the ocean.
+
+The 3 December flyby was also a rehearsal. All nine instruments were
+switched on, and the magnetometer used Earth's well-known field to
+calibrate itself absolutely for the first time since launch. Clipper
+does not look for life. It answers a smaller, harder question: is there
+a place down there where life could be?
+
+Chapters / timestamps (master runs 10:33):
+00:00 Opening
+00:11 Tees December do hazaar chhabbis
+00:45 Europa: barf ke neeche ek samundar
+01:22 Ek chand. Do guna paani
+02:25 Chaudah October 2024: Falcon Heavy
+02:51 Mars, Earth, aur unchaas flybys
+03:32 Europa ke around orbit kyun nahi
+03:59 Radiation belt
+05:03 Nau instrument, teen mushkil kaam
+05:47 Tees December: calibration
+06:12 Plume ki asha
+06:50 Do baar dikha, phir gayab
+07:53 Clipper jeevan nahi dhoondhta
+08:27 Ek chand, ek samundar, ek sawaal
+08:56 Do point nau arab kilometre
+10:33 End card
+
+Sources: NASA/JPL mission and flyby material, NASA Science (Webb), ESA/Webb,
+and the two 2023 Science papers on Europa's carbon dioxide.
+Image credits in the pinned comment and EP71_CREDITS_AND_LICENSES.txt.
+Music: Kevin MacLeod (incompetech.com) — CC BY 4.0.
+
+Ek sawaal: agar aapko ek hi cheez chunni ho — Europa ka ocean confirm
+karna, ya plume se ek sample — aap kya chunte? Comments mein likhiye.
+
+#EuropaClipper #Europa #Jupiter #NASA #JWST #Hinglish #unseenreality
+#scienceinhindi
+
+====================================================================
+3. TAGS
+====================================================================
+Europa Clipper, Europa Clipper Earth flyby, Europa Clipper 2026, Europa
+moon ocean, Jupiter icy moon, gravity assist, REASON radar, Europa
+Clipper magnetometer, E-THEMIS, Europa plume, JWST Europa carbon dioxide,
+Tara Regio, Galileo 1996, ocean world, habitability, NASA Jupiter
+mission, science in hindi, unseen reality
+
+====================================================================
+4. PINNED COMMENT (credits)
+====================================================================
+Images: Europa global mosaic PIA19048 (NASA/JPL-Caltech/SETI Institute,
+public domain); "The Reddish Bands of Europa" (Kevin Gill, CC BY 2.0);
+chaos terrain PIA02528 (NASA/JPL, public domain); Hubble recurring plume
+(NASA, ESA, W. Sparks/STScI, USGS Astrogeology, CC BY 4.0); Jupiter and
+Europa, JWST NIRCam (Andrea Luck, from NASA/ESA/CSA data, CC BY 2.0);
+propulsion module PIA25492 and vault plates PIA25959 (NASA/JPL-Caltech,
+public domain); commemorative plate photograph (NASA/JPL-Caltech/Ryan
+Lannom, public domain); Falcon Heavy launch (SpaceX, CC0); solar array
+deployment (NASA/KSC/Frank Michaux, public domain); magnetometer boom
+deployment (NASA/JPL-Caltech, public domain); Goldstone DSN complex
+(NASA, public domain). Music: Kevin MacLeod (CC BY 4.0).
+Full list: EP71_CREDITS_AND_LICENSES.txt
+
+====================================================================
+5. END SCREEN / CARDS
+====================================================================
+- End screen: link EP69 (Aditya-L1 / space weather) and EP70 (Ramanujan)
+  as the "recent" pair; card at 03:32 to the Clipper instrument chapter.
+- Playlist: "Space Missions".
+- Pinned comment also carries the three short clips.
+
+====================================================================
+6. UPLOAD SETTINGS
+====================================================================
+Category: Science & Technology. Language: Hindi. Captions: manual (Hinglish
+script in ep71_production_notes). Visibility: public, not made for kids.
+Thumbnail at 1280x720 (ep71_thumbnail.jpg).

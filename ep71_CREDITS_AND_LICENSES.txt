@@ -1,0 +1,59 @@
+UNSEEN REALITY — EPISODE 71 — CREDITS AND LICENSES
+"Europa Clipper: The Last Goodbye to Earth"
+
+IMAGES (all real photographs or real spacecraft data — no artist's impressions used
+as a hero plate)
+-------------------------------------------------------------------------------
+europa.jpg   Europa, realistic-colour global mosaic PIA19048
+             NASA / JPL-Caltech / SETI Institute — Public domain
+bands.jpg    "The Reddish Bands of Europa"
+             Kevin Gill (Los Angeles, CA) — CC BY 2.0 — cropped, darkened for caption legibility
+terra.jpg    Europa chaos terrain / "Mitten" region, PIA02528
+             NASA / JPL — Public domain
+plume.jpg    "Hubble sees recurring plume erupting from Europa"
+             NASA, ESA, W. Sparks (STScI), USGS Astrogeology Science Center — CC BY 4.0
+jwst.png     Jupiter and Europa, JWST NIRCam (processed)
+             Andrea Luck, from NASA/ESA/CSA JWST data — CC BY 2.0
+propmod.jpg  Europa Clipper propulsion module, PIA25492 — NASA/JPL — Public domain
+vault.jpg    Europa Clipper commemorative tantalum plate, Ryan Lannom
+             NASA/JPL-Caltech — Public domain
+vault2.jpg   Closing of the Europa Clipper vault, PIA25959
+             NASA/JPL-Caltech — Public domain
+launch.jpg   Falcon Heavy / Europa Clipper launch, 14 Oct 2024
+             SpaceX — CC0
+arrays.jpg   Solar array wing deployment (second wing), KSC-20240821-PH-FMX01
+             NASA Kennedy Space Center / NASA / Frank Michaux — Public domain
+magboom.jpg  Magnetometer boom deployment
+             NASA/JPL-Caltech — Public domain
+dsn.jpg      Goldstone Deep Space Communications Complex, GPN-2000-000506
+             NASA — Public domain
+
+All plates were cropped, colour-graded, vignetted and lettered by the Unseen Reality
+plate pipeline. No content was added or removed beyond colour/contrast grading.
+
+MUSIC
+-----
+"Snowdrop", "Fretless", "Crypto", "Decline" — Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons Attribution 4.0 — https://creativecommons.org/licenses/by/4.0/
+Music edited into a single continuous, dynamically ducked bed under the narration.
+
+NARRATION VOICE
+---------------
+Synthetic voice (Hinglish, conversational), generated for this channel.
+
+MISSION FACTS
+-------------
+NASA / JPL-Caltech, NASA Science (Webb), ESA/Webb, Science (2023) — links in
+ep71_fact_check_and_sources.txt.
+
+TITLE / THUMBNAIL
+-----------------
+Unseen Reality graphics (type and layout). Thumbnail photo: europa.jpg (see above).
+
+ATTRIBUTION BLOCK FOR THE VIDEO DESCRIPTION
+-------------------------------------------
+Images: NASA/JPL-Caltech/SETI Institute; NASA/ESA/W. Sparks (STScI)/USGS; NASA/JPL;
+SpaceX (CC0); NASA/KSC/Frank Michaux; NASA; Kevin Gill (CC BY 2.0); Andrea Luck
+(CC BY 2.0, from JWST data). Music: Kevin MacLeod — incompetech.com (CC BY 4.0).
+Mission data: NASA/JPL-Caltech, NASA/ESA/CSA Webb. Full list in the pinned comment
+and in ep71_fact_check_and_sources.txt.

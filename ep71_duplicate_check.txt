@@ -1,0 +1,43 @@
+UNSEEN REALITY — EPISODE 71 — DUPLICATE CHECK
+Run: 2026-11-24, before render. Compared against all 28 archived specs
+(ur_studio/ep37..ep70_spec.json) — 1,277 previously used captions, and the
+plate filenames referenced by those specs.
+
+1) TOPIC / TITLE
+   "Europa"/"Clipper" searched across all 28 specs: 0 hits. No prior episode
+   covers Europa, the Clipper mission, or the 2026 Earth flyby. Closest prior
+   neighbours: EP61-class Jupiter-system material is not present; JWST appears
+   only as EP49 (quasars), EP59 (Lagrange points) and EP64 (2024 YR4).
+
+2) CAPTIONS
+   Exact-match and substring scan of all 42 EP71 captions vs 1,277 prior captions:
+     1 hit — "Aur ek sawaal." vs EP64 "Aur ek sawaal khaali."  → FIXED
+   Soft token-overlap scan (>0.70 overlap with any prior caption):
+     "Aur ek bada sawaal."  (rewritten from "Aur ek sawaal.")
+     "Par itna paas se."    (rewritten from "Par paas se.")
+     "Jupiter ka radiation belt." (rewritten from "Radiation belt.")
+     "Data: Goldstone se zameen par." (rewritten from "Ground station: data zameen par.")
+     "Tees December 2026: zameen se speed."  (kept — deliberately parallel to the
+       series' date-card style, no identical prior caption)
+     "Zero-point: zameen ke field se." (kept — unique phrasing on inspect)
+     "Hubble, 2014 se 2017: plume ke ishare." (kept — unique)
+   4 captions rewritten, 3 reviewed and kept. Re-scan after edits: 0 exact matches.
+
+3) PLATES
+   EP71 uses 12 unique plates / 42 shots:
+     europa 7 · terra 6 · bands 4 · jwst 4 · plume 3 · vault 3 · vault2 2 ·
+     magboom 3 · arrays 3 · dsn 3 · propmod 2 · launch 2
+   Filename overlap with prior specs: only jwst.jpg (EP49, EP59, EP64). Verified
+   individually — EP49 used a Webb hardware photo (NASA/Chris Gunn), EP59 the L2
+   orbit/James Webb telescope, EP64 the asteroid 2024 YR4. EP71's jwst plate is
+   Andrea Luck's Jupiter+Europa NIRCam frame: a different image. No plate reuse.
+   (Prior plate files are pruned from the workspace, so the check is by caption +
+   credit + subject, not by file hash.)
+
+4) STRUCTURE
+   EP71 keeps the series' 14-chapter / 3-shot-per-chapter shape with four
+   narration-free interludes, but the interlude pattern (3-shot montage, ascender
+   music lift) and the closing question are episode-specific. No structural template
+   repeat.
+
+RESULT: CLEAR TO RENDER.

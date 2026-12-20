@@ -1,0 +1,532 @@
+{
+ "ep": 71,
+ "title": "Europa Clipper: The Last Goodbye to Earth",
+ "tagline": "3 December 2026 \u2014 aur uske baad Jupiter",
+ "cta": "Ek hi cheez chunni ho \u2014 Europa ka ocean confirm karna, ya plume se ek sample? Comments mein likhiye.",
+ "outro_sub": "Sources and image credits: description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep71",
+ "music": "/home/user/.cache/ep71/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 34.0,
+ "gap": 5.5,
+ "out": "/home/user/ep71_europa.mp4",
+ "short_prefix": "/home/user/ep71_short",
+ "short_chapters": [
+  "S02",
+  "S04",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/home/user/.cache/ep71/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/europa.jpg",
+     "caption": "Tees December do hazaar chhabbis.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/vault.jpg",
+     "caption": "Ek plate: kavita, aur do point chhabbis million naam.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2.6 million",
+      "naam, ek chip par"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/jwst.jpg",
+     "caption": "Manzil: Jupiter ka chhota chand.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Apr 2030",
+      "Jupiter orbit insertion"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/home/user/.cache/ep71/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/europa.jpg",
+     "caption": "Europa: barf ke neeche ek samundar.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "15-25 km",
+      "barf ki motai"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/terra.jpg",
+     "caption": "Samundar saath se ek sau pachaas km gehra.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "60-150 km",
+      "ocean depth"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/bands.jpg",
+     "caption": "Galileo, 1996: induced magnetic field.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "audio": "/home/user/.cache/ep71/audio/X1.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/terra.jpg",
+     "caption": "Ek chand.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/bands.jpg",
+     "caption": "Do guna paani.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/plume.jpg",
+     "caption": "Aur ek bada sawaal.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep71/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/launch.jpg",
+     "caption": "Chaudah October do hazaar chaubis. Falcon Heavy.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "14 Oct 2024",
+      "launch"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/arrays.jpg",
+     "caption": "Tees meter chaudi solar arrays.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "6,000 kg",
+      "launch mass"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/dsn.jpg",
+     "caption": "Do point nau arab kilometre ka rasta.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/home/user/.cache/ep71/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/propmod.jpg",
+     "caption": "Mars, March 2025: brake, nau sau km upar.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "1 Mar 2025",
+      "884 km altitude"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/vault2.jpg",
+     "caption": "Tees December 2026: zameen se speed.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "3 Dec 2026",
+      "~3,200 km upar"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/magboom.jpg",
+     "caption": "March 2031: pehla Europa flyby.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "7 Mar 2031",
+      "~200 km"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep71/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/europa.jpg",
+     "caption": "Europa par seedha orbit khatarnaak hai.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/terra.jpg",
+     "caption": "Unchaas flybys: 25 km se 2,700 km tak.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "49",
+      "flybys"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/bands.jpg",
+     "caption": "Dive karo. Dekho. Nikal jao.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "audio": "/home/user/.cache/ep71/audio/X2.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/jwst.jpg",
+     "caption": "Jupiter ka radiation belt.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/europa.jpg",
+     "caption": "Isliye door se.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/terra.jpg",
+     "caption": "Par itna paas se.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep71/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/magboom.jpg",
+     "caption": "Magnetometer: teen sensor, aath meter boom.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "8.5 m",
+      "boom"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/arrays.jpg",
+     "caption": "REASON: satrah meter antenna, do frequency.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "9 & 60 MHz",
+      "radar"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/dsn.jpg",
+     "caption": "Data: Goldstone se zameen par.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep71/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/vault.jpg",
+     "caption": "Tees December: nau instrument, ek saath on.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/dsn.jpg",
+     "caption": "Goldstone: data yahan aayega.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/magboom.jpg",
+     "caption": "Zero-point: zameen ke field se.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "1.5 nT",
+      "induced field, 500 nT background"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/home/user/.cache/ep71/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/plume.jpg",
+     "caption": "Hubble, 2014 se 2017: plume ke ishare.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/jwst.jpg",
+     "caption": "JWST: plume nahi mila, CO2 mila.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2022",
+      "JWST observation"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/bands.jpg",
+     "caption": "Tara Regio: chaos terrain, andar se bahar.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "audio": "/home/user/.cache/ep71/audio/X3.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/plume.jpg",
+     "caption": "Do baar dikha.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/terra.jpg",
+     "caption": "Phir gayab.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/europa.jpg",
+     "caption": "Aur ab?",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/home/user/.cache/ep71/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/vault2.jpg",
+     "caption": "Clipper jeevan nahi dhoondhta.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "habitability",
+      "not life detection"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/propmod.jpg",
+     "caption": "Aakhir mein: Ganymede ya Jupiter par crash.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/vault.jpg",
+     "caption": "Plate: kavita, aur ek khaali jagah.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/home/user/.cache/ep71/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/europa.jpg",
+     "caption": "Ek chand. Ek samundar. Ek sawaal.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/jwst.jpg",
+     "caption": "Tees December: duniya se aakhri salam.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/terra.jpg",
+     "caption": "Phir Jupiter.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "audio": "/home/user/.cache/ep71/audio/X4.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/arrays.jpg",
+     "caption": "Do point nau arab kilometre.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/launch.jpg",
+     "caption": "Do saal ka safar.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep71/plate/europa.jpg",
+     "caption": "Ek manzil.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  }
+ ]
+}

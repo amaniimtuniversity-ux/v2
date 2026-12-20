@@ -1,0 +1,12 @@
+EP71 — resume point (state at 2026-12-20)
+DONE: plates (12), spec draft, music bed, thumbnail, duplicate check, fact check, credits.
+BLOCKED THIS TURN: 5 TTS clips (S00, S03, S06, S07, S09) — per-turn speech cap of 10 was
+already spent on the first full pass. Text in NARRATION_HINGLISH_voice00.txt is FINAL.
+NEXT TURN, in order:
+ 1. generate_speech voice-00 for S00, S03, S06, S07, S09 -> audio/*.mp3 (overwrite).
+ 2. python3 mkspec.py   (recomputes chapter spans from new audio durations; rebuilds bed)
+ 3. cd /home/user/ur_studio && PATH=bin:$PATH MASTER_CRF=27 python3 build_ep.py ep71_spec.json master
+    -> abort + re-encode if > 85 MB.
+ 4. build_ep.py ep71_spec.json shorts (SHORT_CRF=28), verify 3 verticals.
+ 5. upload kit, shorts kit, completion record; push to ur_repo; release ep71; verify 206;
+    delete local MP4s.

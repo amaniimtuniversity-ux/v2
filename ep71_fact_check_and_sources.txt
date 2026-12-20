@@ -1,0 +1,96 @@
+UNSEEN REALITY — EPISODE 71 — FACT CHECK AND SOURCES
+Title: "Europa Clipper: The Last Goodbye to Earth"
+Subject: the 3 December 2026 Earth gravity assist, and what it sets up at Europa
+Fact-checked: 2026-12-20 (all dates checked against today's date before recording)
+
+NOTE ON TENSE
+-------------
+The flyby happened on 3 December 2026; today is 20 December 2026. The narration was
+written in the FUTURE tense by mistake (as if the flyby were still ahead) and was
+rewritten into the PAST tense in S00, S03, S06, S07 and S09 before shipping.
+The title was changed from "Nine Days From Earth" to "The Last Goodbye to Earth"
+for the same reason: the flyby is no longer days away.
+Live date verified against network time and against published post-flyby coverage
+(NASA blog dated 3-4 Dec 2026) rather than against any internal assumption.
+
+CLAIM BY CLAIM
+--------------
+1. Clipper's Earth flyby was on 3 Dec 2026, closest approach 20:14 UTC (3:14 p.m.
+   EST), west of Africa, altitude about 3,200 km (2,006 mi; the pre-flyby NASA range
+   was 3,140-3,450 km). — NASA/JPL.
+2. "Tees hazaar kilometre upar" in the narration is the rounded figure NASA uses
+   ("about 2,000 miles / 3,200 km"). On-screen stat card shows ~3,200 km. OK.
+3. The flyby itself completed successfully: all nine instruments were on and the
+   spacecraft is operating normally and on track for Jupiter. — NASA, 3 Dec 2026.
+4. It is a gravity assist, not a science stop: it borrows Earth's orbital momentum
+   to gain speed and reshape the Sun-centred trajectory, saving propellant. — NASA.
+5. Launch 14 Oct 2024, 12:06 p.m. EDT, SpaceX Falcon Heavy, LC-39A, Kennedy Space
+   Center. — NASA mission page.
+6. Launch mass ~6,000 kg (12,800 lb); propellant ~2,750 kg (~47% of mass); solar
+   arrays span ~30 m (about a basketball court). Largest spacecraft NASA has built
+   for a planetary mission. — NASA/JPL.
+7. Route: 2.9 billion km (1.8 billion mi) total. Mars flyby 1 Mar 2025 at 884 km,
+   deliberately losing ~2 km/s heliocentric speed. Jupiter orbit insertion April
+   2030 after a Ganymede braking flyby. First Europa flyby 7 Mar 2031. 49 Europa
+   flybys, altitudes 25-2,700 km. — NASA.
+8. Why not orbit Europa: Jupiter's radiation belt at Europa is severe; an orbiter
+   would not survive long. The mission uses a long Jupiter orbit with repeated
+   short dips past Europa. (Explained as mission design, not dramatised as a countdown.)
+9. All nine instruments were on during the flyby. Specific calibration activities:
+   magnetometer absolute calibration against Earth's known field; E-THEMIS scanning
+   Earth every 8 hours; Europa-UVS comparing Earth's geocorona with LRO/LAMP; PIMS
+   cross-calibration. — NASA 25 Nov 2026 preview.
+10. REASON radar: two frequencies, 9 and 60 MHz, antennas ~17.6 m across; a full
+   ground test would have needed a ~76 m chamber, so it could not be tested on the
+   ground; Mars gave ~40 minutes / ~6 GB, from ~5,000 km down to 884 km. At Europa
+   it will operate as low as 25 km. — NASA/JPL; EGU abstract (Korth, Pappalardo, Buratti).
+11. Magnetometer (ECM): three fluxgate sensors on an 8.5 m boom; needs to resolve an
+    induced signal of ~1.5 nT against a ~500 nT Jovian background; pre-flight
+    uncertainty budget ~1.18 nT. — NASA/JPL.
+12. Europa interior: ice shell 15-25 km; ocean 60-150 km deep; more than twice the
+    liquid water of all Earth's oceans. — NASA.
+13. Galileo, 1996: magnetometer detected an induced field rotating with Jupiter's
+    field — the strongest early evidence for a global salt-water ocean. — Galileo
+    magnetometer results (Khurana et al. / Kivelson et al.).
+14. Plumes: Hubble reported tentative water-vapour plume detections in 2013, 2016
+    and 2017 (Roth et al. 2014; Sparks et al. 2016/2017); none has been confirmed.
+    Narration says "2014 se 2017 ke beech ... ek se zyada baar" — deliberately
+    across the publication window rather than pinning two exact years.
+15. JWST observed Europa on 23 Nov 2022: no plume detected, but CO2 ice found
+    concentrated in Tara Regio, a young chaos-terrain region, most likely sourced
+    from the subsurface ocean and delivered recently. Published Science, 21 Sep 2023
+    (Villanueva et al.; Trumbo & Brown). — NASA/ESA/CSA Webb release.
+16. Clipper is not a life detector: its goal is habitability — water, chemistry,
+    energy, stability. No life-detection instrument on board. — NASA.
+17. End of mission: disposed of by impact on Ganymede (baseline) or Callisto /
+    Jupiter, to avoid contaminating Europa. — NASA mission plan.
+18. Vault plate: tantalum, ~18 x 28 cm, Ada Limón's "In Praise of Mystery: A Poem
+    for Europa" in her handwriting, a silicon microchip carrying 2.6+ million names
+    ("Message in a Bottle"), waveforms of the word "water" in 103 languages, the
+    Drake equation, the 21 cm "water hole" lines, and a portrait of Ron Greeley.
+    — NASA/JPL.
+
+CAUTION FLAGS FOR THE UPLOAD CAPTION
+------------------------------------
+- Do not say Clipper "found" or "confirmed" a plume. It is a non-detection.
+- Do not say Clipper will "find life". Habitability only.
+- Do not say the flyby was the mission's last gravity assist — it is the last
+  *planetary* gravity assist before Jupiter (Ganymede braking at arrival is a
+  moon flyby, part of orbit insertion).
+
+SOURCES
+-------
+- NASA Science, Europa Clipper mission page — https://science.nasa.gov/mission/europa-clipper/
+- NASA JPL, "NASA's Europa Clipper Zooming by Earth on Way to Jupiter's Icy Moon",
+  25 Nov 2026 — https://www.jpl.nasa.gov/news/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/
+- Sky & Telescope, "NASA's Europa Clipper Flies Past Earth On Way to Jupiter",
+  3 Dec 2026 — https://skyandtelescope.org/astronomy-news/nasas-europa-clipper-flies-past-earth-on-way-to-jupiter/
+- Tech Times, REASON ground-test limitation / Mars 40 minutes, 6 GB, 1 Dec 2026 —
+  https://www.techtimes.com/articles/331939/20261201/nasa-europa-clipper-earth-flyby-thursday-radar-never-had-full-ground-test-so-mars-gave-40-minutes.htm
+- NASA Science, "NASA's Webb Finds Carbon Source on Surface of Jupiter's Moon Europa" —
+  https://science.nasa.gov/missions/webb/nasas-webb-finds-carbon-source-on-surface-of-jupiters-moon-europa/
+- ESA/Webb, "Webb finds carbon source on surface of Jupiter's moon Europa" —
+  https://esawebb.org/news/weic2323/
+- Science 381, 1305-1308 (2023), Villanueva et al., "Endogenous CO2 ice mixture on
+  the surface of Europa and no detection of plume activity" —
+  https://www.science.org/doi/10.1126/science.adg4270
