@@ -1,0 +1,103 @@
+UNSEEN REALITY — EPISODE 73 — COMPLETION RECORD
+Closed 2026-12-20.
+
+TITLE      BepiColombo: Two Spacecraft Around Mercury
+PEG        9–10 December 2026, MPO–Mio separation in Mercury orbit
+LENGTH     10:34 (634.1 s) — 14 chapters, 42 shots, 13 plates
+
+====================================================================
+DELIVERABLES
+====================================================================
+ep73_mercury.mp4              634.10 s   38,859,771 B   −17.0 LUFS
+                              1920x1080 30 fps, H.264 crf 34 + AAC 128k
+                              48 kHz, faststart
+ep73_short1.mp4                28.77 s    1,617,658 B   1080x1920
+ep73_short2.mp4                30.37 s    2,159,133 B   1080x1920
+ep73_short3.mp4                31.97 s    2,698,669 B   1080x1920
+ep73_thumbnail.jpg            1280x720   "TWO SPACECRAFT / ONE PLANET"
+ep73_youtube_upload_kit.txt   title, description, chapters, tags, pinned comment
+ep73_shorts_reels_kit.txt     3 shorts: titles, descriptions, posting order
+ep73_fact_check_and_sources.txt
+ep73_CREDITS_AND_LICENSES.txt
+ep73_duplicate_check.txt
+ep73_production_notes/NARRATION_HINGLISH_voice00.txt  (10 beats, 795 words)
+ur_studio/ep73_spec.json      master spec (14 chapters)
+ur_studio/ep73_short_spec.json vertical spec (portrait crops for shorts)
+
+====================================================================
+STRUCTURE (master timestamps)
+====================================================================
+0:00  intro card
+0:11  S00  Nau December: do hisson mein
+0:44  S01  Mercury: sabse chhota grah
+1:23  X1   interlude
+2:23  S02  Bees October 2018: Ariane 5
+2:53  S03  21 November: weak stability capture
+3:44  S04  9 December: blade, spring, separation
+4:15  X2   interlude
+5:16  S05  Mio aur MPO
+5:55  S06  16 December: MOSIF
+6:28  S07  Poles par barf
+7:05  X3   interlude
+8:05  S08  10 March 2027: science orbit
+8:35  S09  Aath saal, do spacecraft
+8:59  X4   interlude
+10:00 end card
+
+====================================================================
+STORY FACTS USED (all sourced)
+====================================================================
+- Launch 20 Oct 2018, Ariane 5, Kourou; one stack: MTM + MPO + Mio in MOSIF.
+- Cruise: 1 Earth flyby, 2 Venus, 6 Mercury; solar-electric propulsion.
+- MTM separation 3 Sep 2026; orbit insertion 21 Nov 2026 18:24 UTC at 635 km;
+  first interplanetary weak-stability capture.
+- Software problem cut the burn to ~77% of planned Δv; safe mode; 75 h orbit
+  instead of 58 h; no extra burns needed; MOI-5 done by 7 Dec.
+- Separation 9 Dec 22:47 UTC at 8,847 km; blade + spring; Doppler 22:59;
+  Mio at Usuda 23:37; MPO at New Norcia 00:36 (10 Dec).
+- Mio: first spin-stabilised spacecraft to orbit Mercury.
+- MOSIF ejection 16 Dec — reported as OPEN (initial telemetry vs indirect data).
+- 10 Mar 2027 final science orbit; 6 Apr 2027 science phase.
+- Mercury: 4,880 km, 88-day year, 176-day solar day, iron core ~85% of radius,
+  +430/−180 °C, polar water ice confirmed by MESSENGER (2011–2015).
+
+====================================================================
+WHAT WAS FIXED vs SHIPPED
+====================================================================
+Fixed during production:
+1. Rejected four ESA "flyby in images" posters (merc4/5/6, venus) — annotated
+   infographics; replaced with real MESSENGER mosaics, polar radar, Hokusai
+   crater, and real Earth/Venus flyby photos. Plates rebuilt and re-QC'd.
+2. First master QC showed a nearly black antenna plate holding two shots and a
+   caption that read as "Ek spring." over it. Re-assigned S04/X2 plates and
+   re-rendered (master v2).
+3. Vertical shorts (v1) inherited 16:9 framing: the stack plate cropped to a
+   white test-hall wall, the Earth selfie and antenna cropped to black. Rebuilt
+   shorts from a dedicated vertical spec with portrait crops and brighter
+   plates (Mercury globes, Venus flyby, magnetosphere). QC'd again (v2, v3).
+4. Master re-encoded crf 34 (43.0 → 38.9 MB) and shorts crf 34 to stay inside
+   the workspace snapshot budget; frame comparison showed no visible loss.
+5. Narration typos/mispronunciations fixed before TTS ("sattar-saat percent",
+   "atthavan ghante", "radius ke assee pandrah percent").
+
+Shipped as planned: 14 chapters, 42 shots, 13 plates, Hinglish voice-00,
+music bed Crypto/Fretless/Snowdrop with 0.13/0.215 ducking pattern.
+
+====================================================================
+PUBLISHING
+====================================================================
+Target: GitHub release `ep73` on amaniimtuniversity-ux/v, assets
+ep73_mercury.mp4 + ep73_short1/2/3.mp4.
+Status: BLOCKED — /home/user/.github_token is a fine-grained PAT with read-only
+permissions (every write returns 403 "Resource not accessible by personal
+access token"). EP72 was deliberately not uploaded per the user's instruction.
+Script ready: ur_repo/publish_ep.sh <EP> "<title>" "<body>" (push → tag →
+release → upload → range-GET verify 206 → delete local MP4s).
+Unblock: Contents: Read and write + Releases: Read and write on the token,
+or a classic token with `repo`.
+
+====================================================================
+WHILE WAITING ON THE TOKEN
+====================================================================
+Workspace is at ~130 MB (snapshot budget ~128 MB). EP72's four MP4s
+(42 MB, never uploaded) are the easiest thing to drop if more room is needed.

@@ -1,0 +1,544 @@
+{
+ "ep": 73,
+ "title": "BepiColombo: Two Spacecraft Around Mercury",
+ "tagline": "9-10 December 2026 \u2014 MPO aur Mio alag hue",
+ "cta": "Mercury par pehle kya dekhna chahenge \u2014 poles ki barf, ya loha ka core? Comments mein likhiye.",
+ "outro_sub": "Sources and image credits: description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep73",
+ "music": "/home/user/.cache/ep73/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 34.0,
+ "gap": 5.5,
+ "out": "/home/user/ep73_mercury.mp4",
+ "short_prefix": "/home/user/ep73_short",
+ "short_chapters": [
+  "S02",
+  "S04",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/home/user/.cache/ep73/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/globe.jpg",
+     "caption": "Nau December: BepiColombo do hisson mein.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "9-10 Dec 2026",
+      "separation"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/stack.jpg",
+     "caption": "Ek stack: MPO, Mio, aur transfer module.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "4",
+      "components, ek launch"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/merccolor.jpg",
+     "caption": "Mercury: woh planet jiske upar se hum guzarte rahe.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/home/user/.cache/ep73/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/merctrue.jpg",
+     "caption": "Mercury: sabse chhota grah.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "4,880 km",
+      "diameter"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/mercsurf.jpg",
+     "caption": "Din chaar sau tees. Raat minus ek sau assi.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "430 C / -180 C",
+      "surface"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/merccolor.jpg",
+     "caption": "Core: radius ke assee-pandrah percent tak loha.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "85%",
+      "iron core, by radius"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "audio": "/home/user/.cache/ep73/audio/X1.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/mag.jpg",
+     "caption": "Ek grah.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/globe.jpg",
+     "caption": "Do spacecraft.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/ice.jpg",
+     "caption": "Aur ek purana sawaal.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep73/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/stack.jpg",
+     "caption": "Bees October do hazaar atharah. Ariane paanch.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "20 Oct 2018",
+      "launch"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/earthselfie.jpg",
+     "caption": "Ek Earth flyby. Do Venus flyby.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "1 + 2",
+      "flybys"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/mio.jpg",
+     "caption": "Ion thrusters: saalon tak, din-raat.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/home/user/.cache/ep73/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/stack.jpg",
+     "caption": "Ikkis November: Mercury ne stack pakad liya.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "21 Nov 2026",
+      "18:24 UTC"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/mag.jpg",
+     "caption": "Weak stability capture: pehli baar.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "first",
+      "interplanetary use"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/mercsurf.jpg",
+     "caption": "Capture: sirf 635 kilometre upar se.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "635 km",
+      "altitude at burn"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep73/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/stack.jpg",
+     "caption": "Nau December: blade, spring, aur do spacecraft.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "9 Dec 2026",
+      "22:47 UTC"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/mio.jpg",
+     "caption": "Mio ki awaaz: Usuda, Japan.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/antenna.jpg",
+     "caption": "MPO ki awaaz: New Norcia, Europe.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "audio": "/home/user/.cache/ep73/audio/X2.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/mio.jpg",
+     "caption": "Ek blade. Ek spring.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/stack.jpg",
+     "caption": "Stack ab do hisson mein.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/globe.jpg",
+     "caption": "Do alag raaste.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep73/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/mio.jpg",
+     "caption": "Mio: spinning orbiter.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "spin-stabilised",
+      "first at Mercury"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/mercsurf.jpg",
+     "caption": "MPO: gyara instrument, paas ka orbit.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "11",
+      "MPO instruments"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/mag.jpg",
+     "caption": "Magnetosphere: Mio ka kaam.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep73/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/stack.jpg",
+     "caption": "Solah December: MOSIF alag hona tha.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/mag.jpg",
+     "caption": "Telemetry ne kaha haan. Baad mein shak.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "open",
+      "issue, 16-18 Dec"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/globe.jpg",
+     "caption": "Aage: lambi eclipses, aur conjunction.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/home/user/.cache/ep73/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/northpole.jpg",
+     "caption": "Poles par barf.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "water ice",
+      "polar craters"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/ice.jpg",
+     "caption": "Radar: chamakti deposits.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "MESSENGER",
+      "radar + MDIS"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/hokusai.jpg",
+     "caption": "Gahre craters: hamesha andhera.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Hokusai",
+      "crater"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "audio": "/home/user/.cache/ep73/audio/X3.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/northpole.jpg",
+     "caption": "Ek taraf chaar sau tees.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/ice.jpg",
+     "caption": "Doosri taraf hamesha andhera.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/merccolor.jpg",
+     "caption": "Aur barf.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/home/user/.cache/ep73/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/mercsurf.jpg",
+     "caption": "Das March: MPO apni science orbit mein.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "10 Mar 2027",
+      "final orbit"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/merctrue.jpg",
+     "caption": "Chhe April: science phase shuru.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "6 Apr 2027",
+      "science begins"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/mag.jpg",
+     "caption": "Das guna sooraj ki roshni.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/home/user/.cache/ep73/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/globe.jpg",
+     "caption": "Aath saal. Do spacecraft.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/ice.jpg",
+     "caption": "Ek planet, poles par barf.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/merccolor.jpg",
+     "caption": "Mercury par pehle kya dekhenge?",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "audio": "/home/user/.cache/ep73/audio/X4.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/stack.jpg",
+     "caption": "Ek launch.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/venus2.jpg",
+     "caption": "Do Venus.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/merctrue.jpg",
+     "caption": "Aur ek Mercury.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  }
+ ]
+}

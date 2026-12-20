@@ -1,0 +1,105 @@
+UNSEEN REALITY — EPISODE 73
+YOUTUBE UPLOAD KIT
+File: ep73_mercury.mp4  (1080p30, 10:34)
+Thumbnail: ep73_thumbnail.jpg
+
+====================================================================
+1. TITLE
+====================================================================
+BepiColombo: Two Spacecraft Around Mercury
+
+====================================================================
+2. DESCRIPTION
+====================================================================
+On the night of 9 December 2026, 8,847 km above Mercury, a blade cut the
+wire holding two spacecraft together and a spring pushed them apart. One
+was European, one was Japanese. For the first time, a planet that humans
+have only ever flown past is being orbited by two spacecraft at once.
+
+The mission is BepiColombo — ESA and JAXA — launched on 20 October 2018
+on an Ariane 5 as a single stack: a transfer module, ESA's Mercury
+Planetary Orbiter, and Mio, folded inside a sunshield. It took eight
+years to arrive: one Earth flyby, two at Venus, six at Mercury, and ion
+thrusters running for years.
+
+The arrival did not go perfectly. On 21 November 2026, at 18:24 UTC, the
+stack was captured into a polar orbit 635 km above the surface — the
+first interplanetary use of "weak stability capture", where the Sun's
+gravity helps Mercury grab the spacecraft. But a software problem cut
+the burn short: about 77% of the planned velocity change, a safe mode,
+and a 75-hour orbit instead of 58. The team re-planned with no extra
+burns and finished the sequence by 7 December.
+
+Then 9 December: separation, confirmed by a Doppler bump at 22:59 UTC,
+Mio's first signal at Japan's Usuda station, and MPO's at ESA's New
+Norcia. Mio is the first spin-stabilised spacecraft to orbit Mercury.
+
+One thing is still open: the sunshield MOSIF was supposed to be ejected
+on 16 December. Initial telemetry said it was gone; later analysis
+suggests it may still be attached. ESA says both spacecraft are healthy.
+
+And the planet itself: 4,880 km across, an iron core reaching 85% of its
+radius, 430°C by day and −180°C at night — and water ice in permanently
+shadowed craters at the poles, confirmed by MESSENGER. Science begins
+April 2027.
+
+Chapters / timestamps (master runs 10:34):
+00:00 Opening
+00:11 Nau December: do hisson mein
+00:44 Mercury: sabse chhota grah
+01:23 Ek grah, do spacecraft
+02:23 Bees October 2018: launch
+02:53 Ikkis November: Mercury ne pakda
+03:44 Nau December: blade aur spring
+04:15 Ek blade, ek spring
+05:16 Mio aur MPO
+05:55 Solah December: MOSIF
+06:28 Poles par barf
+07:05 Ek taraf 430, doosri taraf andhera
+08:05 Das March: science orbit
+08:35 Aath saal, do spacecraft
+08:59 Ek launch, do Venus
+10:34 End card
+
+Sources: ESA BepiColombo arrival updates and timeline; NASA/JHUAPL MESSENGER.
+Image credits in the pinned comment and EP73_CREDITS_AND_LICENSES.txt.
+Music: Kevin MacLeod (incompetech.com) — CC BY 4.0.
+
+Sawaal: Mercury par aap pehle kya dekhna chahenge — uske craters ki andar
+ki barf, ya uska ajeeb loha ka core? Comments mein likhiye.
+
+#BepiColombo #Mercury #ESA #JAXA #Space #Hinglish #unseenreality
+#scienceinhindi
+
+====================================================================
+3. TAGS
+====================================================================
+BepiColombo, Mercury, Mercury orbit insertion, MPO, Mio, MMO, ESA, JAXA,
+weak stability capture, Mercury magnetosphere, MESSENGER, Mercury water ice,
+Mercury polar craters, Mercury iron core, Ariane 5 2018, planetary science,
+science in hindi, unseen reality
+
+====================================================================
+4. PINNED COMMENT (credits)
+====================================================================
+Images: European Space Agency — BepiColombo stack, high-gain antenna,
+Earth and Venus flyby images, Mercury magnetosphere visualisation
+(CC BY-SA 3.0 IGO); SkywalkerPL — Mio orbiter (CC BY 3.0); NASA/JHUAPL/
+Carnegie — Mercury mosaics, Hokusai crater, polar radar and MDIS images
+(public domain / CC BY 2.0 as published). Music: Kevin MacLeod (CC BY 4.0).
+Full list: EP73_CREDITS_AND_LICENSES.txt
+
+====================================================================
+5. END SCREEN / CARDS
+====================================================================
+- End screen: link EP72 (Voyager 1) and EP56 (Venera) — the two extremes
+  of inner- and outer-solar-system exploration.
+- Card at 02:23 to the launch chapter.
+- Playlist: "Space Missions".
+
+====================================================================
+6. UPLOAD SETTINGS
+====================================================================
+Category: Science & Technology. Language: Hindi. Captions: manual (Hinglish
+script in ep73_production_notes). Visibility: public, not made for kids.
+Thumbnail 1280x720: ep73_thumbnail.jpg

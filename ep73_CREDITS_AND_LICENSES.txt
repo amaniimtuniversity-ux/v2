@@ -1,0 +1,59 @@
+UNSEEN REALITY — EPISODE 73 — CREDITS AND LICENSES
+"BepiColombo: Two Spacecraft Around Mercury"
+
+IMAGES (real spacecraft hardware, real planetary data, and real flyby
+photographs; the ESA annotated "flyby in images" posters were deliberately
+NOT used)
+-------------------------------------------------------------------------------
+stack      BepiColombo spacecraft stack (MPO/Mio/MTM) in the test hall
+           European Space Agency — CC BY-SA 3.0 IGO
+mio        JAXA's Mio (MMO) orbiter — photo of the flight model at ESTEC
+           SkywalkerPL — CC BY 3.0 — cropped, graded
+antenna    BepiColombo high-gain antenna detail
+           European Space Agency — CC BY-SA 3.0 IGO
+earthselfie BepiColombo's Earth "selfie", 10 April 2020 flyby (MCAM)
+           ESA/BepiColombo/MTM — CC BY-SA 3.0 IGO
+venus2     Venus during BepiColombo's close approach (MCAM)
+           ESA/BepiColombo/MTM — CC BY-SA 3.0 IGO
+globe      Mercury globe, MESSENGER global mosaic centred at 0°N 0°E
+           NASA/JHUAPL — Public domain
+merctrue   Mercury in true colour, MESSENGER
+           NASA/JHUAPL/Carnegie — Public domain
+merccolor  Mercury in enhanced colour, MESSENGER
+           NASA/JHUAPL/Carnegie — Public domain
+mercsurf   Surface of Mercury, MESSENGER MDIS
+           NASA — Public domain
+hokusai    Hokusai crater, Mercury, MESSENGER
+           NASA/JHUAPL/Carnegie — CC BY 2.0 (as published)
+ice        Mercury polar radar-bright deposits + MDIS, PIA19411
+           NASA/JHUAPL/Carnegie — Public domain
+northpole  Mercury's north polar region, PIA19247
+           NASA/JHUAPL/Carnegie — Public domain
+mag        Mercury's magnetosphere during BepiColombo's third flyby
+           European Space Agency — CC BY-SA 3.0 IGO (science visualisation
+           of measured data, used once, labelled as such by its caption)
+
+All plates cropped, colour-graded, vignetted and lettered by the Unseen Reality
+plate pipeline. Nothing was composited or invented.
+
+MUSIC
+-----
+"Snowdrop", "Fretless", "Crypto", "Decline" — Kevin MacLeod (incompetech.com)
+CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+
+NARRATION
+---------
+Synthetic voice (Hinglish), generated for this channel.
+
+FACTS
+-----
+ESA BepiColombo arrival updates and timeline; NASA/JHUAPL MESSENGER.
+Full list in ep73_fact_check_and_sources.txt.
+
+ATTRIBUTION BLOCK FOR THE DESCRIPTION
+-------------------------------------
+Images: European Space Agency (BepiColombo stack, antenna, magnetosphere
+visualisation, Earth and Venus flyby images — CC BY-SA 3.0 IGO); SkywalkerPL
+(Mio, CC BY 3.0); NASA/JHUAPL/Carnegie (Mercury mosaics, Hokusai crater, polar
+radar and MDIS images). Music: Kevin MacLeod — incompetech.com (CC BY 4.0).
+Mission data: ESA/JAXA.

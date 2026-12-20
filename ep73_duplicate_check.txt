@@ -1,0 +1,32 @@
+UNSEEN REALITY — EPISODE 73 — DUPLICATE CHECK
+Run 2026-12-20, before render. Compared with all 30 archived specs
+(ep37…ep72): 1,361 prior captions and their plate references.
+
+1) TOPIC
+   No prior episode on Mercury or BepiColombo. Nearest neighbours: EP56
+   (Venera, Venus) and EP62 (Aryabhata) — different planets, different missions.
+   First inner-solar-system arrival episode for the channel since EP56.
+
+2) CAPTIONS
+   Exact + substring scan of 42 EP73 captions against 1,361 prior captions:
+   0 hits. No rewriting needed.
+
+3) PLATES
+   13 unique plates / 42 shots:
+     globe 5 · stack 5 · mag 5 · merccolor 4 · mercsurf 4 · mio 4 · ice 4 ·
+     merctrue 3 · antenna 3 · northpole 2 · earthselfie 1 · hokusai 1 · venus2 1
+   Two basenames coincide with earlier episodes — checked individually:
+     globe.jpg — EP62 used an Earth globe (Aryabhata episode); EP73 uses the
+       MESSENGER Mercury globe. Different planet, different image.
+     ice.jpg — EP69 used Antarctic sea ice; EP73 uses PIA19411, the MESSENGER
+       radar + MDIS look at Mercury's polar ice. Different image.
+   No actual plate reuse.
+
+4) REJECTED MATERIAL
+   Four ESA "flyby in images" posters (merc4/merc5/merc6, venus) were downloaded
+   and then rejected: they are annotated infographics with embedded text, which
+   would compete with captions and read as borrowed slides. Replaced with real
+   Mercury data (MESSENGER mosaics, radar, Hokusai crater) and real flyby
+   photographs (Earth selfie, Venus close approach).
+
+RESULT: CLEAR TO RENDER.

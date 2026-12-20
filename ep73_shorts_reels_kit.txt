@@ -1,0 +1,72 @@
+UNSEEN REALITY — EPISODE 73 — SHORTS / REELS KIT
+Parent video: ep73_mercury.mp4 (10:34)
+All three are 1080x1920, H.264 + AAC, faststart, no burned-in YouTube UI.
+
+--------------------------------------------------------------------
+SHORT 1 — ep73_short1.mp4  (28.77 s, 1.6 MB)
+--------------------------------------------------------------------
+Source beat: S02 — the launch and the eight-year cruise.
+Caption arc: "Ek launch. Ek stack. Aath saal." → "Ek Earth flyby, do Venus
+flyby." → "Ion thrusters: saalon tak."
+
+Title:
+Ek rocket. Teen spacecraft. Aath saal ka rasta.
+
+Description:
+BepiColombo 20 October 2018 ko Kourou se ek hi stack mein launch hui —
+Mercury Transfer Module, MPO, aur Mio sunshield ke andar. Ek Earth flyby,
+do Venus flyby, chhah Mercury flyby, aur ion thrusters jo saalon tak chalte
+rahe. Poori kahani: EP73 (10:34).
+
+Caption file: narration beat S02 in ep73_production_notes/NARRATION_HINGLISH_voice00.txt
+Hashtags: #BepiColombo #Mercury #ESA #JAXA #Space #Hinglish
+
+--------------------------------------------------------------------
+SHORT 2 — ep73_short2.mp4  (30.37 s, 2.2 MB)
+--------------------------------------------------------------------
+Source beat: S04 — separation, 9 December 2026.
+Caption arc: "Nau December: do spacecraft alag hue." (9 Dec 2026 / 22:47
+UTC) → "Mio ki awaaz: Usuda, Japan." (23:37 UTC) → "MPO ki awaaz:
+New Norcia." (00:36 UTC, 10 Dec)
+
+Title:
+8,847 km upar, do spacecraft alag ho gaye.
+
+Description:
+9 December 2026, 22:47 UTC. Mercury se 8,847 kilometre upar ek blade ne
+wires kaate aur spring ne MPO aur Mio ko alag push kiya. Pehla signal
+Japan ke Usuda station par 23:37 UTC, doosra New Norcia par 00:36 UTC.
+Pehli baar Mercury ko do spacecraft orbit kar rahe hain.
+
+Hashtags: #BepiColombo #Mercury #Mio #MPO #ESA #JAXA #Hinglish
+
+--------------------------------------------------------------------
+SHORT 3 — ep73_short3.mp4  (31.97 s, 2.7 MB)
+--------------------------------------------------------------------
+Source beat: S06 — the MOSIF sunshield question, stated as open.
+Caption arc: "Solah December: MOSIF." (16 Dec 2026 / sunshield) →
+"Telemetry ne haan kaha. Baad mein shak." (open / indirect data) →
+"Aage: eclipses aur conjunction."
+
+Title:
+Sunshield alag hua ya nahi? ESA ke paas abhi jawab nahi.
+
+Description:
+16 December 2026: Mio ka sunshield MOSIF alag hona tha. Initial telemetry
+ne kaha ho gaya; baad ke indirect data ne shak paida kiya ki woh abhi bhi
+juda hua hai. ESA kehta hai spacecraft theek hai. Aage lambi eclipses aur
+solar conjunction wait kar rahe hain.
+
+NOTE: yeh short sirf wahi kehta hai jo ESA ne kaha — "fail" nahi.
+
+Hashtags: #BepiColombo #MOSIF #Mercury #ESA #Space #Hinglish
+
+--------------------------------------------------------------------
+POSTING ORDER / NOTES
+--------------------------------------------------------------------
+1. Short 1 (launch/cruise) — 2 days before the main upload.
+2. Short 2 (separation) — upload day + 2 hours.
+3. Short 3 (MOSIF) — upload day + 2 days.
+Pinned comment on every short: full episode link + image credits.
+Captions: YouTube auto + manual Hinglish (beats S02/S04/S06 in NARRATION_HINGLISH_voice00.txt).
+Do not add music over these; the mix already carries the bed.

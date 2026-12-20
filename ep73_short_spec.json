@@ -1,0 +1,172 @@
+{
+ "ep": 73,
+ "title": "BepiColombo: Two Spacecraft Around Mercury",
+ "tagline": "9-10 December 2026 \u2014 MPO aur Mio alag hue",
+ "cta": "Mercury par pehle kya dekhna chahenge \u2014 poles ki barf, ya loha ka core? Comments mein likhiye.",
+ "outro_sub": "Sources and image credits: description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep73v",
+ "music": "/home/user/.cache/ep73/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 34.0,
+ "gap": 5.5,
+ "out": "/tmp/ep73_ignored.mp4",
+ "short_prefix": "/home/user/ep73_short",
+ "short_chapters": [
+  "S02",
+  "S04",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep73/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/stack.jpg",
+     "caption": "Ek launch. Ek stack. Aath saal.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "20 Oct 2018",
+      "Ariane 5, Kourou"
+     ],
+     "dim": null,
+     "crop": [
+      0,
+      0,
+      1540,
+      1575
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/venus2.jpg",
+     "caption": "Ek Earth flyby, do Venus flyby.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "1 + 2",
+      "flybys"
+     ],
+     "dim": null,
+     "crop": [
+      1540,
+      472,
+      2800,
+      1575
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/mio.jpg",
+     "caption": "Ion thrusters: saalon tak.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "solar-electric",
+      "propulsion"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep73/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/merctrue.jpg",
+     "caption": "Nau December: do spacecraft alag hue.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "9 Dec 2026",
+      "22:47 UTC"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/mio.jpg",
+     "caption": "Mio ki awaaz: Usuda, Japan.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "23:37 UTC",
+      "first signal"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/stack.jpg",
+     "caption": "MPO ki awaaz: New Norcia.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "00:36 UTC",
+      "10 Dec"
+     ],
+     "dim": null,
+     "crop": [
+      0,
+      0,
+      1540,
+      1575
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep73/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/stack.jpg",
+     "caption": "Solah December: MOSIF.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "16 Dec 2026",
+      "sunshield"
+     ],
+     "dim": null,
+     "crop": [
+      0,
+      0,
+      1540,
+      1575
+     ]
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/mag.jpg",
+     "caption": "Telemetry ne haan kaha. Baad mein shak.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "open",
+      "indirect data"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep73/plate/globe.jpg",
+     "caption": "Aage: eclipses aur conjunction.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  }
+ ]
+}

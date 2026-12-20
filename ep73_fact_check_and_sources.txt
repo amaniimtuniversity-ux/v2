@@ -1,0 +1,71 @@
+UNSEEN REALITY — EPISODE 73 — FACT CHECK AND SOURCES
+Title: "BepiColombo: Two Spacecraft Around Mercury"
+Peg: 9–10 December 2026 — MPO and Mio separated in Mercury orbit.
+Checked 2026-12-20.
+
+CLAIM BY CLAIM
+--------------
+1. BepiColombo is an ESA/JAXA mission, launched 20 October 2018 on Ariane 5
+   (VA245) from Kourou, French Guiana, at 01:45 UTC. — ESA.
+2. It travelled as one stack: Mercury Transfer Module (MTM), ESA's Mercury
+   Planetary Orbiter (MPO) and JAXA's Mercury Magnetospheric Orbiter (Mio),
+   with Mio carried inside the MOSIF sunshield. Cruise used solar-electric
+   (ion) propulsion plus one Earth flyby, two Venus flybys and six Mercury
+   flybys. — ESA mission pages.
+3. MTM separation: 3 September 2026, 12:00 UTC. MPO then took over steering
+   the stack on approach. — ESA arrival timeline.
+4. Mercury orbit insertion: 21 November 2026, 18:24 UTC, burn started at an
+   altitude of 635 km. First interplanetary use of "weak stability capture"
+   (capture helped by the Sun's gravity, i.e. a three-body effect). — ESA;
+   Wikipedia summary of the ESA updates.
+5. The insertion burn was interrupted by a software problem; the stack entered
+   safe mode and achieved roughly 77% of the planned velocity change. Result:
+   a 75-hour orbit instead of the planned 58-hour orbit. The remaining sequence
+   was re-planned with no additional thruster burns, and the fifth and final
+   orbit-insertion burn (MOI-5) was completed by 7 December 2026. — ESA.
+6. MPO–Mio separation: 9 December 2026, 22:47 UTC, at 8,847 km above Mercury.
+   Separation used a blade to cut the wire holding them, then a spring to push
+   them apart. Confirmation sequence: Doppler indication at 22:59 UTC, first
+   Mio signal at JAXA's Usuda Deep Space Center at 23:37 UTC, first MPO signal
+   at ESA's New Norcia station at 00:36 UTC on 10 December. — ESA live updates.
+7. Mio is the first spin-stabilised spacecraft to orbit Mercury; it generates
+   its own power from solar cells on its eight sides and will extend two booms
+   and four wire antennas. — ESA.
+8. MOSIF ejection was scheduled for 16 December 2026. Initial telemetry
+   suggested separation, but later analysis of indirect observables suggested
+   MOSIF was still attached to MPO; ESA reported the spacecraft healthy and the
+   arrival phase on track, with long eclipses and a solar conjunction ahead.
+   — ESA updates; treated in the episode as an OPEN issue, not as a failure.
+9. MPO reaches its final science orbit around 10 March 2027; the science phase
+   begins 6 April 2027. — ESA arrival timeline.
+10. Mercury facts used: diameter 4,880 km (smallest planet); one orbit of the
+    Sun in 88 days; one solar day about 176 Earth days; iron core extends to
+    roughly 85% of the planet's radius; surface temperature about 430 °C by day
+    and −180 °C at night; essentially no atmosphere (a thin exosphere); solar
+    irradiance at Mercury is up to about 10 times Earth's. — NASA/ESA fact sheets.
+11. Polar water ice: MESSENGER (in orbit 2011–2015) confirmed water ice in
+    permanently shadowed polar craters, matching radar-bright deposits; the ice
+    is covered by a darker, organic-rich layer in places. Mariner 10 (1974–75)
+    flew past Mercury only; MESSENGER was the first orbiter. — NASA/JHUAPL.
+
+WHAT THE EPISODE DOES NOT CLAIM
+-------------------------------
+- That the mission has failed because of MOSIF. ESA says the spacecraft is
+  healthy; the episode says exactly that and calls the sunshield question open.
+- That BepiColombo has already produced its science results. Science starts
+  April 2027.
+- Any number for how much the orbit insertion "missed by" beyond the reported
+  ~77% of planned velocity change.
+
+SOURCES
+-------
+- ESA, "Latest updates: BepiColombo's arrival at Mercury" —
+  https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury
+- ESA, "BepiColombo arrival at Mercury timeline" —
+  https://www.esa.int/media/bepicolombo-arrival-at-mercury-timeline
+- ESA, "BepiColombo orbiters to separate on 9–10 December" (4 Dec 2026) —
+  https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december
+- Wikipedia, BepiColombo (arrival-phase timeline table), used as an index to the
+  ESA updates above.
+- NASA/JHUAPL MESSENGER pages, Mercury fact sheet (diameter, rotation, core,
+  temperatures, polar ice).

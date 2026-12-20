@@ -1,0 +1,139 @@
+UNSEEN REALITY — EPISODE 73
+NARRATION — HINGLISH, voice-00
+Title (English): "BepiColombo: Two Spacecraft Around Mercury"
+Hook: 9–10 December 2026 — MPO and Mio separate in Mercury orbit.
+Rule: 10 spoken beats. S02 / S04 / S06 are SHORT-SAFE.
+Everything past is past tense; the one open problem (MOSIF) is stated as open.
+
+====================================================================
+S00 — HOOK (target 34 s)
+====================================================================
+Nau December, raat, gyarah baje ke kareeb. Mercury ke orbit mein, duniya
+se sau crore kilometre door — aur wahan se ek signal aaya.
+
+BepiColombo do hisson mein bat gaya. Ek European orbiter, ek Japanese
+orbiter. Dono ab alag-alag chalenge, ek hi chhote se grah ke around.
+
+Yeh pehli baar hua hai — kisi ne Mercury ko do spacecraft se ek saath
+nahi dekha. Aur yeh planet, jiske upar se hum sirf guzarte rahe, aakhir
+thahra.
+
+====================================================================
+S01 — MERCURY KYUN (target 32 s)
+====================================================================
+Mercury solar system ka sabse chhota grah hai — chaar hazaar aath sau
+sattar kilometre, duniya se lagbhag do guna chhota. Sooraj ka ek chakkar
+sirf assi aath din mein.
+
+Lekin uska ek din — sooraj ke hisaab se — ek sau chhihattar duniya ke
+din ka hai. Uska core loha ka hai — radius ke lagbhag assee pandrah percent tak.
+Din mein temperature chaar sau tees degree, raat mein minus ek sau assi.
+Aur phir bhi, uske poles par barf hai. Woh baad mein.
+
+Loha itna zyada kyun? Yeh sawaal pachaas saal purana hai. Mercury
+kajawal jawab doh raha hai.
+
+====================================================================
+S02 — SHORT 1: SAFAR (target 26 s)  [SHORT-SAFE]
+====================================================================
+Bees October, do hazaar atharah. Kourou, French Guiana — Ariane paanch.
+
+BepiColombo ek saath launch hui: Mercury Transfer Module, MPO, aur Mio —
+Mio ek sunshield ke andar chhupi hui. Do rocket nahi. Ek stack.
+
+Rasta aath saal ka. Ek Earth flyby, do Venus flyby, chhah Mercury
+flyby — aur ion thrusters, jo din-raat, saalon tak chalte rahe.
+
+====================================================================
+S03 — ARRIVAL (target 38 s)
+====================================================================
+September do hazaar chhabbis: transfer module alag hua, aur MPO ne
+steering sambhal li.
+
+Ikkis November, atharah baje chobis minute UTC: Mercury ne stack ko apni
+orbit mein pakad liya — sirf chhe sau paintis kilometre upar. Aur yeh
+nayi vidhi se hua: weak stability capture. Sooraj aur Mercury ki gravity
+milkar spacecraft ko dheere se pakadti hai — pehli baar kisi ne
+interplanetary mission mein isse use kiya.
+
+Lekin sab theek nahi chalа. Thrusters ne expected se kam dhamaka diya —
+poore burn ka sirf sattar-saat percent. Spacecraft safe mode mein chala
+gaya. Phir bhi capture ho gaya: pachhattar ghante ki orbit, jabki plan
+atthavan ghante ka tha. Baaki burns phir bhi kiye gaye — saat December tak
+saare paanch.
+
+====================================================================
+S04 — SHORT 2: ALAG HONA (target 27 s)  [SHORT-SAFE]
+====================================================================
+Nau December, baais baje saintalis minute UTC. Mercury se aath hazaar
+aath sau saintalis kilometre upar.
+
+Dono spacecraft ke beech ke wires ek blade ne kaat diye, aur ek spring ne
+dono ko alag push kar diya. Pehle Doppler signal — speed mein chhota sa
+dhakka. Phir Mio ki awaaz Japan ke Usuda station par. Aur MPO ki awaaz
+Europe ke New Norcia antenna par.
+
+Mio aaj pehli baar apni bijli se chal rahi hai.
+
+====================================================================
+S05 — MPO AUR MIO (target 34 s)
+====================================================================
+Dono ka kaam alag hai.
+
+Mio — Japanese orbiter — ghoomta hua spacecraft hai: spinning stabilised.
+Pehli baar aisa spacecraft Mercury ke around hai. Iski aath taraf solar
+cells hain, aur do booms aur chaar wire antennas khulenge. Iska kaam:
+Mercury ka magnetic field, aur uska magnetosphere.
+
+MPO — European orbiter — bada hai, aur zyada paas se dekhega. Gyara
+instruments: camera, laser altimeter, spectrometers, aur ek
+magnetometer. Surface ka naqsha, andar ka structure, aur bahar ka
+plasma.
+
+====================================================================
+S06 — SHORT 3: MOSIF (target 28 s)  [SHORT-SAFE]
+====================================================================
+Solah December: ek aur stage — Mio ka sunshield, MOSIF, alag hona tha.
+
+Initial telemetry ne kaha: ho gaya. Lekin agle dinon mein indirect data
+ne shak paida kiya ki MOSIF abhi bhi MPO se juda hua hai. ESA ne kaha:
+spacecraft theek hai, mission track par hai — par yeh sawaal khula hai.
+
+Aage do mushkil padav hain: lambi eclipses, aur sooraj ke peeche se
+guzarna. Us dauran duniya se radio link kat jaayega.
+
+====================================================================
+S07 — BARF AUR LAGHU (target 32 s)
+====================================================================
+Mercury ke baare mein ek ajeeb baat: uske poles par barf hai.
+
+Sooraj wahan kabhi seedha nahi padta — craters itne gehre hain ki unke
+andar hamesha andhera rehta hai. Radar ne wahan chamakti deposits
+dekheen. MESSENGER, jo do hazaar gyara se pandrah tak Mercury par
+ghoomta raha, usne confirm kiya: paani ki barf, aur uske saath organic
+material.
+
+Ek taraf chaar sau tees degree. Doosri taraf, hamesha andhera, aur barf.
+BepiColombo ko itni asliyat ki tasveerein chahiye — mirrors, craters,
+aur woh baraf.
+
+====================================================================
+S08 — AAGE KYA (target 31 s)
+====================================================================
+Ab kaam shuru hota hai — asli science abhi baaki hai.
+
+MPO das March tak apni science orbit mein pahunchega — Mercury se zyada
+paas. Aur chhe April, do hazaar sattais se science phase shuru.
+
+Mission ek saal ke liye design hai, extension ki ummeed ke saath. Mercury par garmi chaar sau tees degree tak, aur sooraj
+ki roshni duniya se lagbhag das guna. Har instrument ko thanda rakhna
+khud ek mission hai.
+
+====================================================================
+S09 — OUTRO + SAWAAL (target 27 s)
+====================================================================
+Aath saal ka safar. Ek transfer module, ek sunshield, do spacecraft.
+Ek planet jiske paas koi hawa nahi, aur phir bhi uske poles par barf hai.
+
+Sawaal: Mercury par aap pehle kya dekhna chahenge — uske craters ki
+andar ki barf, ya uska ajeeb loha ka core? Comments mein likhiye.
