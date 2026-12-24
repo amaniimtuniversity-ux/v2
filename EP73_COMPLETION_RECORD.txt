@@ -86,24 +86,25 @@ music bed Crypto/Fretless/Snowdrop with 0.13/0.215 ducking pattern.
 ====================================================================
 PUBLISHING
 ====================================================================
-DECISION (user, 2026-12-20): DO NOT PUSH. Episode 73 stays in the workspace
-only — master, three shorts, thumbnail and all kits remain local files.
-No further upload attempts are to be made with the current token (it is a
-read-only fine-grained PAT; every write returns 403).
-EP72 videos were deleted on the user's order; EP73 videos are KEPT.
+PUBLISHED 2026-12-20 to https://github.com/amaniimtuniversity-ux/v2
+Release: ep73  (release id 496319630)
+URL: https://github.com/amaniimtuniversity-ux/v2/releases/tag/ep73
+Assets (all verified with a range GET -> HTTP 206):
+  ep73_mercury.mp4  38,859,771 B
+  ep73_short1.mp4    1,617,658 B
+  ep73_short2.mp4    2,159,133 B
+  ep73_short3.mp4    2,698,669 B
+Repo: initial push of local history to `main` (commit 4a63dcc) + tag `ep73`.
+Local copies deliberately KEPT in the workspace (user's instruction).
+EP72 videos were deleted on the user's order and were never uploaded.
 
-Inventory kept in /home/user:
-  ep73_mercury.mp4  634.10 s  38,859,771 B  -17.0 LUFS
-  ep73_short1.mp4    28.77 s   1,617,658 B
-  ep73_short2.mp4    30.37 s   2,159,133 B
-  ep73_short3.mp4    31.97 s   2,698,669 B
-  ep73_thumbnail.jpg, youtube kit, shorts kit, fact-check, credits,
-  duplicate check, narration, specs (ur_studio/ep73_spec.json,
-  ep73_short_spec.json).
-ur_repo/publish_ep.sh is left in place but unused.
+Tooling note: the new fine-grained token has Contents + Releases write on
+`amaniimtuniversity-ux/v2`; the old repo `v` remains read-only for this token.
+ur_repo/publish_ep.sh now points at v2 and keeps local files unless
+PURGE_LOCAL=1 is set.
 
 ====
-WHILE WAITING ON THE TOKEN
+WORKSPACE NOTE
 ====================================================================
 Workspace is at ~130 MB (snapshot budget ~128 MB). EP72's four MP4s
 (42 MB, never uploaded) are the easiest thing to drop if more room is needed.

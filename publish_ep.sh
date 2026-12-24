@@ -12,7 +12,7 @@ EP="${1:?usage: publish_ep.sh <EP> [release title] [body]}"
 TITLE="${2:-EP$EP}"
 EXTRA="${3:-}"
 TAG="ep$EP"
-REPO="amaniimtuniversity-ux/v"
+REPO="amaniimtuniversity-ux/v2"
 API="https://api.github.com/repos/$REPO"
 TOKEN=$(cat /home/user/.github_token)
 cd /home/user/ur_repo
@@ -61,6 +61,6 @@ for f in "${FILES[@]}"; do
 done
 if [ "$ok" != "1" ]; then echo "VERIFY FAILED — local MP4s kept"; exit 1; fi
 
-echo "== 5. delete local MP4s =="
-rm -f "${FILES[@]}"
+echo "== 5. local MP4s kept (set PURGE_LOCAL=1 to delete) =="
+[ "${PURGE_LOCAL:-0}" = "1" ] && rm -f "${FILES[@]}" || true
 echo "DONE — https://github.com/$REPO/releases/tag/$TAG"
