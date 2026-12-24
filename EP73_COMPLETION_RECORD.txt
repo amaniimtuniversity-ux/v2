@@ -86,17 +86,23 @@ music bed Crypto/Fretless/Snowdrop with 0.13/0.215 ducking pattern.
 ====================================================================
 PUBLISHING
 ====================================================================
-Target: GitHub release `ep73` on amaniimtuniversity-ux/v, assets
-ep73_mercury.mp4 + ep73_short1/2/3.mp4.
-Status: BLOCKED — /home/user/.github_token is a fine-grained PAT with read-only
-permissions (every write returns 403 "Resource not accessible by personal
-access token"). EP72 was deliberately not uploaded per the user's instruction.
-Script ready: ur_repo/publish_ep.sh <EP> "<title>" "<body>" (push → tag →
-release → upload → range-GET verify 206 → delete local MP4s).
-Unblock: Contents: Read and write + Releases: Read and write on the token,
-or a classic token with `repo`.
+DECISION (user, 2026-12-20): DO NOT PUSH. Episode 73 stays in the workspace
+only — master, three shorts, thumbnail and all kits remain local files.
+No further upload attempts are to be made with the current token (it is a
+read-only fine-grained PAT; every write returns 403).
+EP72 videos were deleted on the user's order; EP73 videos are KEPT.
 
-====================================================================
+Inventory kept in /home/user:
+  ep73_mercury.mp4  634.10 s  38,859,771 B  -17.0 LUFS
+  ep73_short1.mp4    28.77 s   1,617,658 B
+  ep73_short2.mp4    30.37 s   2,159,133 B
+  ep73_short3.mp4    31.97 s   2,698,669 B
+  ep73_thumbnail.jpg, youtube kit, shorts kit, fact-check, credits,
+  duplicate check, narration, specs (ur_studio/ep73_spec.json,
+  ep73_short_spec.json).
+ur_repo/publish_ep.sh is left in place but unused.
+
+====
 WHILE WAITING ON THE TOKEN
 ====================================================================
 Workspace is at ~130 MB (snapshot budget ~128 MB). EP72's four MP4s
