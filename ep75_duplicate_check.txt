@@ -1,0 +1,41 @@
+UNSEEN REALITY — EPISODE 75 — DUPLICATE CHECK
+Run 2026-12-24, before render. Compared with all 32 archived specs
+(ep37…ep74): 1,463 prior captions and their plate references.
+
+1) TOPIC
+   Roman has never been an episode, and neither has any Roman first-image
+   story. Nearest neighbours:
+   - EP49 Quasars / EP58 Gravitational Lensing / EP57 EHT — black-hole and
+     galaxy-scale astronomy, not a new survey telescope.
+   - EP46 Gaia, EP47 CMB, EP48 GRBs — different instruments and questions.
+   Explorers mentioned (Webb, Euclid) appear only as context, never as the
+   subject. This is the channel's first "new telescope, first light" episode.
+
+2) CAPTIONS
+   Exact + substring scan of 42 EP75 captions against 1,463 prior captions.
+   First pass flagged three interlude one-liners reused from earlier episodes
+   ("Ek rocket." from EP74, "Ek launch." from EP73, "Aur ek sawaal." from
+   EP64's "Aur ek sawaal khaali."). All were rewritten before render:
+     X1: "Ek Falcon Heavy." / "Ek nazar." / "Aur poora aasman."
+     X2: "Ek jhund." / "Ek payload." / "Aur ek naya sawaal."
+     X3: "Ek nebula." / "Ek liftoff." / "Do galaxies."
+   Re-scan: 0 cross-episode duplicates and 0 repeated captions inside the
+   episode.
+
+3) PLATES
+   13 plates / 42 shots:
+     carina 7 · montage 6 · core 5 · encaps 4 · abell 4 · orion 3 · corona 3 ·
+     lmc 2 · launch 2 · fairing 2 · fornax 2 · ascent 1 · coronb 1
+   No basename collides with any earlier episode's plate set.
+
+4) POLICY CHECKS
+   - No artist's concepts. NASA publishes several Roman illustrations; none
+     were downloaded or used. Every space-borne plate is real mission data.
+   - Every ground plate is a real NASA photograph (launch, fairing,
+     encapsulation).
+   - Mosaic ragged edges (Carina, LMC, Abell, Fornax) are left visible on
+     purpose: they are the shape of the real observation.
+   - The coronagraph plates are frames from NASA's released suppression
+     sequence, not recreations.
+
+RESULT: CLEAR TO RENDER.

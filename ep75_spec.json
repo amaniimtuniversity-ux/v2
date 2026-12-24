@@ -1,0 +1,562 @@
+{
+ "ep": 75,
+ "title": "Roman: The Telescope That Sees Everything",
+ "tagline": "7 December 2026 \u2014 saat pehli tasveerein, das arab pixel",
+ "cta": "Ek hi frame mein poora aasman dikhe to aap sabse pehle kahan dekhna chahenge? Comments mein likhiye.",
+ "outro_sub": "Sources and image credits: description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep75",
+ "music": "/home/user/.cache/ep75/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 34.0,
+ "gap": 5.5,
+ "out": "/home/user/ep75_roman.mp4",
+ "short_prefix": "/home/user/ep75_short",
+ "short_chapters": [
+  "S02",
+  "S04",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/home/user/.cache/ep75/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/montage.jpg",
+     "caption": "Saat December, do hazaar chhabbis. Saat tasveerein.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "7 Dec 2026",
+      "first images"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/core.jpg",
+     "caption": "Sabse badi: das arab pixel. Ek frame, teen crore taare.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "10 bn",
+      "pixels"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/carina.jpg",
+     "caption": "Yeh naya telescope hai \u2014 Roman.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2.4 m",
+      "mirror"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/home/user/.cache/ep75/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/encaps.jpg",
+     "caption": "Taqat do cheezon se: roshni, aur aasman ka kitna hissa.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "300 MP",
+      "wide field camera"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/carina.jpg",
+     "caption": "Mirror Hubble jitna. Camera sau guna zyada aasman.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "100x",
+      "Hubble field of view"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/montage.jpg",
+     "caption": "Mahino ka kaam, ghanton mein.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "~1000x",
+      "survey speed"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "audio": "/home/user/.cache/ep75/audio/X1.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/ascent.jpg",
+     "caption": "Ek Falcon Heavy.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/carina.jpg",
+     "caption": "Ek nazar.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/lmc.jpg",
+     "caption": "Aur poora aasman.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep75/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/launch.jpg",
+     "caption": "Tees August, do hazaar chhabbis. Falcon Heavy.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "30 Aug 2026",
+      "launch"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/fairing.jpg",
+     "caption": "Fairing par sirf ek naam: ROMAN.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "LC-39A",
+      "Kennedy Space Center"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/encaps.jpg",
+     "caption": "Andar: do point chaar metre ka mirror, teen sau megapixel.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "15 yrs",
+      "assembly"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/home/user/.cache/ep75/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/carina.jpg",
+     "caption": "Pehli tasveer: Carina Nebula.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "9 hrs",
+      "3 fields of view"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/montage.jpg",
+     "caption": "Ek arab pixel. Do million se zyada taare.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "19,000 sq ly",
+      "coverage"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/carina.jpg",
+     "caption": "Beech mein Gum chhattis \u2014 gas ka gubbara.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Gum 31",
+      "bubble"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep75/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/core.jpg",
+     "caption": "Doosri: hamari galaxy ka dil.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "26,000 ly",
+      "galactic centre"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/abell.jpg",
+     "caption": "Athais field, das arab pixel, teen crore taare.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "28",
+      "fields of view"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/core.jpg",
+     "caption": "Yahan se Roman ek lakh se zyada exoplanet dhundega.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "100,000+",
+      "expected planets"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "audio": "/home/user/.cache/ep75/audio/X2.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/abell.jpg",
+     "caption": "Ek jhund.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/fairing.jpg",
+     "caption": "Ek payload.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/core.jpg",
+     "caption": "Aur ek naya sawaal.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep75/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/orion.jpg",
+     "caption": "Orion Nebula: pandrah sau praksh varsh door.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "10 hrs",
+      "8 fields"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/fornax.jpg",
+     "caption": "Fornax A aur NGC 1317: do galaxies, ek frame.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "65 M ly",
+      "distance"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/abell.jpg",
+     "caption": "Abell 3128: galaxies ka jhund, aath sau million praksh varsh.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "800 M ly",
+      "cluster"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep75/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/corona.jpg",
+     "caption": "Saatvi tasveer: ek taara, jo dheere dheere ghayab hota hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Beta Carinae",
+      "113 ly"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/coronb.jpg",
+     "caption": "Coronagraph: dark hole khodna.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "99.9999%",
+      "starlight cancelled"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/corona.jpg",
+     "caption": "Asli lakshya taara nahi \u2014 uske grah hain.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "10 lakh guna",
+      "fainter"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/home/user/.cache/ep75/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/core.jpg",
+     "caption": "Roman dark energy aur dark matter naapega.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "dark energy",
+      "mission goal"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/abell.jpg",
+     "caption": "Das saal, wahi aasman, baar baar.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/carina.jpg",
+     "caption": "Microlensing: woh grah jo roshni nahi dete.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "audio": "/home/user/.cache/ep75/audio/X3.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/orion.jpg",
+     "caption": "Ek nebula.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/launch.jpg",
+     "caption": "Ek liftoff.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/fornax.jpg",
+     "caption": "Do galaxies.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/home/user/.cache/ep75/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/montage.jpg",
+     "caption": "Data khula hai: Roman Research Nexus.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "open",
+      "archive"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/encaps.jpg",
+     "caption": "Koi exclusive time nahi. Jaise hi process, waise hi public.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "8 Dec 2026",
+      "raw data public"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/lmc.jpg",
+     "caption": "Nancy Grace Roman: Hubble ki \"ma\".",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "1 Jan 2027",
+      "science ops"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/home/user/.cache/ep75/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/carina.jpg",
+     "caption": "Do point chaar metre. Teen sau megapixel.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/orion.jpg",
+     "caption": "Aur ek instrument jo taare ko ghayab kar deta hai.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/montage.jpg",
+     "caption": "Aap sabse pehle kahan dekhna chahenge?",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "audio": "/home/user/.cache/ep75/audio/X4.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/encaps.jpg",
+     "caption": "Ek fairing.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/corona.jpg",
+     "caption": "Ek taara.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/montage.jpg",
+     "caption": "Aur saat tasveerein.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  }
+ ]
+}

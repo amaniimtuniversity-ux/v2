@@ -1,0 +1,124 @@
+{
+ "ep": 75,
+ "title": "Roman: The Telescope That Sees Everything",
+ "tagline": "7 December 2026 \u2014 saat pehli tasveerein, das arab pixel",
+ "cta": "Ek hi frame mein poora aasman dikhe to aap sabse pehle kahan dekhna chahenge? Comments mein likhiye.",
+ "outro_sub": "Sources and image credits: description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep75",
+ "music": ".cache/ep75/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 2.0,
+ "outro": 2.0,
+ "gap": 1.2,
+ "out": "/home/user/ep75_short.mp4",
+ "short_prefix": "/home/user/ep75_short",
+ "short_chapters": [
+  "S02",
+  "S04",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep75/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/launch.jpg",
+     "caption": "Tees August, do hazaar chhabbis. Falcon Heavy.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/fairing.jpg",
+     "caption": "Fairing par sirf ek naam: ROMAN.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/encaps.jpg",
+     "caption": "Andar: do point chaar metre ka mirror, teen sau megapixel.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep75/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/core.jpg",
+     "caption": "Doosri: hamari galaxy ka dil.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/abell.jpg",
+     "caption": "Athais field, das arab pixel, teen crore taare.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/core.jpg",
+     "caption": "Yahan se Roman ek lakh se zyada exoplanet dhundega.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep75/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/corona.jpg",
+     "caption": "Saatvi tasveer: ek taara, jo dheere dheere ghayab hota hai.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/coronb.jpg",
+     "caption": "Coronagraph: dark hole khodna.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep75/plate/corona.jpg",
+     "caption": "Asli lakshya taara nahi \u2014 uske grah hain.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  }
+ ]
+}

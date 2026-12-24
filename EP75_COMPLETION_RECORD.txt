@@ -1,0 +1,66 @@
+UNSEEN REALITY — EPISODE 75 — COMPLETION RECORD
+====================================================================
+Episode        EP75
+Title          Roman: The Telescope That Sees Everything
+Subject        Nancy Grace Roman Space Telescope — the first images
+Peg            7 December 2026, AGU, San Francisco (NASA release 26-101)
+Produced       2026-12-24
+Runtime        634.82 s = 10:34.8
+Structure      14 chapters (10 spoken beats + 4 music interludes), 42 shots
+Voice          Hinglish, voice-00, 10 narration clips (280.2 s of speech)
+Music          Kevin MacLeod — Snowdrop / Fretless / Crypto (CC BY 4.0),
+               crossfaded bed with -4 dB interlude lift
+Loudness       -16.9 LUFS integrated (measured with ebur128)
+
+MASTER
+  ep75_roman.mp4 — 52,118,613 B, 1080p30, H.264 crf 34, AAC 112k
+  (rendered at crf 31 in segments, then delivered at crf 34 for size;
+   first pass was 318.8 MB before re-encode)
+
+SHORTS (1080×1920, H.264 crf 37)
+  ep75_short1.mp4   25.20 s   1,399,862 B   "Roman ka ghar"
+  ep75_short2.mp4   33.89 s   3,425,725 B   "Das arab pixel"
+  ep75_short3.mp4   36.77 s   1,511,239 B   "Taara ghayab"
+
+THUMBNAIL
+  ep75_thumbnail.jpg  1280×720  "10 BILLION PIXELS / EK FRAME"
+                      over the Roman Carina Nebula mosaic
+
+ASSETS — 13 plates, 42 shots (all NASA, public domain, no artist's concepts)
+  carina ×7 · montage ×6 · core ×5 · encaps ×4 · abell ×4 · orion ×3 ·
+  corona ×3 · lmc ×2 · launch ×2 · fairing ×2 · fornax ×2 · ascent ×1 ·
+  coronb ×1
+
+CHECKS PASSED
+  [x] fact check — 14 claims, each sourced (ep75_fact_check_and_sources.txt)
+  [x] credits and licences (ep75_CREDITS_AND_LICENSES.txt)
+  [x] duplicate check against 1,463 prior captions from 32 earlier specs
+      (ep75_duplicate_check.txt) — 3 hits found, all rewritten, re-scan clean
+  [x] no artist's concepts / no synthetic telescopes
+  [x] no repeated caption inside the episode; no two adjacent shots share a plate
+  [x] audio integrated loudness -16.9 LUFS
+  [x] 11-frame visual QC across the timeline; 6-frame QC on short 2
+  [x] spec JSONs saved: ur_studio/ep75_spec.json, ep75_short_spec.json
+
+KIT FILES
+  ep75_youtube_upload_kit.txt   title options, description, chapters, tags,
+                                pinned comment, upload settings
+  ep75_shorts_reels_kit.txt     3 shorts: hooks, titles, descriptions, tags,
+                                3-day posting plan
+  ep75_fact_check_and_sources.txt
+  ep75_CREDITS_AND_LICENSES.txt
+  ep75_duplicate_check.txt
+  ep75_RELEASE_NOTES.md
+  ep75_production_notes/NARRATION_HINGLISH_voice00.txt  (full script, 10 beats)
+
+PUBLISHING
+  Repo        amaniimtuniversity-ux/v2
+  Release     tag ep75
+  Assets      ep75_roman.mp4, ep75_short1.mp4, ep75_short2.mp4,
+              ep75_short3.mp4
+  Verified    range GET 206 on all four assets
+
+NOTES
+  The local master was removed after the release was verified, to stay inside
+  the workspace snapshot budget — exactly as EP73 and EP74 were handled. The
+  full master lives in the release and can be re-downloaded any time.

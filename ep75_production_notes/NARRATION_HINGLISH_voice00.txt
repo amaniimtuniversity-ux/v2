@@ -1,0 +1,145 @@
+UNSEEN REALITY — EPISODE 75
+NARRATION — HINGLISH, voice-00
+Title (English): "Roman: The Telescope That Sees Everything"
+Hook: 7 December 2026 — seven first images, largest over 10 billion pixels.
+Rule: 10 spoken beats. S02 / S04 / S06 are SHORT-SAFE.
+
+====================================================================
+S00 — HOOK (target 34 s)
+====================================================================
+Saat December, do hazaar chhabbis. NASA ne saat tasveerein dikhayin.
+
+Sabse badi tasveer mein das arab pixels hain — itne ki aapka phone use
+poora khol hi nahi sakta. Ek hi frame mein teen crore taare.
+
+Yeh naya telescope hai: Nancy Grace Roman Space Telescope. Hubble jitna
+bada mirror, lekin Hubble se sau guna zyada aasman ek saath.
+
+Aur yeh sirf shuruaat hai. Asli science ek January se shuru hogi.
+
+====================================================================
+S01 — ROMAN KYUN ALAG HAI (target 34 s)
+====================================================================
+Telescope ki taqat do cheezon se aati hai: kitni roshni aaye, aur kitna
+aasman ek saath dikhe.
+
+Roman ka mirror do point chaar metre ka hai — bilkul Hubble jitna. Woh
+bhi utna hi sharp dikhega. Lekin uska camera: teen sau megapixel. Ek
+frame mein poore chaand se bhi zyada aasman.
+
+Iska matlab: jo kaam Hubble ko mahino mein karta, Roman woh kuchh
+ghanton mein. NASA kehta hai survey sau guna tez — kuch hisaab se hazaar
+guna.
+
+====================================================================
+S02 — SHORT 1: LAUNCH (target 27 s)  [SHORT-SAFE]
+====================================================================
+Tees August, do hazaar chhabbis. Kennedy Space Center. Falcon Heavy.
+
+Roman ek payload fairing ke andar tha — bada, safed, aur uspar sirf ek
+naam likha: ROMAN.
+
+Aur uske andar woh cheez thi jo pichhle pandrah saal se ban rahi thi:
+do point chaar metre ka mirror, aur teen sau megapixel ka camera — duniya
+ka sabse bada space camera.
+
+====================================================================
+S03 — CARINA (target 34 s)
+====================================================================
+Pehli tasveer: Carina Nebula. Lagbhag aath hazaar praksh varsh door.
+
+Roman ne yahan teen field of view liye, aur nau ghante mein ek arab
+pixel ki mosaic bana di. Puraane telescope ko isi resolution mein mahina
+se zyada lagta. Isme do million se zyada taare hain — janm lete,
+bade hote, aur marte hue.
+
+Beech mein ek bubble hai: Gum chhattis. Woh gas ka gubbara hai jo wahan
+ke bahut bade, bahut garam taaron ki radiation ne phula diya.
+
+Yeh wahi Carina hai jise Webb ne dikhaya tha — bas Roman ne uske aage ka
+pooora ilaka bhi saath le liya.
+
+====================================================================
+S04 — SHORT 2: GALACTIC CENTRE (target 28 s)  [SHORT-SAFE]
+====================================================================
+Doosri tasveer: hamari galaxy ka dil. Chhabbis hazaar praksh varsh door.
+
+Athalais field of view, das arab pixel, aur teen crore taare. Yeh ab tak
+ka sabse bada galactic centre ka naqsha hai.
+
+Aur ek ajeeb baat: Roman isi ilake ko hazaaron baar dekhega. Har baar
+thoda badlav, thoda naya taara — aur woh chhoti si chamak jo exoplanet
+banati hai.
+
+NASA ka andaza: Roman ek lakh se zyada naye exoplanet dhundega, aur
+unme se zyadatar isi ek jagah se.
+
+====================================================================
+S05 — ORION, FORNAX, ABELL (target 34 s)
+====================================================================
+Teesri: Orion Nebula — hamare ghar ke paas, lagbhag pandrah sau praksh
+varsh door. Aath field of view, das ghante. Woh hi "talwar" jisme naye
+taare ban rahe hain.
+
+Chauthi: Fornax A aur NGC ek hazaar teen sau sattrah — do galaxies,
+pausath million praksh varsh door, ek hi frame mein. Kisi doosre
+telescope ko iske sau tukde chahiye hote.
+
+Paanchvi: Abell teen hazaar ek sau atthais — galaxies ka jhund, aath sau
+million praksh varsh door. Aur ek aur: Large Magellanic Cloud ka core,
+do point paanch terabyte data.
+
+====================================================================
+S06 — SHORT 3: CORONAGRAPH (target 28 s)  [SHORT-SAFE]
+====================================================================
+Saatvi tasveer sabse ajeeb hai. Yeh ek taara hai — Beta Carinae — jo
+dheere dheere ghayab hota hai.
+
+Roman ke paas space ka pehla adjustable coronagraph hai. Uske andar
+hazaaron chhote actuators lage hain, jo mirror ko har second thoda
+moddte hain, aur taare ki roshni ko cancel karte hain. Team ise "dark
+hole khodna" kehti hai.
+
+Nateeja: taare ki roshni ka ninee point nine nine nine nine — matlab
+das lakh guna — hata diya gaya.
+
+Kyun? Kyunki asli lakshya taara nahi, uske saath chhupe hue grah hain.
+
+====================================================================
+S07 — ROMAN KA ASLI KAAM (target 32 s)
+====================================================================
+Aur yeh sab ek bade sawaal ke liye hai: duniya kaise chalti hai?
+
+Roman dark energy aur dark matter ko naapega — un cheezon ko jo dikhti
+nahi, par poore universe ka hisaab badalti hain. Das saal tak woh aasman
+ki ek badi jagah ko baar baar dekhega, aur har badlav note karega.
+
+Microlensing se woh un grahon ko pakdega jo roshni nahi dete. Aur
+coronagraph se woh un grahon ki tasveer lene ki koshish karega jo apne
+taare ke bilkul paas hain.
+
+====================================================================
+S08 — DATA KHULA HAI (target 33 s)
+====================================================================
+Ab woh baat jo is channel par hum har baar kehte hain: data.
+
+Roman ka saara data khula hai — jaise hi process hota hai, archive mein
+chala jaata hai. Naam hai Roman Research Nexus. Hubble aur Webb par
+kuchh mahine scientists ke paas rehte hain; Roman par nahi.
+
+Saat December ke pehle images ka raw data agle din public ho gaya tha.
+Aur poori science operations ek January, do hazaar sattais se shuru.
+
+Naam? Nancy Grace Roman — woh astronaut nahi thi, woh Hubble ki
+"ma" kehlati hain. Unhone pachaas ke dashak mein is telescope ki neev
+rakhi thi.
+
+====================================================================
+S09 — OUTRO + SAWAAL (target 27 s)
+====================================================================
+Do point chaar metre ka mirror. Teen sau megapixel. Das arab pixel ki
+ek tasveer. Aur ek instrument jo taare ko ghayab kar deta hai — sirf
+uske grah dekhne ke liye.
+
+Sawaal aapke liye: agar aap ek hi frame mein poora aasman dekh sakein,
+aap sabse pehle kahan dekhna chahenge? Comments mein likhiye.

@@ -1,0 +1,83 @@
+UNSEEN REALITY — EPISODE 75 — YOUTUBE UPLOAD KIT
+====================================================================
+
+TITLE (choose one)
+  1. Roman Ne Aasman Khol Diya: 10 Arab Pixel Ki Ek Tasveer | First Images
+  2. NASA's Roman Telescope Just Sent Its First Images — Aur Woh 10 Billion
+     Pixels Ka Hai
+  3. Roman Space Telescope: Saat Tasveerein Jo Sab Kuch Badal Dengi
+
+RECOMMENDED: option 1. "Roman" is in the first two words, the number is the
+hook, and "First Images" tells the browsing viewer it is new.
+
+--------------------------------------------------------------------
+DESCRIPTION
+--------------------------------------------------------------------
+7 December 2026 ko NASA ne Nancy Grace Roman Space Telescope ki pehli saat
+tasveerein dikhayin. Sabse badi tasveer mein 10 arab pixels hain — 300
+million taare, ek hi frame mein.
+
+Is video mein: Roman Hubble se alag kaise hai, Carina Nebula ka billion-pixel
+mosaic, galactic centre ka 10-billion-pixel naqsha, Fornax A, Abell 3128,
+Large Magellanic Cloud, aur woh ajeeb instrument jo taare ki roshni ka
+99.9999% hata deta hai — coronagraph.
+
+Chapters
+00:00  Saat tasveerein
+00:42  Hubble ka bada bhai
+01:15  Interlude
+02:17  Launch: 30 August 2026
+02:43  Carina Nebula
+03:22  Galactic centre
+03:58  Interlude
+04:59  Orion, Fornax A, Abell 3128
+05:41  Coronagraph: dark hole
+06:19  Dark energy aur dark matter
+06:52  Interlude
+07:53  Data khula hai
+08:34  Kya baaki hai
+08:59  Interlude
+10:00  Sawaal
+
+Sawaal: ek hi frame mein poora aasman dikhe to aap sabse pehle kahan dekhna
+chahenge? Comments mein likhiye.
+
+Sources: NASA (release 26-101), NASA Science — Roman first images,
+Spaceflight Now, Scientific American.
+
+Images: NASA / NASA-STScI — public domain. Music: Kevin MacLeod
+(incompetech.com), CC BY 4.0. Data: NASA / STScI.
+
+Unseen Reality — space, Hinglish mein, sirf asli data se.
+
+--------------------------------------------------------------------
+TAGS
+--------------------------------------------------------------------
+roman space telescope, nancy grace roman, roman first images, nasa roman,
+carina nebula, galactic center, coronagraph, dark energy, exoplanets,
+microlensing, nasa 2026, space telescope, james webb comparison, hinglish
+science, unseen reality
+
+--------------------------------------------------------------------
+PINNED COMMENT
+--------------------------------------------------------------------
+Chhoti si clarification: "10 arab pixel" = 10 billion pixels — galactic
+centre wali tasveer. Carina ka mosaic 1 arab pixel ka hai, LMC ka data 2.5
+terabyte. Roman ka data khula hai (Roman Research Nexus) — link description
+mein hai. Aap kahan dekhna chahenge pehle?
+
+--------------------------------------------------------------------
+THUMBNAIL
+--------------------------------------------------------------------
+ep75_thumbnail.jpg — 1280×720, Carina Nebula on the right, "10 BILLION
+PIXELS / EK FRAME" in the brand type.
+
+UPLOAD SETTINGS
+  Category        Science & Technology
+  Language        Hindi (audio: Hinglish)
+  Captions        auto + manual SRT from the narration file
+  Visibility      Public, schedule 18:00 IST
+  End screen      subscribe + previous episode (EP74 NISAR)
+  Playlist        "Space Telescopes" + "2026 Missions"
+  Age             not made for kids
+  Monetisation    no third-party content claimed (all NASA PD / CC BY 4.0)

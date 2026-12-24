@@ -1,0 +1,58 @@
+UNSEEN REALITY — EPISODE 75 — CREDITS AND LICENSES
+"Roman: The Telescope That Sees Everything"
+
+IMAGES — NASA photographs and NASA/STScI science products only. No artist's
+concepts were used.
+-------------------------------------------------------------------------------
+launch      Nancy Grace Roman Space Telescope launch, Falcon Heavy, 30 Aug 2026
+            NASA (NHQ202608300017) — public domain
+ascent      Roman's ascent, 30 August 2026
+            NASA (NHQ202608300003) — public domain
+fairing     Roman's payload fairing with the telescope name, Kennedy Space
+            Center, 24 August 2026
+            NASA/KSC (KSC-20260824-PH-SER02_0001) — public domain
+encaps      Roman inside the payload fairing, 21 August 2026
+            NASA/KSC (KSC-20260821-PH-SER01_0004) — public domain
+carina      Roman first image: Carina Nebula Complex (billion-pixel mosaic)
+            NASA/STScI — public domain
+core        Roman first image: Milky Way galactic centre (10+ billion pixels)
+            NASA/STScI — public domain
+orion       Roman first image: Orion Nebula
+            NASA/STScI — public domain
+lmc         Roman first image: Large Magellanic Cloud core
+            NASA/STScI — public domain
+abell       Roman first image: galaxy cluster Abell 3128
+            NASA/STScI — public domain
+fornax      Roman first image: Fornax A (NGC 1316) and NGC 1317
+            NASA/STScI — public domain
+corona      Roman Coronagraph Instrument test on Beta Carinae — starlight
+            suppression in progress (frame from NASA's released clip)
+            NASA/STScI — public domain
+coronb      Same sequence, star suppressed further
+            NASA/STScI — public domain
+montage     NASA's collage of all seven first images
+            NASA/STScI — public domain
+
+All plates cropped, colour-graded, vignetted and lettered by the Unseen Reality
+plate pipeline. Astronomical colours are the mission's own composite colour
+coding; we did not recolour the data.
+
+MUSIC
+-----
+"Snowdrop", "Fretless", "Crypto" — Kevin MacLeod (incompetech.com)
+CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+
+NARRATION
+---------
+Synthetic voice (Hinglish), generated for this channel.
+
+FACTS
+-----
+NASA, NASA Science, Spaceflight Now, Scientific American.
+Full list in ep75_fact_check_and_sources.txt.
+
+ATTRIBUTION BLOCK FOR THE DESCRIPTION
+-------------------------------------
+Images: NASA, NASA/STScI (Roman first images, launch and KSC integration
+photographs — public domain). Music: Kevin MacLeod — incompetech.com
+(CC BY 4.0). Mission data: NASA / Space Telescope Science Institute.

@@ -1,0 +1,69 @@
+UNSEEN REALITY — EPISODE 75 — FACT CHECK AND SOURCES
+Title: "Roman: The Telescope That Sees Everything"
+Peg: NASA's Nancy Grace Roman Space Telescope — first images, 7 December 2026.
+Checked 2026-12-24.
+
+CLAIM BY CLAIM
+--------------
+1. Roman launched 30 August 2026 on a SpaceX Falcon Heavy from Launch Complex
+   39A, Kennedy Space Center. — NASA; launch photos NHQ20260830xxxx.
+2. NASA released seven first images on 7 December 2026 at the American
+   Geophysical Union meeting in San Francisco. — NASA release 26-101.
+3. Primary mirror 2.4 m — the same size as Hubble's; image sharpness
+   comparable to Hubble. — NASA.
+4. Wide Field Instrument: 300.8-megapixel near-infrared camera; field of view
+   0.28 square degrees, about 100 times larger than Hubble's imaging cameras;
+   Roman surveys roughly 1,000 times faster. — NASA.
+5. Carina Nebula Complex image: billion-pixel mosaic from 3 fields of view,
+   assembled in 9 hours (previous telescopes would have needed more than a
+   month at similar resolution); spans about 19,000 square light-years; about
+   7,500–8,500 light-years away (the narration says "about eight thousand");
+   more than 2 million stars; Gum 31 bubble sculpted by massive stars of
+   NGC 3324. — NASA; Spaceflight Now; Scientific American.
+6. Galactic centre image: more than 10 billion pixels across 28 fields of
+   view, roughly 300 million stars, about 26,000 light-years away; the region
+   where most of Roman's expected haul of more than 100,000 exoplanets should
+   come from; Roman will revisit it thousands of times. — NASA.
+7. Orion Nebula: about 1,300–1,500 light-years away; 8 overlapping fields;
+   imaged in about 10 hours. — NASA.
+8. Fornax A (NGC 1316) with NGC 1317: about 65 million light-years away,
+   captured in a single frame in 9 hours, where other telescopes would need
+   more than 100 images and over a month. — NASA.
+9. Abell 3128: galaxy cluster roughly 800 million light-years away. — NASA.
+10. Large Magellanic Cloud core: a 2.5-terabyte mosaic. — NASA.
+11. Coronagraph: suppressed more than 99.9999% of the light of Beta Carinae
+    (Miaplacidus, 113 light-years away) — a factor of about 10 million; first
+    adjustable coronagraph in space; deformable mirrors with thousands of
+    actuators; the team calls the process "digging the dark hole". NASA notes
+    this is a technology demonstration, not a search for life. — NASA;
+    Spaceflight Now; Scientific American.
+12. Mission goals: dark energy, dark matter, microlensing exoplanet census
+    (100,000+ expected), and coronagraph technology for future direct imaging.
+    — NASA.
+13. Data: Roman's observations go public through the Roman Research Nexus as
+    soon as they are processed, without the months of exclusive access Hubble
+    and Webb observers get; commissioning data were released 8 December 2026;
+    full science operations expected by 1 January 2027. — NASA; Spaceflight
+    Now.
+14. Named after Nancy Grace Roman, NASA's first chief of astronomy, often
+    called the "mother of Hubble". — NASA history.
+
+WHAT THE EPISODE DOES NOT CLAIM
+-------------------------------
+- That Roman has already found exoplanets or measured dark energy. The
+  100,000+ figure is a projection.
+- That the coronagraph has imaged a planet. It has demonstrated starlight
+  suppression on a star with no known planets.
+- Any specific dark-energy result.
+
+SOURCES
+-------
+- NASA, "NASA Releases First Images From Nancy Grace Roman Space Telescope"
+  (release 26-101, 7 Dec 2026) — https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/
+- NASA Science, "Roman's First Images" —
+  https://science.nasa.gov/mission/roman-space-telescope/first-images/
+- Spaceflight Now, "First images from NASA's Roman Telescope capture
+  unprecedented detail of the cosmos" (7 Dec 2026).
+- Scientific American, "First images from NASA's Roman Space Telescope kick
+  off new astronomical era" (7 Dec 2026).
+- NASA image library (launch, encapsulation, fairing, AGU event photos).
