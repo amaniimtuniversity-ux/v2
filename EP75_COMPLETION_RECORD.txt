@@ -55,7 +55,9 @@ KIT FILES
 
 PUBLISHING
   Repo        amaniimtuniversity-ux/v2
-  Release     tag ep75
+  Release     tag ep75 (release id 496474788)
+  URL         https://github.com/amaniimtuniversity-ux/v2/releases/tag/ep75
+  Commit      7182cb1
   Assets      ep75_roman.mp4, ep75_short1.mp4, ep75_short2.mp4,
               ep75_short3.mp4
   Verified    range GET 206 on all four assets
