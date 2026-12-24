@@ -1,0 +1,138 @@
+UNSEEN REALITY — EPISODE 74
+NARRATION — HINGLISH, voice-00
+Title (English): "NISAR: The Satellite That Sees Through the Ice"
+Hook: 12-metre radar antenna, launched from India, now free for the world.
+Rule: 10 spoken beats. S02 / S04 / S06 are SHORT-SAFE.
+
+====================================================================
+S00 — HOOK (target 34 s)
+====================================================================
+Barah metre ka ek antenna. Ek drum jitna bada. Aur uske neeche, duniya ka
+sabse mehnga camera nahi — ek radar.
+
+Yeh satellite Hindustan se launch hua tha, tees July do hazaar pachees ko.
+Aur ab, December do hazaar chhabbis mein — jo isne dekha hai, woh sabke
+liye khula hai. Muft. Koi bhi download kar sakta hai.
+
+NISAR. NASA aur ISRO ka pehla joint satellite. Yeh duniya ki poori zameen
+aur barf ko, har baarah din mein, do baar naapta hai.
+
+====================================================================
+S01 — RADAR KYUN (target 33 s)
+====================================================================
+Ek normal camera badal ke socho. Raat ho gayi — kuch nahi dikhta. Baadal
+aa gaye — kuch nahi dikhta. Ped hain — neeche ki zameen nahi dikhti.
+
+Radar in teeno se nahi darta. Woh apna signal bhejta hai, aur uska
+wapsi aane ka tareeqa naapta hai. Isliye woh raat mein bhi dekhta hai,
+baadalon ke through bhi, aur hazaar kilometre door se.
+
+Aur sabse ajeeb baat: L-band radar ki wavelength pachees centimetre ki
+hai — itni lambi ki woh pattiyon aur barf ke andar ghus jaati hai.
+
+====================================================================
+S02 — SHORT 1: LAUNCH AUR ANTENNA (target 27 s)  [SHORT-SAFE]
+====================================================================
+Tees July, do hazaar pachees. Sriharikota. GSLV-F16.
+
+Andar ek satellite tha jo do mulkon ne milke banaya — NASA ka L-band
+radar, ISRO ka S-band radar. Pehli baar kisi free-flying mission mein
+dono ek saath.
+
+Aur uske saath ek reflector: barah metre ka drum, jo kholne par khulta
+hai. Itna bada radar antenna jo NASA ne kabhi space mein nahi bheja.
+
+====================================================================
+S03 — DO RADAR, DO NAZAR (target 34 s)
+====================================================================
+NISAR ke paas do aankhen hain.
+
+L-band — NASA JPL ka — pachees centimetre wavelength. Lambi. Ped ki chhat
+ke neeche se guzar kar zameen dekh leti hai. Barf ke andar bhi.
+
+S-band — ISRO ke Space Applications Centre ka — dus centimetre. Chhoti.
+Patti, fasal, mitti ki upar ki parat ke liye behtar.
+
+Dono milkar woh dikhate hain jo ek akela nahi dikha sakta. Aur orbit?
+Saat sau saintalis kilometre. Har baarah din, wahi jagah, wahi angle —
+isi liye do tasveeron ka farq naapna mumkin hai.
+
+====================================================================
+S04 — SHORT 2: PEHLA IMAGE (target 27 s)  [SHORT-SAFE]
+====================================================================
+Ikkis August, do hazaar pachees. Maine, America. Mount Desert Island.
+
+Ek radar image: kaala paani, hara jungle, aur gulabi rang mein ghar aur
+khali zameen. Paanch metre tak ki cheezein alag dikh rahi hain.
+
+Do din baad, North Dakota. Forest River ke kinare khet, gili zameen,
+aur gol-gol sinchai ke daayre — sab ek hi frame mein.
+
+Yeh pehli tasveerein thi. Aage bahut bada hisaab aane wala tha.
+
+====================================================================
+S05 — MEXICO CITY DO CENTIMETRE (target 33 s)
+====================================================================
+April do hazaar chhabbis. Mexico City.
+
+NISAR ne sheher ko mahino tak naapa. Nateeja: sookhe mausam mein sheher
+ki zameen har mahine do centimetre neeche dhas rahi hai. Do centimetre
+mahina. Sau saal se zameen ke andar se paani nikalne ka hisaab.
+
+Aur yeh sirf Mexico City nahi. Dilli, Jakarta, Tehran, Houston — duniya
+ke kai shehar dhas rahe hain. Ab pehli baar ek satellite hai jo yeh
+naap sakta hai, har baarah din, poori duniya ke liye.
+
+====================================================================
+S06 — SHORT 3: ANTARCTICA KA HUMMINGBIRD (target 28 s)  [SHORT-SAFE]
+====================================================================
+East Antarctica. Nunatak Zaterjavshijsja — barf ke beech nikla ek pahad.
+
+Optical camera se yahan sab safed dikhta hai. Bas safed. Lekin NISAR ke
+L-band radar ne barf ke andar jhaanka, aur jo nikla woh ek chidiya jaisa
+pattern tha — isliye scientists ne ise hummingbird kaha.
+
+Gulabi: chikni barf. Hara: daraarein. Safed: dono ka mel.
+
+Yeh sirf khoobsurti nahi hai. Barf ke andar ki daraarein batati hain ki
+glacier kis raftaar se khisak raha hai.
+
+====================================================================
+S07 — DATA SABKE LIYE (target 34 s)
+====================================================================
+Ab woh hissa jo aam taur par miss ho jaata hai: paisa.
+
+Iska data paid nahi hai. NISAR rozana darjanon terabyte data banata hai.
+January do hazaar chhabbis mein pachees sample products aaye. February
+mein ek lakh se zyada products — paanch sau terabyte.
+
+July do hazaar chhabbis mein poora L-band calibrated data public hua.
+November mein validated data. India ka S-band data Bhoonidhi portal par.
+America ka Alaska Satellite Facility par — muft, bina fees.
+
+Matlab: ek student, ek teacher, ek journalist — sab wahi data dekh
+sakte hain jo NASA dekh raha hai.
+
+====================================================================
+S08 — HINDUSTAN KE LIYE (target 33 s)
+====================================================================
+Aur India ke liye iska matlab kya hai?
+
+February mein NRSC ne NISAR ke data se central India aur Indo-Gangetic
+plain ki mitti ki nami ke naqshe banaye — sau metre ke grid par.
+
+Himalaya ke glaciers, jo crores logon ka paani hain — unke andar kya ho
+raha hai, woh ab naapa ja sakta hai.
+
+Bandh, sadak, nadi ka rasta, baadh ka paani — aur zalzale ke baad zameen
+kitni khiski. June do hazaar chhabbis ke Venezuela ke zalzale ke baad
+NISAR ne displacement ke naqshe kuchh hi dinon mein diye.
+
+====================================================================
+S09 — OUTRO + SAWAAL (target 27 s)
+====================================================================
+Do radar, ek barah metre ka antenna, aur ek hi maqsad: duniya ki zameen
+ka har chhota badlav, waqt ke saath, sabke liye khula.
+
+Sawaal aapke liye: agar aapke sheher ka koi hissa dhas raha ho — aap
+kaise pata lagayenge? Comments mein likhiye.

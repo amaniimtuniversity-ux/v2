@@ -1,0 +1,553 @@
+{
+ "ep": 74,
+ "title": "NISAR: The Satellite That Sees Through the Ice",
+ "tagline": "NASA + ISRO ka pehla joint radar \u2014 aur uska data free",
+ "cta": "Agar aapke sheher ka koi hissa dhas raha ho \u2014 aap kaise pata lagayenge? Comments mein likhiye.",
+ "outro_sub": "Sources and image credits: description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep74",
+ "music": "/home/user/.cache/ep74/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 34.0,
+ "gap": 5.5,
+ "out": "/home/user/ep74_nisar.mp4",
+ "short_prefix": "/home/user/ep74_short",
+ "short_chapters": [
+  "S02",
+  "S04",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/home/user/.cache/ep74/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/integrate.jpg",
+     "caption": "Barah metre ka antenna. Ek drum jitna bada.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "12 m",
+      "radar reflector"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/reflector.jpg",
+     "caption": "Camera nahi \u2014 radar.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "L-band",
+      "1.25 GHz, 25 cm"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/maine.jpg",
+     "caption": "Aur ab jo isne dekha hai, woh sabke liye khula hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "free",
+      "open data"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/home/user/.cache/ep74/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/antfacility.jpg",
+     "caption": "Raat. Baadal. Ped. Camera haar jaata hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "radar",
+      "bhejta hai, naapta hai"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/amazon.jpg",
+     "caption": "Radar wapas aane ka tareeqa naapta hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "25 cm",
+      "L-band wavelength"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/nd.jpg",
+     "caption": "Isliye woh andar tak dekhta hai.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "audio": "/home/user/.cache/ep74/audio/X1.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/amazon.jpg",
+     "caption": "Ek sheher.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/launch.jpg",
+     "caption": "Ek rocket.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/stack.jpg",
+     "caption": "Do mulk.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep74/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/launch.jpg",
+     "caption": "Tees July do hazaar pachees. Sriharikota.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "30 Jul 2025",
+      "GSLV-F16"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/fairing.jpg",
+     "caption": "Ek satellite, do radars: NASA ka aur ISRO ka.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "L + S",
+      "first free-flying mission"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/reflector.jpg",
+     "caption": "Reflector: barah metre, kholne par khulta hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "12 m",
+      "largest NASA radar reflector"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/home/user/.cache/ep74/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/antfacility.jpg",
+     "caption": "L-band: pachees centimetre. Ped ke neeche se zameen.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "L-band",
+      "NASA JPL"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/nd.jpg",
+     "caption": "S-band: dus centimetre. Patti, fasal, mitti.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "S-band",
+      "ISRO SAC"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/stack.jpg",
+     "caption": "Saat sau saintalis km. Har baarah din wahi jagah.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "747 km",
+      "12-day repeat"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep74/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/maine.jpg",
+     "caption": "Ikkis August: Mount Desert Island.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "21 Aug 2025",
+      "first image"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/nd.jpg",
+     "caption": "Do din baad: Forest River, North Dakota.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "23 Aug 2025",
+      "second image"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/amazon.jpg",
+     "caption": "Paanch metre tak ki cheezein alag.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "audio": "/home/user/.cache/ep74/audio/X2.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/deforest.jpg",
+     "caption": "Ek tasveer.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/maine.jpg",
+     "caption": "Do hafte baad.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/humming.jpg",
+     "caption": "Aur ek nayaa sawaal.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep74/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/mexico.jpg",
+     "caption": "April do hazaar chhabbis: Mexico City.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2 cm/month",
+      "subsidence"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/integrate.jpg",
+     "caption": "NISAR ne sheher ko mahino tak naapa.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/maine.jpg",
+     "caption": "Do tasveeron ka farq hi naap hai.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep74/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/humming.jpg",
+     "caption": "East Antarctica: barf ke beech ek pahad.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Nunatak",
+      "Zaterjavshijsja"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/nd.jpg",
+     "caption": "Optical mein sab safed. Radar ke andar \u2014 pattern.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "L-band",
+      "sees through ice"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/humming.jpg",
+     "caption": "Gulabi: chikni barf. Hara: daraarein.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "magenta / green",
+      "surface / volume"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/home/user/.cache/ep74/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/deforest.jpg",
+     "caption": "Ab sabse zaroori hissa: paisa.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "free",
+      "no fees"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/amazon.jpg",
+     "caption": "January: pachees sample. February: ek lakh products.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "500 TB",
+      "Feb 2026"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/integrate.jpg",
+     "caption": "July: L-band public. November: validated.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "6 Nov 2026",
+      "validated data"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "audio": "/home/user/.cache/ep74/audio/X3.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/arrive.jpg",
+     "caption": "Sriharikota.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/antfacility.jpg",
+     "caption": "Do lab, do mulk.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/humming.jpg",
+     "caption": "Aur ek barf ka pahad.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/home/user/.cache/ep74/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/arrive.jpg",
+     "caption": "Hindustan: NRSC, SAC, aur Bhoonidhi.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/antfacility.jpg",
+     "caption": "Indo-Gangetic plain: mitti ki nami, sau metre grid.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "100 m",
+      "soil moisture"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/deforest.jpg",
+     "caption": "Venezuela zalzala: displacement kuchh dinon mein.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "24 Jun 2026",
+      "earthquake"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/home/user/.cache/ep74/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/maine.jpg",
+     "caption": "Do radar. Ek maqsad.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/humming.jpg",
+     "caption": "Zameen ka har chhota badlav \u2014 sabke liye khula.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/integrate.jpg",
+     "caption": "Aapke sheher ka koi hissa dhas raha hai?",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "audio": "/home/user/.cache/ep74/audio/X4.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/launch.jpg",
+     "caption": "Ek GSLV.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/fairing.jpg",
+     "caption": "Do mulk, ek satellite.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/reflector.jpg",
+     "caption": "Aur ek drum.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+UNSEEN REALITY — EPISODE 74 — FACT CHECK AND SOURCES
+Title: "NISAR: The Satellite That Sees Through the Ice"
+Peg: NASA–ISRO NISAR — from launch (30 Jul 2025) to validated, free data (Nov 2026).
+Checked 2026-12-24.
+
+CLAIM BY CLAIM
+--------------
+1. NISAR = NASA-ISRO Synthetic Aperture Radar, the first joint NASA–ISRO
+   satellite mission. Launched 30 July 2025 on ISRO's GSLV-F16 from Satish
+   Dhawan Space Centre, Sriharikota. — NASA; ISRO.
+2. It carries two radars: NASA/JPL's L-band SAR (25 cm wavelength) and
+   ISRO/Space Applications Centre's S-band SAR (~10 cm). It is the first
+   free-flying mission to carry both. — NASA/JPL; ISRO.
+3. The radar reflector is a 12-metre (39 ft) drum-shaped antenna, the largest
+   radar reflector NASA has sent to space. — NASA/JPL.
+4. Orbit: 747 km Sun-synchronous, 12-day repeat cycle; images nearly all of
+   Earth's land and ice twice every 12 days, from near the South Pole to
+   77.5°N. Resolution about 5–10 m; it measures ground motion at centimetre
+   scale. — NASA/JPL; ASF NISAR User Guide.
+5. Radar sees through cloud and darkness, and L-band penetrates vegetation
+   canopies and, under some conditions, snow and ice. — NASA/JPL.
+6. First L-band images: 21 August 2025, Mount Desert Island, Maine; 23 August
+   2025, Forest River area, North Dakota. — NASA release 25-066 (Sep 2025).
+7. Mexico City: NISAR data showed parts of the city sinking about 2 cm per
+   month during the dry season (reported April 2026). — NASA/JPL/JPL-
+   processed NISAR analysis; "US-Indian Spacecraft Captures Mexico City
+   Subsidence" (PIA26709).
+8. Antarctica: the L-band radar image of Nunatak Zaterjavshijsja (East
+   Antarctica) resolves crevasses inside the ice; magenta = smoother surface
+   reflection, green = volume scattering from crevasses, white = mix. The
+   shape is described by the mission as resembling a hummingbird. — JPL,
+   21 July 2026 (PIA26617).
+9. Data releases: ~25 sample products on 23 January 2026; over 100,000
+   Level 1–3 BETA products (>500 TB) on 27 February 2026; global calibrated
+   L-band PROVISIONAL data from 20 July 2026 (acquisitions from 17 June
+   2026); VALIDATED Level 0–2 L-band products released 6 November 2026
+   (acquisitions from 21 October 2026), with a reprocessing campaign for
+   older data. India's S-band data goes out through ISRO's Bhoonidhi portal
+   (Cycle 25 began 8 July 2026); NASA's L-band through the Alaska Satellite
+   Facility DAAC. All free of charge. — NASA Earthdata; ASF; ISRO.
+10. Volume: science data on the order of dozens of terabytes per day. — NASA.
+11. India use: NRSC produced soil-moisture maps over central India and the
+    Indo-Gangetic plain from early NISAR data (February 2026) at ~100 m grid.
+    — reported via ISRO/NRSC coverage.
+12. Hazard use: after the 24 June 2026 Venezuela earthquakes, NISAR data were
+    used to map ground displacement (data from 25 and 30 June, compared with
+    13 and 18 June). — NASA Earthdata news (July 2026).
+
+WHAT THE EPISODE DOES NOT CLAIM
+-------------------------------
+- That NISAR can see through solid rock, or that it produces photographs.
+  It maps radar backscatter and surface motion.
+- Any specific subsidence number for Delhi, Jakarta, Tehran or Houston from
+  NISAR itself. The narration says such cities are sinking (long-established
+  fact from other geodetic data), not that NISAR has published those numbers.
+- That all historical data is already reprocessed; the reprocessing campaign
+  is ongoing.
+
+SOURCES
+-------
+- NASA/JPL, "US-India Satellite Delivers Data, Reveals 'Hummingbird' in
+  Antarctica" (21 Jul 2026) — https://www.jpl.nasa.gov/news/us-india-satellite-delivers-data-reveals-hummingbird-in-antarctica/
+- NASA, "NASA-ISRO Satellite Sends First Radar Images of Earth's Surface"
+  (release 25-066) — https://www.nasa.gov/news-release/nasa-isro-satellite-sends-first-radar-images-of-earths-surface/
+- NASA Earthdata, "NISAR L-Band Data Released, Expanding Record of Surface
+  Changes" (Jul 2026) — https://www.earthdata.nasa.gov/news/nisar-l-band-data-released-expanding-record-surface-changes
+- NASA Earthdata, "NISAR validated L-band data products are now available"
+  (6 Nov 2026) — https://www.earthdata.nasa.gov/data/alerts-outages/nisar-validated-l-band-data-products-now-available
+- ASF NISAR Data User Guide — https://nisar-docs.asf.alaska.edu/availability-overview/
+- NASA-ISRO SAR Mission status (Fringe 2026, ESA) — https://fringe2026.esa.int/iframe-agenda/files/ID_294.pdf
+- ISRO / Bhoonidhi portal — https://bhoonidhi.nrsc.gov.in

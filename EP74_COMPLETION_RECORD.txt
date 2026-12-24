@@ -1,0 +1,100 @@
+UNSEEN REALITY — EPISODE 74 — COMPLETION RECORD
+Closed 2026-12-24.
+
+TITLE      NISAR: The Satellite That Sees Through the Ice
+PEG        NASA–ISRO NISAR — launch (30 Jul 2025) to validated free data (Nov 2026)
+LENGTH     10:35 (635.5 s) — 14 chapters, 42 shots, 13 plates
+
+====================================================================
+DELIVERABLES
+====================================================================
+ep74_nisar.mp4                635.50 s   40,747,128 B   −16.9 LUFS
+                              1920x1080 30 fps, H.264 crf 36 + AAC 128k
+                              48 kHz, faststart
+ep74_short1.mp4                29.09 s    1,445,141 B   1080x1920
+ep74_short2.mp4                30.00 s    2,323,213 B   1080x1920
+ep74_short3.mp4                34.50 s    2,774,238 B   1080x1920
+ep74_thumbnail.jpg            1280x720   "SEES THROUGH THE ICE"
+ep74_youtube_upload_kit.txt   title, description, chapters, tags, pinned comment
+ep74_shorts_reels_kit.txt     3 shorts: titles, descriptions, posting order
+ep74_fact_check_and_sources.txt
+ep74_CREDITS_AND_LICENSES.txt
+ep74_duplicate_check.txt
+ep74_production_notes/NARRATION_HINGLISH_voice00.txt  (10 beats)
+ur_studio/ep74_spec.json      master spec (14 chapters)
+ur_studio/ep74_short_spec.json vertical spec (stat chips removed where the
+                              data product's own labels sat under them)
+
+====================================================================
+STRUCTURE (master timestamps)
+====================================================================
+0:00  intro card
+0:11  S00  Barah metre ka antenna
+0:46  S01  Radar kyun, camera kyun nahi
+1:19  X1   interlude
+2:22  S02  30 July 2025: Sriharikota
+2:52  S03  L-band aur S-band
+3:31  S04  Ikkis August: pehla radar image
+4:02  X2   interlude
+5:06  S05  Mexico City: 2 cm har mahina
+5:39  S06  East Antarctica ka hummingbird
+6:15  S07  Ab sabse zaroori hissa: paisa
+6:57  X3   interlude
+8:01  S08  Hindustan ke liye NISAR
+8:36  S09  Do radar, ek maqsad
+8:58  X4   interlude
+10:01 end card
+
+====================================================================
+STORY FACTS USED (all sourced)
+====================================================================
+- NISAR: first joint NASA–ISRO satellite; launched 30 Jul 2025, GSLV-F16,
+  Satish Dhawan Space Centre, Sriharikota.
+- Two radars: NASA/JPL L-band (25 cm) + ISRO/SAC S-band (~10 cm); first
+  free-flying mission with both.
+- 12-metre drum-shaped reflector — largest radar reflector NASA has flown.
+- 747 km Sun-synchronous orbit, 12-day repeat, near-global land/ice coverage
+  (to 77.5°N), 5–10 m resolution, centimetre-scale motion measurement.
+- First images: 21 Aug 2025 Mount Desert Island (Maine); 23 Aug 2025 Forest
+  River (North Dakota).
+- Mexico City: ~2 cm/month subsidence in the dry season (April 2026).
+- Antarctica: Nunatak Zaterjavshijsja L-band image, magenta = smooth ice,
+  green = crevasses, white = mix ("hummingbird", JPL, 21 Jul 2026).
+- Data: ~25 sample products (23 Jan 2026) → >100,000 BETA products over
+  500 TB (27 Feb 2026) → global calibrated L-band PROVISIONAL (20 Jul 2026,
+  acquisitions from 17 Jun 2026) → VALIDATED L0–L2 (6 Nov 2026, acquisitions
+  from 21 Oct 2026); reprocessing of older data ongoing. Free: ASF DAAC
+  (NASA) and Bhoonidhi (ISRO).
+- India: NRSC soil-moisture maps over central India / Indo-Gangetic plain
+  (~100 m grid, Feb 2026); after the 24 Jun 2026 Venezuela earthquakes NISAR
+  data mapped ground displacement within days.
+
+====================================================================
+WHAT WAS FIXED vs SHIPPED
+====================================================================
+Fixed during production:
+1. Four interlude one-liners reused verbatim from EP73 were caught by the
+   duplicate check before render and rewritten (X1, X3, X4).
+2. NASA "artist's concept" renders (PIA26285, PIA26492, PIA26493) were
+   downloaded and rejected — no CGI policy.
+3. The first reflector plate was the JPL team-at-monitors photo, not the
+   reflector; swapped to PIA26419 (reflector being loaded for its flight to
+   India) and rebuilt the plate.
+4. Vertical shorts: the 9:16 crop cut through the data products' own labels
+   and our stat chips sat on top of them. Stat chips were removed from the
+   label-heavy plates and the shorts rebuilt; QC'd at 12 frames.
+5. Encoding: radar textures are expensive. Master went 49.7 MB (crf 34) →
+   40.7 MB (crf 36, single generation from the 384 MB render, no re-encode
+   chain); shorts re-encoded at crf 37 from 44 MB to 6.5 MB total.
+6. Local EP73 master was deleted to stay inside the workspace snapshot
+   budget — it is published and verified on GitHub (release ep73).
+
+Shipped as planned: 14 chapters, 42 shots, 13 plates, Hinglish voice-00,
+music bed Snowdrop/Fretless/Crypto with 0.13 / 0.215 ducking.
+
+====================================================================
+PUBLISHING
+====================================================================
+Pushed to https://github.com/amaniimtuniversity-ux/v2 (same flow as EP73):
+release tag `ep74`, assets ep74_nisar.mp4 + ep74_short1/2/3.mp4, each verified
+with a range GET (expect 206). Local copies kept.

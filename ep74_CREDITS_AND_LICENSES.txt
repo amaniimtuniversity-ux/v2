@@ -1,0 +1,64 @@
+UNSEEN REALITY — EPISODE 74 — CREDITS AND LICENSES
+"NISAR: The Satellite That Sees Through the Ice"
+
+IMAGES — all real hardware photographs and real radar data products.
+No artist's concepts and no CGI were used (NASA offers several NISAR
+"artist's concept" renders; they were deliberately NOT used).
+-------------------------------------------------------------------------------
+launch      GSLV-F16 lifting off with NISAR, 30 July 2025
+            ISRO — GODL-India (Government Open Data Licence, India)
+fairing     PIA26611 — NISAR encapsulated in the payload fairing at the
+            Indian launch site
+            NASA/JPL-Caltech — public domain
+arrive      PIA26500 — NISAR arrives at the Indian launch site
+            NASA/JPL-Caltech — public domain
+stack       PIA25865 — main components of NISAR joined in the clean room
+            NASA/JPL-Caltech — public domain
+integrate   NISAR being integrated with the GSLV-F16 payload fairing
+            ISRO — GODL-India
+reflector   PIA26419 — the radar antenna reflector loaded for its flight back
+            to India
+            NASA/JPL-Caltech — public domain
+antfacility PIA26115 — NISAR in ISRO's Compact Antenna Test Facility
+            NASA/JPL-Caltech — public domain
+maine       PIA26616 — NISAR's first radar image: Mount Desert Island, Maine,
+            21 August 2025
+            NASA/JPL-Caltech — public domain
+nd          PIA26615 — first radar image of wetlands and farmland along the
+            Forest River, North Dakota, 23 August 2025
+            NASA/JPL-Caltech — public domain
+amazon      PIA26112 — radar image of Amazonian flooding (pre-launch example
+            of the kind of imagery NISAR produces)
+            NASA/JPL-Caltech — public domain
+deforest    PIA26111 — composite of Brazil's "arc of deforestation"
+            NASA/JPL-Caltech — public domain
+humming     PIA26617 — NISAR L-band radar image of Nunatak Zaterjavshijsja,
+            East Antarctica ("hummingbird")
+            NASA/JPL-Caltech — public domain
+mexico      PIA26709 — Mexico City land subsidence mapped with NISAR data
+            NASA/JPL-Caltech/David Bekaert — public domain
+
+Plates were cropped, colour-graded, vignetted and lettered by the Unseen
+Reality plate pipeline. Radar colours are the mission's own colour coding,
+not ours.
+
+MUSIC
+-----
+"Snowdrop", "Fretless", "Crypto" — Kevin MacLeod (incompetech.com)
+CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+
+NARRATION
+---------
+Synthetic voice (Hinglish), generated for this channel.
+
+FACTS
+-----
+NASA/JPL, NASA Earthdata, ASF NISAR User Guide, ISRO.
+Full list in ep74_fact_check_and_sources.txt.
+
+ATTRIBUTION BLOCK FOR THE DESCRIPTION
+-------------------------------------
+Images: NASA/JPL-Caltech (NISAR hardware and radar data products, public
+domain); ISRO / Department of Space, Government of India (GSLV-F16 launch
+and integration photographs, GODL-India). Music: Kevin MacLeod —
+incompetech.com (CC BY 4.0). Mission data: NASA and ISRO.

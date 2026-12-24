@@ -1,0 +1,139 @@
+{
+ "ep": 74,
+ "title": "NISAR: The Satellite That Sees Through the Ice",
+ "tagline": "NASA + ISRO ka pehla joint radar \u2014 aur uska data free",
+ "cta": "Agar aapke sheher ka koi hissa dhas raha ho \u2014 aap kaise pata lagayenge? Comments mein likhiye.",
+ "outro_sub": "Sources and image credits: description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep74v",
+ "music": "/home/user/.cache/ep74/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 34.0,
+ "gap": 5.5,
+ "out": "/tmp/ep74_ignored.mp4",
+ "short_prefix": "/home/user/ep74_short",
+ "short_chapters": [
+  "S02",
+  "S04",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep74/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/launch.jpg",
+     "caption": "Tees July do hazaar pachees. Sriharikota.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "30 Jul 2025",
+      "GSLV-F16"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/fairing.jpg",
+     "caption": "Ek satellite, do radars: NASA ka aur ISRO ka.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "L + S",
+      "first free-flying mission"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/reflector.jpg",
+     "caption": "Reflector: barah metre, kholne par khulta hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "12 m",
+      "largest NASA radar reflector"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep74/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/maine.jpg",
+     "caption": "Ikkis August: Mount Desert Island.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/nd.jpg",
+     "caption": "Do din baad: Forest River, North Dakota.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/amazon.jpg",
+     "caption": "Paanch metre tak ki cheezein alag.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep74/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/humming.jpg",
+     "caption": "East Antarctica: barf ke beech ek pahad.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Nunatak",
+      "Zaterjavshijsja"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/nd.jpg",
+     "caption": "Optical mein sab safed. Radar ke andar \u2014 pattern.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep74/plate/humming.jpg",
+     "caption": "Gulabi: chikni barf. Hara: daraarein.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "magenta / green",
+      "surface / volume"
+     ],
+     "dim": null
+    }
+   ]
+  }
+ ]
+}

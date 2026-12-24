@@ -1,0 +1,45 @@
+UNSEEN REALITY — EPISODE 74 — DUPLICATE CHECK
+Run 2026-12-24, before render. Compared with all 31 archived specs
+(ep37…ep73): 1,412 prior captions and their plate references.
+
+1) TOPIC
+   NISAR has never been an episode. Nearest neighbours:
+   - EP69 Bharati (Antarctica) — a ground station story, not a satellite story.
+   - EP68 Solar Storms — Sun/Earth, different instrument class.
+   - EP66 Chandrayaan-4 / EP63 Gaganyaan — lunar/crewed, different domain.
+   This is the channel's first Earth-observation satellite episode.
+
+2) CAPTIONS
+   Exact + substring scan of 42 EP74 captions against 1,412 prior captions.
+   First pass flagged 4 interlude one-liners that had been reused verbatim from
+   EP73 ("Ek grah.", "Ek launch.", "Ek launch site."). All four were rewritten
+   before render:
+     X1: "Ek sheher." / "Ek rocket." / "Do mulk."
+     X3: "Sriharikota." / "Do lab, do mulk." / "Aur ek barf ka pahad."
+     X4: "Ek GSLV." / "Do mulk, ek satellite." / "Aur ek drum."
+   Re-scan: 0 duplicate captions, and 0 repeated captions inside the episode.
+   The one remaining flagged string ("Aur ab jo isne dekha hai, woh sabke liye
+   khula hai." vs EP71's "Aur ab?") is a substring of a common phrase, not a
+   repeated caption.
+
+3) PLATES
+   13 plates / 42 shots:
+     maine 5 · humming 5 · integrate 4 · antfacility 4 · amazon 4 · nd 4 ·
+     reflector 3 · launch 3 · deforest 3 · stack 2 · fairing 2 · arrive 2 ·
+     mexico 1
+   Two basenames also exist in older episodes — checked individually:
+     launch.jpg — EP73's launch plates are BepiColombo/Ariane material;
+       EP74's is GSLV-F16 lifting off with NISAR on 30 July 2025.
+     stack.jpg — EP73 used the BepiColombo spacecraft stack in a test hall;
+       EP74 uses PIA25865, NISAR's components joined in a clean room.
+   No actual plate reuse.
+
+4) POLICY CHECKS
+   - No artist's concepts: NASA's PIA26285 / PIA26492 / PIA26493 "NISAR in
+     orbit" renders were downloaded and rejected for that reason.
+   - Radar products (maine, nd, amazon, deforest, humming, mexico) carry the
+     mission's own colour coding and labels; they are data, not infographics
+     we could have drawn ourselves.
+   - ISRO plates are GODL-India; NASA plates are public domain.
+
+RESULT: CLEAR TO RENDER.
