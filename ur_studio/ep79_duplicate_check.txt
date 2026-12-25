@@ -1,0 +1,78 @@
+UNSEEN REALITY — EPISODE 79
+DUPLICATE CHECK
+"NISAR: Dharti Ki Nabz" · run 2026-11-25
+
+====================================================================
+1. ON-SCREEN TEXT
+====================================================================
+Method: every caption in ep79_spec.json (42 shots) plus title, tagline and
+CTA — 45 strings — normalised (lowercase, punctuation stripped) and
+compared against all 1,788 strings from the 42 archived spec files in
+ur_repo/ur_studio/ (EP37–EP78).
+
+  exact matches with an earlier episode .......... 0
+  substring matches (len > 14 chars) ............. 0
+  duplicate captions inside EP79 ................. 0
+  same image in two consecutive shots ............ 0
+
+Collisions found and fixed during the build (recorded so they are not
+reintroduced):
+  · "Ek assembly." appeared twice (X2 and X4) → "Do hisse, ek satellite."
+  · "Ek antenna, do radar, aur ek sawaal." collided with EP72's "Ek antenna."
+    → "Ek reflector, do radar, aur ek sawaal."
+  · "April do hazaar chhabbis: Mexico City ka naqsha." collided with EP74's
+    "April do hazaar chhabbis: Mexico City." → "…NISAR ka pehla bada naqsha."
+  · "Tees July, Sriharikota: GSLV F-16…" contained EP74's "Sriharikota."
+    → rephrased without the place name (it stays in the VO and the stat).
+  · "Ek fairing." collided with EP75 → "Fairing band, payload andar."
+  · "Ek payload fairing." then collided with EP75's "Ek payload." → dropped.
+
+Plate balance across the 42 shots (12 plates):
+  mexico 4 · hummingbird 4 · arrive 4 · c20a 4 · mdi 4 · ndakota 4 ·
+  deploy 4 · italy 4 · join 3 · amazon 3 · fairing 2 · catf 2
+No plate is used more than four times; no plate is used twice in a row
+(verified across chapter boundaries too).
+
+====================================================================
+2. TOPIC / EDITORIAL OVERLAP
+====================================================================
+Nearest earlier episodes:
+  · EP66 Chandrayaan-4 (ISRO sample return) — shares ISRO imagery practice
+    (GODL-India credit block) but no subject overlap.
+  · EP71 Europa Clipper — also a "spacecraft heading somewhere" episode;
+    NISAR is an Earth-observation mission, so no share.
+  · EP63 Gaganyaan — ISRO rockets; NISAR's GSLV-F16 launch is mentioned,
+    not re-told.
+  · EP68 Solar storms — Earth-impact framing (space weather vs ground
+    motion). The "why it matters for India" beat is deliberately about
+    subsidence/landslide/monsoon, not storms.
+No earlier episode has used any NISAR image, the Mexico City subsidence map,
+the Antarctic hummingbird, or the Godavari delta (which is described in VO
+only).
+
+====================================================================
+3. IMAGE DUPLICATE CHECK (cross-episode)
+====================================================================
+All 12 plates are new files with 2023–2026 PIA/AFRC identifiers. EP63/EP66/
+EP67/EP69 used ISRO pictures of LVM3/PSLV, Chandrayaan-3 hardware and
+Antarctic stations; none of those files or subjects appear here. The only
+ISRO pictures in EP79 are NISAR-specific (shipping, fairing, antenna test
+facility, spacecraft assembly), first used in this episode.
+
+====================================================================
+4. TITLE / THUMBNAIL CHECK
+====================================================================
+No earlier title uses "Nabz", "Dharti ki nabz", or a 12-day framing.
+Thumbnail headline "HAR 12 DIN / DHARTI / BADALTI HAI" is unique across
+ep6*/ep7* upload kits.
+Similar-shape risk noted and accepted: EP68 ("The Day the Sun Could Switch
+Off the World") also uses an Earth-risk thumbnail; EP79's is a subsidence
+heat map, not a satellite/Aurora frame.
+
+====================================================================
+5. SHORTS CHECK
+====================================================================
+Three shorts, three different angles, none repeating an earlier short hook:
+  SHORT 1 (S02) antenna — "12 metre ka antenna, jo 19 km lamba hona chahiye tha"
+  SHORT 2 (S04) Mexico City — "sheher har mahine 2 cm neeche"
+  SHORT 3 (S06) India — "Godavari ka delta, aur muft data"

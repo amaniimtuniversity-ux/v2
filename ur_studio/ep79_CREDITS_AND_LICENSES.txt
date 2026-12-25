@@ -1,0 +1,100 @@
+UNSEEN REALITY — EPISODE 79
+CREDITS AND LICENSES
+Title: "NISAR: Dharti Ki Nabz" (English: "NISAR: The Radar That Counts Every 12 Days")
+Runtime: ~10:29 · 1080p30 · Hinglish narration (voice-00) · 42 shots / 14 chapters
+
+====================================================================
+1. IMAGERY — 12 PLATES, THREE LICENCE CLASSES
+====================================================================
+All images were taken from NASA's own distribution channels (NASA Image
+and Video Library via images-api.nasa.gov, and NASA Science Photojournal
+via science.nasa.gov). Each PIA record carries its own credit line, and
+NASA's Media Usage Guidelines state that third-party material appearing in
+NASA galleries remains the property of that party. The credits below are
+therefore quoted exactly as NASA publishes them.
+
+(a) NASA / JPL-Caltech — public domain, no conditions  [6 images]
+  PIA26612  "NISAR Team Deploys Radar Antenna Reflector"        2025-08-15
+            NASA/JPL-Caltech
+  PIA26616  "NASA-ISRO Radar Satellite Captures First Image of Mount Desert
+            Island"                                             2025-09-25
+            NASA/JPL-Caltech
+  PIA26615  "NASA-ISRO Radar Satellite Captures First Image of North Dakota
+            Wetland"                                             2025-09-25
+            NASA/JPL-Caltech
+  PIA26709  "US-Indian Spacecraft Captures Mexico City Subsidence" 2026-04-29
+            NASA/JPL-Caltech/David Bekaert
+  PIA26617  "NISAR's L-Band Radar Reveals 'Hummingbird' in Antarctica" 2026-07-21
+            NASA/JPL-Caltech
+  AFRC2026-0103-28 "NASA C-20A Enables Missions Advancing Earthquake Science"
+            2026-04-29 · NASA/Jim Ross
+
+(b) ISRO photographs distributed in NASA's gallery — GODL-India  [4 images]
+    (Government Open Data Licence – India; same basis as EP63 and EP66)
+  PIA26500  "NISAR Arrives at Indian Launch Site"                2025-06-12
+            ISRO
+  PIA26611  "NISAR Encapsulated in Payload Fairing at ISRO Launch Site"
+            2025-07-22 · ISRO
+  PIA26115  "NISAR Completes Trial in ISRO's Compact Antenna Test Facility"
+            2023-11-14 · ISRO
+  PIA25865  "Main Components of NISAR Satellite Joined"          2023-07-13
+            VDOS-URSC (ISRO)
+
+(c) NASA-distributed composites with co-credited producers  [2 images]
+  PIA26111  "Composite of Brazil's 'Arc of Deforestation' Shows Imagery
+            NISAR Will Deliver"                                  2023-10-27
+            Woodwell Climate Research Center / Earth Big Data
+  PIA21091  "NASA-Produced Maps Help Gauge Italy Earthquake Damage"
+            2016-10-05 · NASA/JPL-Caltech/JAXA/ASI
+
+    These two are reproduced from NASA's public gallery with the original
+    producers credited in full, for non-commercial educational use. They
+    are NOT covered by a blanket open licence; if this episode is ever
+    reused commercially, replace these two plates first.
+
+NOT USED, on purpose:
+  · Any ISRO S-band radar image (Godavari delta, Nagapattinam, Brahmaputra,
+    Greenland, Idaho, Indonesia) — those are ISRO products published on
+    Bhoonidhi/ISRO channels, not on NASA's gallery. The Godavari first
+    image is described in the narration but not shown.
+  · NASA artist's concepts PIA26285, PIA26492, PIA26493, PIA26496, PIA26613.
+
+Attribution line for the description:
+"Images: NASA/JPL-Caltech; ISRO (GODL-India); PIA26111 Woodwell Climate
+Research Center/Earth Big; PIA21091 NASA/JPL-Caltech/JAXA/ASI. NASA and
+ISRO do not endorse this video."
+
+====================================================================
+2. MUSIC
+====================================================================
+Kevin MacLeod (incompetech.com) — "Crypto", "Fretless", "Snowdrop"
+CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+Crossfaded into one bed; volume automated (ducked under narration, lifted
+in the four instrumental interludes).
+
+====================================================================
+3. VOICE
+====================================================================
+Synthetic narration (Unseen Reality Studio voice-00, Hinglish). Script by
+Unseen Reality Studio. No human voice performance.
+
+====================================================================
+4. EDITING, GRAPHICS, THUMBNAIL
+====================================================================
+Editing, title cards, lower-thirds, stat panels, captions, chapter
+structure, thumbnail and all text: Unseen Reality Studio, 2026.
+Thumbnail base image: PIA26709 "Mexico City Subsidence" (NASA/JPL-Caltech/
+David Bekaert) — the subsidence map, cropped and brightened, with added
+typography.
+
+====================================================================
+5. FACT SOURCES
+====================================================================
+Full numbered list in ep79_fact_check_and_sources.txt — NASA Science NISAR
+pages, NASA/JPL releases (29 Apr 2026, 21 Jul 2026), NASA Earthdata,
+NASA release 25-066, ISRO GSLV-F16/NISAR mission page and ISRO's reflector-
+deployment statement, NASA AFRC photo release.
+
+====================================================================
+If you reuse this video, credit "Unseen Reality" plus every credit line in
+section 1 (a)–(c).

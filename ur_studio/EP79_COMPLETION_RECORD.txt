@@ -1,0 +1,104 @@
+UNSEEN REALITY — EPISODE 79 COMPLETION RECORD
+Title: "NISAR: Dharti Ki Nabz"
+Completed: 2026-11-25 (Asia/Calcutta)
+
+====================================================================
+1. WHAT WAS SHIPPED
+====================================================================
+MASTER   ep79_nisar_dharti_ki_nabz.mp4
+         654.34 s (10:54) · 1920x1080 · 30 fps · H.264 High CRF 39
+         AAC 192 kbps 48 kHz · -17.3 LUFS
+         42,559,245 B (40.6 MiB) · 14 chapters / 42 shots / 4 interludes
+
+SHORTS   ep79_short1.mp4  30.37 s  1,708,516 B  (S02 · antenna)
+         ep79_short2.mp4  35.80 s  1,938,753 B  (S04 · Mexico City)
+         ep79_short3.mp4  32.29 s  2,502,842 B  (S06 · Godavari + free data)
+         All 1080x1920, CRF 40, AAC 112k
+
+THUMB    ep79_thumbnail.jpg  1280x720  374,559 B
+         PIA26709 Figure A (unlabelled subsidence map), "HAR 12 DIN /
+         DHARTI / BADALTI HAI", sub "Mexico City: 2 cm neeche, har mahine."
+
+TEXT     ep79_fact_check_and_sources.txt (11 sources, 27 numbered items)
+         ep79_CREDITS_AND_LICENSES.txt (three licence classes)
+         ep79_duplicate_check.txt
+         ep79_youtube_upload_kit.txt
+         ep79_shorts_reels_kit.txt
+         ep79_RELEASE_NOTES.md
+         ep79_narration_hinglish.txt
+         EP79_COMPLETION_RECORD.txt (this file)
+SPEC     ur_studio/ep79_spec.json, ur_studio/ep79_short_spec.json
+
+====================================================================
+2. TOPIC CHOICE
+====================================================================
+Chosen over: Europa Clipper's 3 Dec 2026 Earth flyby (already EP71),
+Voyager 1's one-light-day milestone (already EP72), Roman Space Telescope's
+first images (too fresh, thin sourcing). NISAR gives a mission with a full
+year of verified results, a strong India angle (GODL-India imagery, ISRO
+S-band, free data) and a Hinglish-first hook (subsidence + monsoon + free
+data). Coverage check against EP37-EP78 found no earlier NISAR episode.
+
+====================================================================
+3. LICENSING DECISION (worth remembering)
+====================================================================
+Imagery splits three ways and the credits file says so plainly:
+  · 6 NASA/JPL-Caltech images — public domain.
+  · 4 ISRO photographs that appear in NASA's own gallery — used under
+    GODL-India with attribution (same basis as EP63 and EP66). These carry
+    "photographer: ISRO" in NASA's metadata.
+  · 2 NASA-distributed composites with co-credited producers (PIA26111
+    Woodwell Climate Research Center/Earth Big; PIA21091 NASA/JPL-Caltech/
+    JAXA/ASI) — credited in full, flagged in the credits file as the two
+    plates to replace before any commercial reuse.
+ISRO's own S-band radar images (Godavari first image) were deliberately
+NOT shown; the narration describes them instead.
+
+====================================================================
+4. QUALITY GATES PASSED
+====================================================================
+[x] Every spoken number sourced (fact check A-D); withheld claims in E.
+[x] Captions: 45 strings vs 1,788 archived strings from 42 specs —
+    0 exact, 0 substring, 0 internal duplicates, 0 repeated adjacent images.
+[x] Six caption collisions fixed before render (Ek assembly / Ek antenna /
+    April do hazaar chhabbis / Sriharikota / Ek fairing / Ek payload).
+[x] Image-caption accuracy pass after the first QC sheet: the Mexico City
+    context line was sitting over a Maine coastline and the Himalaya line
+    over an Amazon mosaic — plates re-mapped, master re-rendered once.
+[x] Loudness -17.3 LUFS.
+[x] Master encoded at CRF 39 (not 33): radar speckle made CRF 33 a 74.5 MB
+    file and CRF 36 54.9 MB. Shorts at CRF 40 for the same reason.
+[x] QC frame sheets inspected for master and all three shorts.
+[x] Thumbnail rebuilt on the unlabelled Figure A base after the labelled
+    version made the type unreadable.
+
+====================================================================
+5. REPO / RELEASE
+====================================================================
+Repo:  https://github.com/amaniimtuniversity-ux/v2
+Tag:   ep79
+Release: https://github.com/amaniimtuniversity-ux/v2/releases/tag/ep79
+Commit:        (filled after push)
+Release id:    (filled after upload)
+Assets: master, 3 shorts, thumbnail — each verified with a range GET
+returning HTTP 206.
+
+====================================================================
+6. NOTES FOR THE NEXT EPISODE (EP80)
+====================================================================
+· bin/ffmpeg + ffprobe vanish on container reset — reinstall imageio-ffmpeg
+  and chmod +x both wrappers before anything else.
+· The interlude audio files (audio/X*.mp3) are NOT created by mkspec.py.
+  Forgetting them makes build_ep.py fail at the end of the master render,
+  after ~28 minutes of segment work. Create X1-X4 silence at the interlude
+  length BEFORE starting the render.
+· Short spec must carry workdir/music/music_vol/duck/tagline/cta/outro_sub/
+  motion/short_chapters, and seg_short must be deleted when plates change.
+· Radar / speckle-heavy imagery needs a much higher CRF than photo plates:
+  test a 60-second slice at the intended CRF before committing to a
+  full-length encode.
+· NASA Images API search misses many PIA images (e.g. NISAR subsidence,
+  the Antarctic "hummingbird"); search science.nasa.gov/photojournal
+  directly and pull from assets.science.nasa.gov.
+· Check each PIA record's "photographer" field — some NASA gallery images
+  are ISRO/third-party photographs and need GODL-India or explicit credit.

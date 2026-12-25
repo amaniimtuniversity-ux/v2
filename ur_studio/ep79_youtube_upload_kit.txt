@@ -1,0 +1,109 @@
+UNSEEN REALITY — EPISODE 79
+YOUTUBE UPLOAD KIT
+"NISAR: Dharti Ki Nabz" · ~10:54 · 1080p30
+
+====================================================================
+1. FILE TO UPLOAD
+====================================================================
+ep79_nisar_dharti_ki_nabz.mp4   (H.264, 1920×1080, 30 fps, AAC 192k)
+Thumbnail: ep79_thumbnail.jpg (1280×720)
+Poster frame suggestion: 00:00:08 (Mexico City subsidence map)
+
+====================================================================
+2. TITLE OPTIONS (A is the default)
+====================================================================
+A. NISAR: Woh Satellite Jo Har 12 Din Dharti Naapta Hai | NASA + ISRO
+B. Mexico City Har Mahine 2 cm Doob Rahi Hai — Aur Ek Radar Use Dekh Raha Hai
+C. Dharti Ki Nabz: NISAR, Antenna Aur Muft Data Ki Kahani
+
+====================================================================
+3. DESCRIPTION (paste as-is)
+====================================================================
+Dharti ki zameen har waqt hil rahi hai — kabhi saal mein do sentimeter,
+kabhi mahine mein do. Aur ab ek satellite hai jo yeh movement har baarah
+din naapta hai: badalon ke neeche se, raat mein, barf ke andar se bhi.
+
+NISAR — NASA-ISRO Synthetic Aperture Radar. Aadha India, aadha America.
+India ne rocket aur ek radar diya, America ne doosra radar aur 12 metre ka
+antenna. Is video mein: antenna kaise khula, radar doori kaise naapta hai,
+Mexico City ka dhasna, Antarctica ka "hummingbird", Godavari ka pehla
+S-band image, aur data — jo bilkul muft hai.
+
+00:00 Intro
+00:11 Dharti ki zameen hil rahi hai
+00:37 Tees July, Sriharikota
+01:09 Interlude
+02:29 Baarah meter ka antenna
+03:00 Do tasveerein, ek farq
+03:27 Mexico City, teen mahine
+04:04 Interlude
+05:23 Hummingbird, Antarctica
+05:55 Godavari ka delta
+06:28 Khatra aane se pehle
+06:52 Interlude
+08:12 Monsoon aur Himalaya
+08:38 Matlab aur sawaal
+09:01 Interlude
+
+NUMBERS IN THIS VIDEO (all sourced)
+· 747 km orbit, 12-day exact repeat, ~14 orbits a day
+· 12 m reflector on a 9 m boom; 240 km swath; 3–10 m resolution
+· L-band 24 cm (NASA) + S-band 9.4 cm (ISRO) — first satellite with both
+· 25 Oct 2025 – 17 Jan 2026: parts of Mexico City sinking >2 cm per month
+· 14 steps added to the base of the Angel of Independence
+· L-band data open since 20 July 2026 (ASF); S-band on ISRO's Bhoonidhi
+· Typical delivery 1–2 days, faster during disasters
+
+SOURCES
+NASA Science — NISAR mission overview and "About the NISAR Satellite" ·
+NASA/JPL "US-Indian Space Mission Maps Extreme Subsidence in Mexico City"
+(29 Apr 2026) · NASA/JPL "US-India Satellite Delivers Data, Reveals
+'Hummingbird' in Antarctica" (21 Jul 2026) · NASA release 25-066 (first
+radar images, 25 Sep 2025) · NASA Earthdata NISAR L-band release (22 Jul
+2026) · ISRO GSLV-F16/NISAR mission page and ISRO reflector-deployment
+statement · Pixalytics (28 Jul 2026) on the July data releases.
+Full fact-check file with every number: ep79_fact_check_and_sources.txt.
+
+IMAGES
+NASA/JPL-Caltech (PIA26612, PIA26616, PIA26615, PIA26709, PIA26617,
+AFRC2026-0103 — NASA/Jim Ross) · ISRO (GODL-India: PIA26500, PIA26611,
+PIA26115, PIA25865) · PIA26111 Woodwell Climate Research Center/Earth Big ·
+PIA21091 NASA/JPL-Caltech/JAXA/ASI. NASA and ISRO do not endorse this video.
+No artist's concepts, no CGI.
+
+MUSIC
+Kevin MacLeod (incompetech.com) — "Crypto", "Fretless", "Snowdrop" —
+CC BY 4.0 (creativecommons.org/licenses/by/4.0/)
+
+Sawaal aapke liye: agar aapko apne shehar ka ek naqsha milta jo har baarah
+din update hota hai — aap kaunsa ilaaka dekhte? Comments mein likhiye.
+
+#NISAR #NASA #ISRO #EarthObservation #Radar #Hinglish #UnseenReality
+
+====================================================================
+4. TAGS
+====================================================================
+nisar, nisar satellite, nasa isro, nisar hindi, dharti ki nabz, radar
+satellite, synthetic aperture radar, insar, mexico city subsidence, land
+subsidence india, antarctica hummingbird, godavari delta, bhoonidhi, asf
+nisar data, isro 2026, nasa 2026, earth observation hindi, science in hindi,
+unseen reality, nisar explained
+
+====================================================================
+5. SETTINGS
+====================================================================
+Category: Science & Technology · Video language: Hindi
+Audience: not made for kids · Comments: on · Licence: Standard YouTube
+End screen: subscribe + EP66 (Chandrayaan-4) + EP68 (Solar storms)
+Cards at 00:37, 03:27, 05:55 · No mid-roll before 02:29
+
+====================================================================
+6. PINNED COMMENT
+====================================================================
+Sources: NASA Science ke NISAR pages, NASA/JPL ki 29 April 2026 (Mexico
+City) aur 21 July 2026 ("hummingbird") releases, NASA ki 25 September 2025
+ki first-image release, NASA Earthdata ka 22 July 2026 ka L-band data
+release, aur ISRO ki GSLV-F16/NISAR mission page.
+Images: NASA/JPL-Caltech; ISRO (GODL-India); PIA26111 Woodwell/Earth Big;
+PIA21091 NASA/JPL-Caltech/JAXA/ASI. Koi number check karna ho to likhiye —
+source ke saath jawab dunga.

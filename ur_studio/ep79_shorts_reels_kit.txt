@@ -1,0 +1,92 @@
+UNSEEN REALITY — EPISODE 79
+SHORTS / REELS KIT
+"NISAR: Dharti Ki Nabz" — three vertical cuts (1080×1920, 30 fps)
+
+Each short is a self-contained beat from the master with its own hook and a
+2 s brand outro. Post order: SHORT 2 (Mexico City) → SHORT 1 (antenna) →
+SHORT 3 (India).
+
+====================================================================
+SHORT 1 — "12 metre ka antenna"  (ep79_short1.mp4, from S02)
+====================================================================
+Hook frame: the reflector being lifted in the clean room.
+Runtime: ~32 s
+
+CAPTION
+Radar ko 19 km lamba antenna chahiye tha. Isliye NASA ne 12 metre ka
+bana diya — aur usse 240 km chaudi patti dikhti hai. #NISAR #NASA #ISRO
+
+TITLE
+12 metre ka antenna, jo 19 kilometre ka kaam karta hai 📡
+
+DESCRIPTION
+NISAR ka reflector 15 August 2025 ko 9 metre ke boom par khula — 12 metre
+ka gold-plated mesh, SweepSAR ke saath 3–10 m resolution aur 240 km swath.
+Poora episode: (link)
+
+HASHTAGS
+#NISAR #NASA #ISRO #Radar #Antenna #Space #Hinglish #Science #UnseenReality
+
+PINNED COMMENT
+Anchor: NASA/JPL-Caltech; ISRO (GODL-India). Data: NASA Science NISAR pages.
+
+====================================================================
+SHORT 2 — "Mexico City, 2 cm har mahine"  (ep79_short2.mp4, from S04)
+====================================================================
+Hook frame: the subsidence heat map (blue = fastest sinking).
+Runtime: ~37 s
+
+CAPTION
+Mexico City ke kuch hisse har mahine 2 sentimeter neeche ja rahe hain.
+NISAR ne teen mahine mein dikha diya. #NISAR #EarthObservation #NASA
+
+TITLE
+Sheher har mahine 2 cm doob raha hai — satellite se saaf dikhta hai 🌎
+
+DESCRIPTION
+25 Oct 2025 – 17 Jan 2026 ke NISAR L-band data: Mexico City ke kuch ilaake
+2 cm/month se zyada neeche. Wajah: purani jheel + sau saal ka groundwater
+pumping. Angel of Independence ke base mein 14 seedhiyaan jud chuki hain.
+Source: NASA/JPL, 29 April 2026.
+Poora episode: (link)
+
+HASHTAGS
+#MexicoCity #NISAR #Subsidence #NASA #EarthObservation #Hinglish #Science
+
+PINNED COMMENT
+Map: NASA/JPL-Caltech/David Bekaert (PIA26709). Note: blue = >2 cm/month.
+
+====================================================================
+SHORT 3 — "Godavari ka delta, aur muft data"  (ep79_short3.mp4, from S06)
+====================================================================
+Hook frame: Brazil deforestation radar composite (radar texture), then data beat.
+Runtime: ~34 s
+
+CAPTION
+India ka radar, aur data jo bilkul muft hai. Godavari se lekar Himalaya tak —
+NASA ka ASF portal aur ISRO ka Bhoonidhi. #NISAR #ISRO #India
+
+TITLE
+Muft data: India ka naya radar har 12 din dharti dekhta hai 🇮🇳
+
+DESCRIPTION
+19 August 2025: NISAR ka pehla S-band image — Godavari delta (mangrove,
+dhan, machhli palan). NRSC 100 m soil-moisture products, do baar har 12 din.
+Data: ASF DAAC (L-band, 20 July 2026 se) aur ISRO Bhoonidhi (S-band).
+Poora episode: (link)
+
+HASHTAGS
+#ISRO #NISAR #India #EarthObservation #Agriculture #Hinglish #Science
+
+PINNED COMMENT
+S-band image ISRO ka hai; video mein NASA ki radar images dikhayi gayi hain.
+
+====================================================================
+POSTING NOTES
+====================================================================
+· Keep the stat panel in frame — the numbers are the hook.
+· Long-video link in the first comment within 10 minutes.
+· No trending audio over the narration (bed already at −17 LUFS).
+· Cross-post to Reels/Facebook unchanged; safe areas clear at 1080×1920.
+· Alt text for Short 2: "Heat map of Mexico City land subsidence, dark
+  blue showing more than 2 cm per month, from NISAR radar data (NASA/JPL)."

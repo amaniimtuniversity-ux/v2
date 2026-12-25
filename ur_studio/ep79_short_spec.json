@@ -1,0 +1,151 @@
+{
+ "ep": 79,
+ "title": "NISAR: Dharti Ki Nabz",
+ "tagline": "Har baarah din, poora naqsha \u2014 NASA aur ISRO ka radar",
+ "cta": "Aapko apne shehar ka kaunsa ilaaka har baarah din dekhna hai? Comments mein likhiye.",
+ "outro_sub": "Sources and image credits: description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep79",
+ "music": "/home/user/.cache/ep79/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 2.0,
+ "outro": 2.0,
+ "gap": 1.2,
+ "out": "/tmp/ep79_short_master.mp4",
+ "short_prefix": "/home/user/ep79_short",
+ "short_chapters": [
+  "S02",
+  "S04",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep79/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/arrive.jpg",
+     "caption": "Antenna: baarah meter \u2014 school bus jitna chaura.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "12 m",
+      "reflector"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/deploy.jpg",
+     "caption": "Pandrah August: nau meter ke boom par khula, chaar din mein.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "15 Aug 2025",
+      "deployment"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/ndakota.jpg",
+     "caption": "Teen se das meter ka detail, aur 240 kilometre ki patti.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "3-10 m",
+      "resolution"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep79/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/mexico.jpg",
+     "caption": "April do hazaar chhabbis: NISAR ka pehla bada naqsha.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Oct 2025 - Jan 2026",
+      "3 months"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/italy.jpg",
+     "caption": "Sheher ke kuch hisse: do sentimeter se zyada, har mahine.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      ">2 cm/month",
+      "subsidence"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/deploy.jpg",
+     "caption": "Purani jheel, sau saal ka pumping, aur chaudah seedhiyaan.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "since 1925",
+      "documented"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep79/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/amazon.jpg",
+     "caption": "Unnis August: S-band ka pehla image \u2014 Godavari ka delta.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "19 Aug 2025",
+      "first S-band image"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/ndakota.jpg",
+     "caption": "Khet, mangrove, machhli palan \u2014 sab alag-alag.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "100 m",
+      "soil moisture grid"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/deploy.jpg",
+     "caption": "Data muft: NASA ka ASF, ISRO ka Bhoonidhi.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "20 Jul 2026",
+      "L-band open"
+     ],
+     "dim": null
+    }
+   ]
+  }
+ ]
+}

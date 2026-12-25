@@ -1,0 +1,571 @@
+{
+ "ep": 79,
+ "title": "NISAR: Dharti Ki Nabz",
+ "tagline": "Har baarah din, poora naqsha \u2014 NASA aur ISRO ka radar",
+ "cta": "Aapko apne shehar ka kaunsa ilaaka har baarah din dekhna hai? Comments mein likhiye.",
+ "outro_sub": "Sources and image credits: description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep79",
+ "music": "/home/user/.cache/ep79/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 34.0,
+ "gap": 5.5,
+ "out": "/tmp/ep79_nisar.mp4",
+ "short_prefix": "/home/user/ep79_short",
+ "short_chapters": [
+  "S02",
+  "S04",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/home/user/.cache/ep79/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/mexico.jpg",
+     "caption": "Dharti ki zameen har waqt hil rahi hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2 cm",
+      "per month, Mexico City"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/hummingbird.jpg",
+     "caption": "Har baarah din, poora naqsha taaza \u2014 barf ke andar se bhi.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "12 days",
+      "repeat cycle"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/arrive.jpg",
+     "caption": "NISAR. Aadha India, aadha America.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "30 Jul 2025",
+      "launch"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/home/user/.cache/ep79/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/fairing.jpg",
+     "caption": "Tees July, do hazaar pachchis: GSLV F-16 par NISAR.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "30 Jul 2025",
+      "SDSC"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/catf.jpg",
+     "caption": "Saat sau saintalis kilometre upar, har din chaudah chakkar.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "747 km",
+      "14 orbits/day"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/join.jpg",
+     "caption": "NASA ka L-band, ISRO ka S-band. Ek satellite, do radar band.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "24 cm + 9.4 cm",
+      "first dual-band"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "audio": "/home/user/.cache/ep79/audio/X1.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/c20a.jpg",
+     "caption": "Ek hawai jahaaz.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/mdi.jpg",
+     "caption": "Ek radar tasveer.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/ndakota.jpg",
+     "caption": "Aur ek khet.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep79/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/arrive.jpg",
+     "caption": "Antenna: baarah meter \u2014 school bus jitna chaura.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "12 m",
+      "reflector"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/deploy.jpg",
+     "caption": "Pandrah August: nau meter ke boom par khula, chaar din mein.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "15 Aug 2025",
+      "deployment"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/ndakota.jpg",
+     "caption": "Teen se das meter ka detail, aur 240 kilometre ki patti.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "3-10 m",
+      "resolution"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/home/user/.cache/ep79/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/mdi.jpg",
+     "caption": "Wohi jagah, baarah din baad. Do tasveerein, ek farq.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "InSAR",
+      "repeat pass"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/italy.jpg",
+     "caption": "Ek sentimeter ka upar-neeche bhi signal mein farq laata hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "1 cm",
+      "vertical motion"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/ndakota.jpg",
+     "caption": "Har baarah din, har jagah: do pass.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "12 days",
+      "2 passes"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep79/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/mexico.jpg",
+     "caption": "April do hazaar chhabbis: NISAR ka pehla bada naqsha.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Oct 2025 - Jan 2026",
+      "3 months"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/italy.jpg",
+     "caption": "Sheher ke kuch hisse: do sentimeter se zyada, har mahine.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      ">2 cm/month",
+      "subsidence"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/deploy.jpg",
+     "caption": "Purani jheel, sau saal ka pumping, aur chaudah seedhiyaan.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "since 1925",
+      "documented"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "audio": "/home/user/.cache/ep79/audio/X2.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/catf.jpg",
+     "caption": "Ek test chamber.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/join.jpg",
+     "caption": "Ek jodai, clean room mein.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/arrive.jpg",
+     "caption": "Aur ek shipment.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep79/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/hummingbird.jpg",
+     "caption": "East Antarctica: scientists ne naam diya \u2014 hummingbird.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Jul 2026",
+      "first release"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/amazon.jpg",
+     "caption": "Radar barf ke andar jaata hai. Optical sirf safed dekhta hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "L-band",
+      "penetrates ice"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/mdi.jpg",
+     "caption": "Green: daraarein. Magenta: chikni barf.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "polarimetry",
+      "volume scatter"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep79/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/amazon.jpg",
+     "caption": "Unnis August: S-band ka pehla image \u2014 Godavari ka delta.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "19 Aug 2025",
+      "first S-band image"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/ndakota.jpg",
+     "caption": "Khet, mangrove, machhli palan \u2014 sab alag-alag.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "100 m",
+      "soil moisture grid"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/deploy.jpg",
+     "caption": "Data muft: NASA ka ASF, ISRO ka Bhoonidhi.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "20 Jul 2026",
+      "L-band open"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/home/user/.cache/ep79/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/italy.jpg",
+     "caption": "Zameen bhukamp se pehle bhi khinchti hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "InSAR",
+      "pre-event strain"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/c20a.jpg",
+     "caption": "Uttar-america mein NASA ke hawai radar isi kaam ke liye udte hain.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "UAVSAR",
+      "airborne SAR"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/deploy.jpg",
+     "caption": "NISAR ka data: ek-do din. Aapda mein, kuch ghante.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "1-2 days",
+      "latency"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "audio": "/home/user/.cache/ep79/audio/X3.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/hummingbird.jpg",
+     "caption": "Ek daraar.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/fairing.jpg",
+     "caption": "Fairing band, payload andar.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/mexico.jpg",
+     "caption": "Aur ek sheher.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/home/user/.cache/ep79/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/c20a.jpg",
+     "caption": "Monsoon: saade teen mahine badal, aur optical satellite andha.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Jun-Sep",
+      "cloud cover"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/hummingbird.jpg",
+     "caption": "Pahadon ki dhalan, maidan ka dhasna: radar sab dekhta hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "hazard",
+      "monitoring"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/fairing.jpg",
+     "caption": "Teen saal ka mission. Paanch saal tak chalne wala hardware.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "3 yr science",
+      "5 yr life"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/home/user/.cache/ep79/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/arrive.jpg",
+     "caption": "Ek reflector, do radar, aur ek sawaal.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "NISAR",
+      "NASA + ISRO"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/mexico.jpg",
+     "caption": "Dharti kis jagah, kitni tezi se badal rahi hai?",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/italy.jpg",
+     "caption": "Aap apne shehar ka kaunsa ilaaka dekhenge?",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "audio": "/home/user/.cache/ep79/audio/X4.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/catf.jpg",
+     "caption": "Ek test chamber, phir se.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/join.jpg",
+     "caption": "Do hisse, ek satellite.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep79/plate/c20a.jpg",
+     "caption": "Aur ek udaan.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  }
+ ]
+}

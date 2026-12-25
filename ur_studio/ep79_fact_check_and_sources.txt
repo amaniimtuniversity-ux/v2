@@ -1,0 +1,163 @@
+UNSEEN REALITY — EPISODE 79
+FACT CHECK AND SOURCES
+"NISAR: Dharti Ki Nabz" · checked 2026-11-25
+
+Legend: [V] verified from the named source · [C] careful phrasing used on screen/VO
+Every number spoken in the narration appears below with its source.
+
+====================================================================
+A. THE SPACECRAFT
+====================================================================
+1. Launch: 30 July 2025, GSLV-F16 (GSLV Mk II), Satish Dhawan Space Centre
+   (Sriharikota), 5:40 p.m. IST. [V] ISRO mission page (GSLV-F16/NISAR);
+   NASA.
+2. Orbit: 747 km, sun-synchronous polar, inclination 98.4°, ~14 orbits per
+   day, ~100-minute period, equator crossing ~6 a.m./6 p.m. local solar
+   time, left-looking. [V] NASA Science "NISAR Quick Facts" and "About the
+   NISAR Satellite" pages; ISRO mission page.
+3. Repeat cycle: 12 days exact repeat; land and ice imaged twice every 12
+   days, average sampling every ~6 days. [V] NASA Quick Facts.
+4. Two radars, first satellite to fly both bands together:
+   L-band 24 cm (NASA/JPL) and S-band 9.4 cm (ISRO Space Applications
+   Centre). [V] NASA; ISRO. [C] Spoken as "L-band chaubees sentimeter…
+   S-band nau point chaar sentimeter".
+5. Reflector: 12 m (39 ft) gold-plated mesh, on a 9 m boom; largest radar
+   antenna reflector NASA has flown. [V] NASA.
+   Deployed 15 August 2025 after the boom's joints were unfolded over five
+   days from 9 August 2025 (wrist, shoulder, elbow, root). [V] ISRO
+   statement, 28 Nov 2025 (PTI report). [C] VO says "chaar din mein, chaar
+   joints kholke" — the boom joint sequence ran 9–15 Aug; four joint
+   deployments. On-screen date 15 Aug 2025 = reflector deployment.
+6. SweepSAR: on transmit the feed illuminates the full swath; on receive
+   the beams are steered in fast time to follow the echo, giving ~240 km
+   swath at 3–10 m resolution. [V] NASA; NISAR applications briefing.
+7. Why the antenna matters: a conventional L-band antenna would have to be
+   ~19 km long to reach the same resolution; the reflector + SAR processing
+   simulates it. [V] NASA ("12 miles / 19 kilometres").
+8. Data volume: NASA's "by the numbers" page quotes ~80 TB/day; the newer
+   "About the NISAR Satellite" page quotes up to 26 Tb (~3.3 TB) collected
+   per day. [V both, conflicting] — NOT spoken in the episode. Flagged here
+   so no future script repeats either figure without checking.
+9. Mission life: 3-year baseline science mission; ~5 years of consumables;
+   extended operations possible. [V] NASA Quick Facts; ISRO.
+10. Science operations phase began early January 2026. [V] NASA Quick Facts
+    ("in early January 2026, NISAR entered the Science Operations Phase").
+    [C] ISRO had already announced "commencement of science phase" on the
+    100th day in orbit (Nov 2025); the episode does not date this event, to
+    avoid picking between the two agency phrasings.
+
+====================================================================
+B. HOW IT MEASURES MOTION
+====================================================================
+11. Repeat-pass interferometry (InSAR): comparing phase between two passes
+    12 days apart reveals displacement; NASA quotes detection of ~1 cm
+    vertical motion over an area about half a tennis court, and deformation
+    rates as small as ~4 mm/year. [V] NASA "by the numbers"; NASA/ASF
+    product documentation. [C] VO says "ek sentimeter" only.
+12. Products: unwrapped interferograms (GUNW), pixel offsets, covariance
+    and soil moisture (SME2, 200 m global). [V] NASA Earthdata NISAR page.
+13. Why radar beats optical: SAR supplies its own illumination and
+    penetrates cloud and (partly) snow/ice, so it works at night and
+    through the monsoon. [V] NASA; ISRO.
+
+====================================================================
+C. WHAT IT HAS ALREADY SHOWN
+====================================================================
+14. Mexico City subsidence, released 29 April 2026: NISAR L-band data from
+    25 Oct 2025 to 17 Jan 2026 (dry season) show parts of the metro area
+    sinking more than 2 cm (>0.8 in) per month. [V] NASA/JPL release and
+    PIA26709. On-screen ">2 cm/month".
+15. Mexico City context: ~20 million people; built on an ancient lakebed;
+    groundwater pumping for over a century; subsidence documented since
+    1925; parts of the metro area were sinking ~35 cm/yr in the 1990s–2000s;
+    the Angel of Independence has had 14 steps added to its base. [V] NASA/
+    JPL release. [C] The "12 metres total" figure that circulated in
+    secondary coverage is NOT used — NASA's own text does not state it.
+16. Antarctica "hummingbird", PIA26617, released 20–21 July 2026: L-band
+    image of Nunatak Zaterjavshijsja, East Antarctica, data acquired August
+    2025; green = volume scattering from crevasses, magenta = smoother ice
+    surfaces, white = both. [V] NASA/JPL.
+17. Optical comparison: the same scene in Landsat 9 visible light is almost
+    entirely white; radar reveals the fracturing. [V] NASA/JPL release.
+18. First L-band images: Mount Desert Island, Maine (21 Aug 2025) and the
+    Forest River, North Dakota (23 Aug 2025), released 25 Sept 2025;
+    L-band resolves features down to ~5 m. [V] NASA release 25-066 /
+    PIA26616, PIA26615.
+19. First S-band image: Godavari River Delta, Andhra Pradesh, acquired
+    19 August 2025, released publicly by the ISRO Chairman on the 100th
+    day in orbit (Nov 2025); shows mangroves, agriculture, arecanut
+    plantations and aquaculture. [V] ISRO statement (PTI, 28 Nov 2025).
+    [C] The ISRO S-band image itself is NOT used in the video (ISRO
+    imagery is used only where it appears in NASA's own gallery — see
+    credits); the VO describes it.
+20. India applications: NRSC generates 100 m soil-moisture products over
+    India from NISAR data, two observations every 12 days, distributed on
+    Bhoonidhi. [V] NASA/NISAR product documentation; ISRO/ARDUN summary
+    checked 3 Nov 2026.
+21. Data release: US side began continuous release of calibrated L-band
+    products on 20 July 2026 for all measurements since 17 June 2026;
+    ISRO began releasing S-band data from Cycle 25 (started 8 July 2026) on
+    Bhoonidhi. Earlier data being reprocessed in phases; full record
+    expected by end of 2026. [V] NASA Earthdata; NASA/JPL (21 Jul 2026);
+    ISRO (Jul 2026).
+22. Data policy: free and open; typically 1–2 days after acquisition, with
+    faster turnaround for disasters. [V] NASA/ISRO data policy statements.
+    [C] VO says "ek-do din… aapda mein kuch ghante" — the "hours" claim
+    reflects ISRO's emergency-response wording, not a guaranteed SLA.
+23. Earlier limited releases: ~25 sample products (Jan 2026) and thousands
+    of pre-calibration products (Feb 2026). [V] NASA/JPL 21 Jul 2026.
+    [C] Widely reported as "100,000+ pre-calibration products"; NASA's own
+    July text says "thousands". The episode does not use a count.
+
+====================================================================
+D. HAZARD USE
+====================================================================
+24. Applications: earthquakes, volcanoes, landslides, subsidence/uplift,
+    glaciers and ice sheets, forest and wetland change, soil moisture,
+    crops, sea ice. [V] NASA/ISRO science objectives.
+25. Pre-event strain is measurable in principle with InSAR and is a stated
+    research application. [C] The VO says "bhukamp se pehle bhi zameen
+    dheere-dheere khinchti hai" — true of the crust, and NISAR measures the
+    deformation; the episode does NOT claim NISAR predicts earthquakes.
+26. Airborne analogue shown in the video: NASA's C-20A carrying UAVSAR is
+    used for earthquake-science campaigns. [V] NASA AFRC photo release,
+    29 Apr 2026 (AFRC2026-0103).
+27. Italy 2016 earthquake damage maps (PIA21091) are shown as an example of
+    radar-based damage assessment, not as NISAR data. [V] PIA21091 metadata
+    (NASA/JPL-Caltech/JAXA/ASI). [C] VO keeps the reference generic ("zameen
+    bhukamp se pehle bhi khinchti hai") and never attributes Italy to NISAR.
+
+====================================================================
+E. THINGS WE DELIBERATELY DID NOT SAY
+====================================================================
+· No claim that NISAR predicts earthquakes, or that it is an early-warning
+  system.
+· No claim of a fixed "hours" delivery guarantee for emergencies.
+· No use of the 12-metre total-subsidence figure for Mexico City, the
+  100,000-product count, or either of the conflicting daily data volumes.
+· No claim that S-band data are fully released for all earlier cycles.
+· No artist's concepts (NASA's NISAR artist's-concept images PIA26285,
+  PIA26492/26493, PIA26496, PIA26613 were deliberately excluded).
+· No Godavari S-band image on screen (ISRO copyright) — described in VO.
+
+====================================================================
+F. SOURCE LIST
+====================================================================
+S1. NASA Science — NISAR Mission Overview / Quick Facts (accessed Nov 2026)
+S2. NASA Science — About the NISAR Satellite (accessed Nov 2026)
+S3. NASA Science blog — "NASA-ISRO's NISAR Mission: By the Numbers" (30 Jul 2025)
+S4. NASA/JPL — "US-Indian Space Mission Maps Extreme Subsidence in Mexico
+    City" (29 Apr 2026) + PIA26709 caption
+S5. NASA/JPL — "US-India Satellite Delivers Data, Reveals 'Hummingbird' in
+    Antarctica" (21 Jul 2026) + PIA26617 caption
+S6. NASA — "NASA-ISRO Satellite Sends First Radar Images of Earth's Surface"
+    (25 Sep 2025), release 25-066
+S7. NASA Earthdata — "NISAR L-Band Data Now Publicly Available" (22 Jul 2026)
+S8. ISRO — GSLV-F16/NISAR mission page; ISRO statement on reflector
+    deployment and science-phase start (PTI, 28 Nov 2025)
+S9. ISRO/NASA — NISAR applications briefing, "The NISAR Mission's Plans for
+    Applications & Urgent Response" (NASA Direct Readout, 2020)
+S10. Pixalytics — "First Data and New Launches" (28 Jul 2026): L-band and
+    S-band release details, Cycle 25.
+S11. NASA AFRC — AFRC2026-0103 photo release, "NASA C-20A Enables Missions
+    Advancing Earthquake Science" (29 Apr 2026).

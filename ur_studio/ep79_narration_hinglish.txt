@@ -1,0 +1,134 @@
+UNSEEN REALITY — EPISODE 79
+NARRATION — HINGLISH, voice-00
+Title: "NISAR: Dharti Ki Nabz" (English: "NISAR: The Radar That Counts Every 12 Days")
+Hook: Ek satellite jo har 12 din mein poori dharti ki zameen aur barf naapta hai —
+      aur India ne uske liye rocket bheja, America ne antenna.
+Rule: 10 spoken beats. S02 / S04 / S06 are SHORT-SAFE.
+
+====================================================================
+S00 — HOOK (target 26 s)
+====================================================================
+Dharti ki zameen har waqt hil rahi hai. Kabhi ek saal mein do sentimeter,
+kabhi ek mahine mein do sentimeter.
+
+Aur ab ek satellite hai jo yeh movement har baarah din naapta hai —
+badalon ke neeche se, raat mein, barf ke andar se bhi.
+
+Naam: NISAR. Aadha India, aadha America. Aur yeh uski kahani hai.
+
+====================================================================
+S01 — KAUN, KAHAAN SE (target 30 s)
+====================================================================
+Tees July, do hazaar pachchis. Sriharikota se ISRO ka GSLV F-16 rocket uda,
+aur uske upar baitha tha NISAR.
+
+Saat sau saintalis kilometre upar, dharti ke chaaron taraf, har din chaudah
+chakkar.
+
+Iske do radar hain. L-band — chaubees sentimeter wavelength — NASA ne banaya.
+S-band — nau point chaar sentimeter — ISRO ne banaya. Ek hi satellite par do
+radar band: duniya mein pehli baar.
+
+====================================================================
+S02 — SHORT 1: ANTENNA (target 28 s)  [SHORT-SAFE]
+====================================================================
+Aur iska antenna? Baarah meter ka. School bus jitna chaura.
+
+Woh 15 August, do hazaar pachchis ko khula — nau meter ke boom par, chaar
+din mein, chaar joints kholke.
+
+Radar ko itna chhota detail dekhna hai — teen se das meter — ki normal
+antenna ko unnees kilometre lamba hona padta. Isliye SweepSAR: ek hi pulse
+se poora 240 kilometre chaura patti, aur phir wapas aate signal ko focus
+karna.
+
+====================================================================
+S03 — DOORI NAAPNA (target 30 s)
+====================================================================
+Ab asli kamaal: doosri baar wapas aane par wohi jagah, aur pehli baar ki
+tasveer se compare.
+
+Yeh hai InSAR. Agar zameen ek sentimeter bhi upar uthe ya neeche gire, toh
+do tasveeron ke signal mein farq aata hai — aur woh farq naap liya jaata hai.
+
+Baarah din, do pass. Matlab har jagah ka naqsha har baarah din taaza.
+
+====================================================================
+S04 — SHORT 2: MEXICO CITY (target 30 s)  [SHORT-SAFE]
+====================================================================
+April do hazaar chhabbis. NASA ne NISAR ka pehla bada result dikhaya:
+Mexico City.
+
+Pachchis October se satrah January tak, sirf teen mahine. Sheher ke kuch
+hisse do sentimeter se zyada, har mahine, neeche ja rahe the.
+
+Kyun? Sheher ek purani jheel ke upar bana hai, aur sau saal se zameen ke
+neeche se paani nikala ja raha hai. Nau sau pachchis se engineer iss problem
+ko likh rahe hain.
+
+Aur Angel of Independence — uske base mein chaudah seedhiyaan jud chuki
+hain, kyunki zameen neeche gayi.
+
+====================================================================
+S05 — ANTARCTICA (target 30 s)
+====================================================================
+Aur barf ke neeche?
+
+July do hazaar chhabbis. NISAR ne East Antarctica ki ek pahadi dikhayi —
+Nunatak Zaterjavshijsja. Barf uske dono taraf se guzar rahi hai, aur uske
+kinare par gehri daraarein ban rahi hain.
+
+Scientists ne us tasveer ko "hummingbird" naam diya — chidiya jaisi dikhti
+hai.
+
+Optical camera wahan sirf safed barf dekhta hai. Radar barf ke andar jaata
+hai, aur daraaron ko green lines mein dikha deta hai.
+
+====================================================================
+S06 — SHORT 3: INDIA (target 30 s)  [SHORT-SAFE]
+====================================================================
+Aur Hindustan?
+
+Unnis August, do hazaar pachchis — S-band ka pehla image: Godavari ka delta.
+Mangrove, dhaan ke khet, machhli palan ke talab, sab alag-alag dikh rahe hain.
+
+ISRO ka NRSC ab NISAR data se soil moisture ka naqsha bana raha hai — sau
+meter ke grid par, do baar har baarah din.
+
+Aur data? Muft. NASA ka ASF portal, aur ISRO ka Bhoonidhi. Koi fee nahi.
+
+====================================================================
+S07 — KHATRA (target 30 s)
+====================================================================
+Toh yeh sirf science nahi — yeh bachav hai.
+
+Zameen ka hilna sirf bhukamp ke baad nahi hota. Bhukamp se pehle bhi zameen
+dheere-dheere khinchti hai, aur pahaadon mein dhalan dheere-dheere sarakti
+hai.
+
+NISAR ka data aam taur par ek-do din mein aa jaata hai. Aapda mein? Sirf
+kuch ghanton mein.
+
+====================================================================
+S08 — MATLAB (target 30 s)
+====================================================================
+Aur India ke liye iska matlab?
+
+Monsoon. Saade teen mahine badal, aur optical satellite andha.
+
+Himalaya mein dhalan, Ganga ke maidan mein zameen ka dhasna, shehron mein
+paani ka bojh — yahi woh cheezein hain jo radar ko andhere mein bhi dikhti
+hain.
+
+NISAR teen saal ka mission hai. Antenna aur fuel paanch saal tak chalega.
+
+====================================================================
+S09 — OUTRO (target 26 s)
+====================================================================
+Toh NISAR kya hai?
+
+Ek antenna, do radar, aur ek hi sawaal — dharti kis jagah, kitni tezi se badal
+rahi hai.
+
+Sawaal aapke liye: agar aapko apne shehar ka ek naqsha dekhna ho jo har
+baarah din badle — aap kaunsa ilaaka dekhenge? Comments mein likhiye.
