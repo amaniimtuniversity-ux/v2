@@ -93,5 +93,14 @@ Shorts size ...... 1.0–1.1 MB each (CRF 38)
 ====================================================================
 6. RELEASE
 ====================================================================
-Repo: amaniimtuniversity-ux/v2 · tag ep81
-(to be filled after publish: release id, asset ids, verification codes)
+Repo: amaniimtuniversity-ux/v2 · tag ep81 (commit be4e6e6)
+Release: "EP81 — Artemis: Chaand Par Nahi" · release id 497744713
+Assets uploaded (5), all HTTP 201:
+  942872671  ep81_artemis_chaand_par_nahi.mp4
+  942872786  ep81_short1.mp4
+  942872836  ep81_short2.mp4
+  942873021  ep81_short3.mp4
+  942873084  ep81_thumbnail.jpg
+Verification: range GET (bytes 0-1023) on
+releases/download/ep81/<file> → 206 for all five assets.
+Repo copies of the text kits and specs live in ur_repo/ur_studio/.
