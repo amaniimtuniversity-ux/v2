@@ -78,8 +78,14 @@ NOT shown; the narration describes them instead.
 Repo:  https://github.com/amaniimtuniversity-ux/v2
 Tag:   ep79
 Release: https://github.com/amaniimtuniversity-ux/v2/releases/tag/ep79
-Commit:        (filled after push)
-Release id:    (filled after upload)
+Commit:        cd16e33 (tag ep79, pushed to main)
+Release id:    497588322
+Asset uploads (all HTTP 201) and range-GET verification (all HTTP 206):
+  ep79_nisar_dharti_ki_nabz.mp4  42,559,245 B  asset 942016683
+  ep79_short1.mp4                 1,708,516 B  asset 942016864
+  ep79_short2.mp4                 1,938,753 B  asset 942016956
+  ep79_short3.mp4                 2,502,842 B  asset 942017271
+  ep79_thumbnail.jpg                374,559 B  asset 942017379
 Assets: master, 3 shorts, thumbnail — each verified with a range GET
 returning HTTP 206.
 
