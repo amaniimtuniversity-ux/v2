@@ -68,7 +68,9 @@ KIT FILES
 
 PUBLISHING
   Repo        amaniimtuniversity-ux/v2
-  Release     tag ep77
+  Release     tag ep77 (release id 497125519)
+  URL         https://github.com/amaniimtuniversity-ux/v2/releases/tag/ep77
+  Commit      fe46b98
   Assets      ep77_hera.mp4, ep77_short1.mp4, ep77_short2.mp4,
               ep77_short3.mp4
   Verified    range GET 206 on all four assets
