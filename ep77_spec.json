@@ -1,0 +1,574 @@
+{
+ "ep": 77,
+ "title": "Hera: The Crash Scene",
+ "tagline": "DART ne asteroid hataya. Hera ne dekha ki uska kya hua.",
+ "cta": "Agar aap Hera ke saath ek cheez naap sakte \u2014 crater ya asteroid ka andar? Comments mein likhiye.",
+ "outro_sub": "Sources and image credits: description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep77",
+ "music": "/home/user/.cache/ep77/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 34.0,
+ "gap": 5.5,
+ "out": "/tmp/ep77_hera.mp4",
+ "short_prefix": "/home/user/ep77_short",
+ "short_chapters": [
+  "S02",
+  "S04",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/home/user/.cache/ep77/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/dec13.jpg",
+     "caption": "Do saal pehle humne asteroid ko takkar maari. Ab wapas aaye.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "26 Sep 2022",
+      "DART impact"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/craterpair.jpg",
+     "caption": "Dimorphos ka ek poora chehra dab gaya hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "stadium",
+      "sized crater"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/boulders.jpg",
+     "caption": "Aur woh ab tumbles kar raha hai \u2014 sau pathron ke beech.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "hundreds",
+      "of boulders"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/home/user/.cache/ep77/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/dartlast.jpg",
+     "caption": "Chhabbis September, do hazaar bais: DART ki takkar.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "6.1 km/s",
+      "impact speed"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/licia.jpg",
+     "caption": "Orbit theek tetees minute chhoti ho gayi.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "-33 min",
+      "orbit change"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/sizecomp.jpg",
+     "caption": "Lekin asteroid ke saath asal mein kya hua?",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "151 m",
+      "Dimorphos"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "audio": "/home/user/.cache/ep77/audio/X1.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/craterpair.jpg",
+     "caption": "Ek daba hua chehra.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/shadow.jpg",
+     "caption": "Ek saya.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/lowphase.jpg",
+     "caption": "Aur ek naya chehra.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep77/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/craterpair.jpg",
+     "caption": "Jawab: teeno \u2014 crater, shape, aur shakal.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "all three",
+      "at once"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/dec13.jpg",
+     "caption": "Crater asteroid ki poori chaudai mein phaila hua hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "entire width",
+      "of Dimorphos"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/dartsurface.jpg",
+     "caption": "Kinaare ubhre hue, beech mein ek lamba pathar.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "raised rim",
+      "stadium crater"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/home/user/.cache/ep77/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/shadow.jpg",
+     "caption": "Aur Dimorphos ab chaotically ghoom raha hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "chaotic",
+      "rotation"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/tiri.jpg",
+     "caption": "Takkar ne rotation hi badal di.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "momentum",
+      "transfer"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/dartsurface.jpg",
+     "caption": "Hera naap raha hai: kitna dhakka andar, kitna bahar.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "radio science",
+      "mass"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep77/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/boulders.jpg",
+     "caption": "Sau se zyada pathar abhi bhi ghoom rahe hain.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "metre-scale",
+      "debris"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/hyper.jpg",
+     "caption": "DART ne jinhe udaya tha, woh abhi tak gaye nahi.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Hyperscout H",
+      "25 colours"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/tiri.jpg",
+     "caption": "Hera ko inke beech se guzarna pad raha hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "hazard",
+      "for navigation"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "audio": "/home/user/.cache/ep77/audio/X2.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/dec13.jpg",
+     "caption": "Ek asteroid.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/licia.jpg",
+     "caption": "Ek badal.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/boulders.jpg",
+     "caption": "Aur sau pathar.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep77/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/shadow.jpg",
+     "caption": "Hera orbit nahi kar sakta \u2014 gravity bahut kam hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "gravity",
+      "too weak"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/boulders.jpg",
+     "caption": "Hyperbolic arcs: sirf baraah centimetre per second.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "12 cm/s",
+      "relative speed"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/lowphase.jpg",
+     "caption": "Har teen-chaar din thruster firing, bowtie raasta.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "13 km",
+      "closest pass"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep77/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/hyper.jpg",
+     "caption": "HyperScout H: ek saath pachees rang.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "25",
+      "colour bands"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/tiri.jpg",
+     "caption": "TIRI: JAXA ka thermal imager.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "JAXA",
+      "surface temperature"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/dec13.jpg",
+     "caption": "Terah December: satrah kilometre, ek pixel saat metre.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "17 km",
+      "1.7 m/px"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/home/user/.cache/ep77/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/shadow.jpg",
+     "caption": "Saat December: dono ek kilometre door, phir bhi ek jaise.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "1 km",
+      "separation"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/boulders.jpg",
+     "caption": "Das December: Dimorphos ka saya Didymos par.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "10 Dec",
+      "shadow sequence"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/lowphase.jpg",
+     "caption": "Teyis December: sooraj peeche se, sirf chamak.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "13.8 km",
+      "low phase angle"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "audio": "/home/user/.cache/ep77/audio/X3.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/tiri.jpg",
+     "caption": "Ek garmi ka naqsha.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/craterpair.jpg",
+     "caption": "Do asteroids.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/dartlast.jpg",
+     "caption": "Aur ek purani takkar.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/home/user/.cache/ep77/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/sizecomp.jpg",
+     "caption": "Benguella: baraah kilometre, lagbhag kuch bhi nahi pata.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "8 May 2028",
+      "flyby"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/lowphase.jpg",
+     "caption": "Phir wapas Didymos \u2014 badla ya nahi, dekhne.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "end 2028",
+      "return"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/dartlaunch.jpg",
+     "caption": "Aur Hera ki seekh Ramses tak \u2014 Apophis, 2029.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "13 Apr 2029",
+      "Apophis flyby"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/home/user/.cache/ep77/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/dartlast.jpg",
+     "caption": "DART ne dikhaya ki hum asteroid hata sakte hain.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2022",
+      "deflection"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/craterpair.jpg",
+     "caption": "Hera dikha raha hai ki hatane par hota kya hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2026",
+      "crash scene"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/shadow.jpg",
+     "caption": "Aap kya naapna chahenge?",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "audio": "/home/user/.cache/ep77/audio/X4.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/licia.jpg",
+     "caption": "Ek takkar.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/craterpair.jpg",
+     "caption": "Ek crater.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/lowphase.jpg",
+     "caption": "Aur ek khaali jagah.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  }
+ ]
+}

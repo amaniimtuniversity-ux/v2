@@ -1,0 +1,61 @@
+UNSEEN REALITY — EPISODE 77 — CREDITS AND LICENSES
+"Hera: The Crash Scene"
+
+⚠ FIRST EPISODE WITH NON-NASA IMAGERY. Previous episodes used NASA public
+domain only. This one uses ESA (European Space Agency) asteroid images, which
+are licensed CC BY-SA 3.0 IGO / CC BY 4.0 and therefore carry an attribution
+and share-alike obligation. The attribution block below must stay in the video
+description, and the derived plates (our crops, grades and lettering) are
+shared under the same licence as the source images.
+
+IMAGES
+-------------------------------------------------------------------------------
+ESA / Hera mission — CC BY-SA 3.0 IGO (esa.int), via ESA media library and
+Wikimedia Commons:
+  craterpair   Hera AFC image of the Didymos–Dimorphos pair with the DART
+               impact site visible, 7 Nov 2026
+  craterside   (source for the crater crop) flattened face of Dimorphos
+  shadow       Dimorphos casting its shadow onto Didymos, 3 Dec 2026
+  boulders     HyperScout H long exposure revealing hundreds of orbiting
+               boulders, 3 Nov 2026
+  hyper        HyperScout H 25-band multispectral prospecting of Didymos
+  tiri         AFC + TIRI (JAXA thermal infrared) comparison, 9 Nov 2026
+  dec13        Hera AFC view from ~17 km, 13 Dec 2026 (≈1.7 m/pixel)
+  lowphase     Low-phase-angle view from 13.8 km, 14 Dec 2026 (released 23 Dec)
+
+NASA / JPL-Caltech — public domain:
+  dartlast     DART DRACO's last full image showing all of Dimorphos,
+               26 Sep 2022
+  dartsurface  DART close surface image of Dimorphos (2023-008)
+  licia        Aftermath of the DART impact captured by ASI's LICIACube
+  dartlaunch   DART launch, Vandenberg, 23 Nov 2021 (NASA/KSC)
+
+Wikimedia Commons — CC BY-SA 4.0:
+  sizecomp     "Smallest explored asteroids size comparison with spacecraft
+               (2026)" — real mission data, used for the size beat
+
+All plates cropped, colour-graded, vignetted and lettered by the Unseen
+Reality plate pipeline. Asteroid images are monochrome or false-colour as
+delivered by the mission teams; we did not recolour the data. Brightness on
+the two 1020-pixel monochrome frames was lifted for legibility on video.
+
+MUSIC
+-----
+"Snowdrop", "Fretless", "Crypto" — Kevin MacLeod (incompetech.com)
+CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+
+NARRATION
+---------
+Synthetic voice (Hinglish), generated for this channel.
+
+FACTS
+-----
+ESA Hera releases of 25 Nov – 23 Dec 2026; NASA DART mission pages.
+Full list in ep77_fact_check_and_sources.txt.
+
+ATTRIBUTION BLOCK FOR THE DESCRIPTION
+-------------------------------------
+Asteroid images: ESA/Hera mission (CC BY-SA 3.0 IGO); DART images:
+NASA/JPL-Caltech (public domain); LICIACube: ASI/NASA. Size comparison:
+Wikimedia Commons (CC BY-SA 4.0). Music: Kevin MacLeod — incompetech.com
+(CC BY 4.0). Mission data: ESA / NASA.

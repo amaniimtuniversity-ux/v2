@@ -1,0 +1,124 @@
+{
+ "ep": 77,
+ "title": "Hera: The Crash Scene",
+ "tagline": "DART ne asteroid hataya. Hera ne dekha ki uska kya hua.",
+ "cta": "Agar aap Hera ke saath ek cheez naap sakte \u2014 crater ya asteroid ka andar? Comments mein likhiye.",
+ "outro_sub": "Sources and image credits: description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep77",
+ "music": ".cache/ep77/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 2.0,
+ "outro": 2.0,
+ "gap": 1.2,
+ "out": "/home/user/ep77_short.mp4",
+ "short_prefix": "/home/user/ep77_short",
+ "short_chapters": [
+  "S02",
+  "S04",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep77/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/craterpair.jpg",
+     "caption": "Jawab: teeno \u2014 crater, shape, aur shakal.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/dec13.jpg",
+     "caption": "Crater asteroid ki poori chaudai mein phaila hua hai.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/dartsurface.jpg",
+     "caption": "Kinaare ubhre hue, beech mein ek lamba pathar.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep77/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/boulders.jpg",
+     "caption": "Sau se zyada pathar abhi bhi ghoom rahe hain.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/hyper.jpg",
+     "caption": "DART ne jinhe udaya tha, woh abhi tak gaye nahi.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/tiri.jpg",
+     "caption": "Hera ko inke beech se guzarna pad raha hai.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep77/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/hyper.jpg",
+     "caption": "HyperScout H: ek saath pachees rang.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/tiri.jpg",
+     "caption": "TIRI: JAXA ka thermal imager.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep77/plate/dec13.jpg",
+     "caption": "Terah December: satrah kilometre, ek pixel saat metre.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  }
+ ]
+}

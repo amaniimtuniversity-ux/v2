@@ -1,0 +1,44 @@
+UNSEEN REALITY — EPISODE 77 — DUPLICATE CHECK
+Run 2026-12-25, before render. Compared with all archived specs (ep37…ep76):
+1,565 prior captions and their plate references.
+
+1) TOPIC
+   EP45 covered DART — the mission that hit Dimorphos in 2022, told as "can
+   we deflect an asteroid?". EP77 is the sequel and is deliberately framed as
+   the opposite question: what did the impact actually do to the asteroid?
+   Different mission (ESA's Hera), different images, different answer
+   (crater + flattening + chaotic rotation + boulder swarm). The two episodes
+   cross-reference rather than overlap: EP45 gets one line as recap ("DART ki
+   yaad"), and nothing in EP77 re-tells the DART mission story.
+
+2) CAPTIONS
+   Exact + substring scan of the 42 EP77 captions against 1,565 prior ones.
+   Two collisions were found and rewritten before render:
+     X1 shot 1  "Ek takkar."        (also inside EP77 — repeated caption)
+     X4 shot 3  "Aur ek bada sawaal." (matched EP71 exactly)
+   Rewrites: "Ek daba hua chehra." ; "Aur ek khaali jagah."
+   One residual match remains and is a substring false positive: EP67 has a
+   plate description containing "aur ek khaali jagah". Not a caption.
+   Re-scan: 0 duplicate captions inside EP77, 0 genuine cross-episode
+   duplicates.
+
+3) PLATES
+   12 plates / 42 shots:
+     craterpair 6 · boulders 5 · shadow 5 · lowphase 5 · dec13 4 · tiri 4 ·
+     dartlast 3 · licia 3 · sizecomp 2 · dartsurface 2 · hyper 2 · dartlaunch 1
+   First pass used dec13 nine times; the mix was rebalanced so no plate is
+   used back-to-back and no shot pair repeats an image.
+
+4) POLICY CHECKS
+   - No artist's concepts. ESA publishes several Hera spacecraft illustrations
+     and trajectory graphics; none were used. Every space-borne plate is
+     instrument data from Hera, DART or LICIACube.
+   - One data graphic is used (asteroid size comparison, CC BY-SA 4.0) and is
+     presented as a diagram, not as a photograph.
+   - The boulder long-exposure plate is left as delivered — the star trails
+     and streaks are real exposure artefacts, not added effects.
+   - New licence situation: ESA imagery is CC BY-SA, not public domain. The
+     attribution block in ep77_CREDITS_AND_LICENSES.txt must ship with the
+     upload.
+
+RESULT: CLEAR TO RENDER.

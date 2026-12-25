@@ -1,0 +1,140 @@
+UNSEEN REALITY — EPISODE 77
+NARRATION — HINGLISH, voice-00
+Title (English): "Hera: The Crash Scene"
+Hook: ESA's Hera reaches Dimorphos and finds the whole impact side flattened
+      into a stadium-sized crater — and the moonlet tumbling.
+Rule: 10 spoken beats. S02 / S04 / S06 are SHORT-SAFE.
+
+====================================================================
+S00 — HOOK (target 34 s)
+====================================================================
+Do saal pehle humne ek asteroid ko takkar maari thi. Ab humne wapas jaakar
+dekha — aur nazaara hairan karne wala hai.
+
+Dimorphos ka poora ek chehra dab gaya hai. Stadium jitna crater, jo asteroid
+ki poori chaudai mein phaila hua hai.
+
+Aur woh chhota asteroid ab shant nahi hai — woh tumbles kar raha hai, ulta
+pulta ghoom raha hai. Uske aas paas sau bade pathar bhi ghoom rahe hain.
+
+Yeh tasveerein Hera se hain — European Space Agency ka crash-scene
+investigator.
+
+====================================================================
+S01 — DART KI YAAD (target 34 s)
+====================================================================
+Chhabbis September, do hazaar bais. NASA ka DART spacecraft, chhe point ek
+kilometre per second ki raftaar se, Dimorphos se takraya.
+
+Nateeja: uski orbit theek tetees minute chhoti ho gayi. Yeh insaan ke
+itihaas mein pehli baar tha ki kisi aasman ki cheez ki chaal humne badli.
+
+Lekin ek sawaal bacha reh gaya. Duniya ke telescope sirf orbit naap sakte
+the. Asteroid ke saath asal mein kya hua? Woh toota? Woh chapta hua? Ya
+waisa hi raha?
+
+Isi sawaal ke jawab ke liye ESA ne Hera bheja.
+
+====================================================================
+S02 — SHORT 1: CRATER (target 28 s)  [SHORT-SAFE]
+====================================================================
+Jawab: teeno.
+
+Hera ke principal investigator Patrick Michel kehte hain — scientists mein
+bahas thi ki crater bana, shape badla, ya kuch nahi hua. "Much to our
+surprise, the answer turns out to be all three at once."
+
+Dimorphos ki jis taraf DART gira, woh poora hissa ek crater mein badal gaya —
+aur woh crater asteroid ki poori chaudai tak phail gaya. Kinaare ubhre hue,
+aur beech mein ek ajeeb lamba pathar.
+
+====================================================================
+S03 — TUMBLE (target 33 s)
+====================================================================
+Aur yeh sirf shakal ka badlav nahi hai.
+
+Hera ne dekha ki Dimorphos ab chaotically ghoom raha hai — uske ghoomne ka
+tareeqa bigad gaya hai. Ek chhoti si takkar ne itni energy di ki asteroid ki
+rotation hi badal gayi.
+
+Isi ko momentum transfer kehte hain: DART ne jo dhakka diya, usme se kitna
+asteroid ne apne andar soak liya, aur kitna bahar phenk diya. Hera abhi
+wahi naap raha hai — radio science se mass, aur tasveeron se shakal.
+
+====================================================================
+S04 — SHORT 2: BOULDERS (target 28 s)  [SHORT-SAFE]
+====================================================================
+Aur ek cheez jo kisi ne predict nahi ki thi: pathar.
+
+Hera ne Dimorphos ke aas paas sau se zyada chhote bade pathar dekhe — kuch
+hi metre ke, jo abhi bhi us system ke saath ghoom rahe hain. DART ne jinhe
+udaya tha, woh abhi tak gaye nahi.
+
+Team ko in patharon ka dhyan rakhna pad raha hai, kyunki Hera ab unke beech
+se guzarta hai.
+
+====================================================================
+S05 — HERA KAISE UDTA HAI (target 33 s)
+====================================================================
+Ek baat samajhne wali: Hera orbit nahi kar sakta.
+
+Itne chhote asteroid ki gravity itni kam hai ki uske charon taraf chakkar
+lagane ke liye zaroori speed hi nahi milti. Isliye Hera seedhi rekhaon mein
+udta hai — hyperbolic arcs — aur asteroid ke muqable sirf baraah
+centimetre per second ki raftaar se.
+
+Har teen, phir chaar din mein thrusters chhote se firing karte hain, aur
+Hera bowtie jaisa raasta banata hai, jismein har chakkar mein terah
+kilometre ki doori tak aa jaata hai.
+
+====================================================================
+S06 — SHORT 3: INSTRUMENTS (target 28 s)  [SHORT-SAFE]
+====================================================================
+Chaar aankhein hain.
+
+AFC — ek black and white camera, jo shakal dikhati hai. HyperScout H — jo ek
+saath pachees rangon mein dekhta hai. TIRI — JAXA ka thermal imager, jo
+surface ka temperature naapta hai. Aur ek laser altimeter, jo oonchai
+naapta hai.
+
+Terah December: Hera sirf satrah kilometre door tha. Ek pixel — ek point
+saat metre. Isse pehle itni clearly Dimorphos kabhi nahi dikha tha.
+
+====================================================================
+S07 — DECEMBER KI TASVEEREIN (target 33 s)
+====================================================================
+Aur phir aayi woh tasveerein jo log yaad rakhenge.
+
+Saat December: Dimorphos Didymos ke bilkul saamne aa gaya. Dono ek kilometre
+door hain, lekin tasveer mein lagta hai jaise ek doosre ko chhoo rahe hain.
+
+Das December: Dimorphos ka saya Didymos par sarak raha hai.
+
+Aur teyis December: sooraj bilkul peeche se. Parchhaiyan gayab, sirf
+chamak. Is "full moon" view mein Dimorphos Didymos se zyada chamakdar
+nikla — shayad woh chhota asteroid naya hai, pichhle kisi takraav se bana.
+
+====================================================================
+S08 — HERA AAGE KAHAN (target 33 s)
+====================================================================
+Aur yeh kahani abhi khatam nahi.
+
+ESA ne Hera ki mission extend kar di hai. Aath May do hazaar atthais ko
+Hera ek naye asteroid ke paas se guzrega — Benguella, baraah kilometre ka,
+jiske baare mein lagbhag kuch bhi nahi pata. Ek din ka flyby, aur phir
+wapas Didymos ke paas — yeh dekhne ke liye ki woh badla ya nahi.
+
+Saath hi, Hera ki seekh Ramses mission ko ja rahi hai — jo do hazaar
+unattis mein Apophis ke paas jayega.
+
+====================================================================
+S09 — MATLAAB (target 30 s)
+====================================================================
+Toh matlab yeh hai: DART ne dikhaya ki hum asteroid hata sakte hain. Hera
+ab dikha raha hai ki hatane par hota kya hai.
+
+Ek din, agar aisa pathar dharti ki taraf aaye, toh yeh dono missions woh
+farq honge jo kisi ke ghar ko bacha sakte hain.
+
+Sawaal aapke liye: agar aap Hera ke saath ek cheez naap sakte, toh kya
+naapte — crater, ya asteroid ka andar ka hissa? Comments mein likhiye.

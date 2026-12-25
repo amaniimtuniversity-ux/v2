@@ -1,0 +1,81 @@
+UNSEEN REALITY — EPISODE 77 — FACT CHECK AND SOURCES
+Title: "Hera: The Crash Scene"
+Peg: ESA's Hera mission reaches the Didymos–Dimorphos system and reports the
+first close-up look at what DART did (Nov–Dec 2026).
+Checked 2026-12-25.
+
+CLAIM BY CLAIM
+--------------
+1. NASA's DART spacecraft struck Dimorphos on 26 September 2022 at about
+   6.1 km/s, shortening its orbital period around Didymos by about 33 minutes.
+   — NASA; ESA.
+2. Earth-based telescopes could measure the orbit change but could not show
+   what happened to the asteroid's body itself. That was Hera's job. — ESA.
+3. Hera launched 7 October 2024 and reached the binary system in late 2026;
+   it began close-proximity operations in early November 2026, about
+   193.5–196.8 million km from Earth. — ESA; Wikipedia mission timeline.
+4. First science results (25 Nov 2026): the DART impact flattened one whole
+   face of Dimorphos into a crater roughly the size of a sports stadium that
+   extends across the asteroid's entire width; the rest of the surface shows
+   no major change; Dimorphos is now tumbling chaotically; hundreds of
+   metre-scale boulders orbit the pair. — ESA, "Hera reveals stadium-sized
+   asteroid crater from spacecraft impact".
+5. Patrick Michel (Hera principal investigator, CNRS / Observatoire de la
+   Côte d'Azur): scientists debated whether Dimorphos kept a crater, changed
+   shape, or stayed the same — "much to our surprise the answer turns out to
+   be all three at once." — ESA release.
+6. The crater contains a still-ambiguous elongated landform, possibly a large
+   boulder. — ESA, 3 Dec 2026.
+7. Hera cannot orbit the asteroids conventionally: the gravity field is too
+   weak, so it flies hyperbolic arcs at about 12 cm/s relative to the pair,
+   firing thrusters every three then four days to maintain bowtie-shaped
+   manoeuvres with 13 km flybys. ESA also calls the early-phase path a
+   "rectangular orbit". — ESA.
+8. Instruments: monochrome Asteroid Framing Camera (AFC), HyperScout H
+   hyperspectral imager (25 colour bands at once), JAXA's Thermal Infrared
+   Imager (TIRI), plus a laser altimeter (Planetary Altimeter) that began
+   operations in December 2026. — ESA.
+9. 13 December 2026: image from about 17 km, roughly 1.7 m per pixel — the
+   most detailed view of the pair to that date. 14 December: low-phase-angle
+   ("full Moon"-style) view from 13.8 km. — ESA.
+10. 7 December 2026: images from 27 km show Dimorphos appearing to touch
+    Didymos although the two are about 1 km apart. 10 December: a sequence
+    shows Dimorphos's shadow crossing Didymos. — ESA, 11 and 14 Dec 2026.
+11. In the low-phase view, Didymos's equatorial ridge appears brighter than
+    its poles, and Dimorphos appears brighter still — ESA's Michael Kueppers
+    suggests finer material, less space weathering, or a younger origin for
+    Dimorphos. Offered as a suggestion, not a result. — ESA, 23 Dec 2026.
+12. Sizes and spin: Didymos 730 m across, rotating once every 2.2 hours (one
+    of the fastest-spinning objects of its size); Dimorphos 151 m across,
+    orbiting at about 1 km. — ESA.
+13. Mission extension: Hera will fly past the 12-km asteroid Benguella on
+    8 May 2028 after an 11-month cruise, then return to Didymos at the end of
+    2028; the current Didymos phase ends June 2027 followed by a month-long
+    technology demonstration, with near-global mapping to 10 cm per pixel
+    during extended proximity operations. — ESA, 22 Dec 2026.
+14. ESA's Ramses mission will rendezvous with Apophis, which flies past Earth
+    on 13 April 2029; Hera's operations team experience feeds into it and
+    into Comet Interceptor. — ESA.
+15. Two CubeSats, Milani and Juventas, are planned for deployment in
+    January 2027. — ESA.
+
+WHAT THE EPISODE DOES NOT CLAIM
+-------------------------------
+- That the "all three at once" answer means Dimorphos is unstable or will
+  break up. Chaotic rotation is reported, not a breakup prediction.
+- That Hera has finished measuring the momentum transfer. That analysis is
+  ongoing through 2027.
+- That the boulders are a hazard to Earth. They orbit the binary system.
+- Any figure for how much the impact changed Dimorphos's mass.
+
+SOURCES
+-------
+- ESA, "Hera reveals stadium-sized asteroid crater from spacecraft impact",
+  25 Nov 2026.
+- ESA, "Hera's asteroid shows its crater face", 3 Dec 2026.
+- ESA, "Hera's asteroids glimpsed in alignment", 11 Dec 2026.
+- ESA, "Dimorphos asteroid casts shade on its Didymos parent", 14 Dec 2026.
+- ESA, "Hera closes in on worldlet in motion", 17 Dec 2026.
+- ESA, "Extended Hera mission will go to unknown asteroid", 22 Dec 2026.
+- ESA, "Hera's asteroids spotlit in sunlight", 23 Dec 2026.
+- NASA, DART mission pages (impact date, speed, 33-minute orbit change).
