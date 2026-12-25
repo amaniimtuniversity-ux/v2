@@ -91,7 +91,14 @@ Shorts size ...... all three under 1.5 MB (vertical CRF 38)
 ====================================================================
 6. RELEASE
 ====================================================================
-Repo: amaniimtuniversity-ux/v2 · tag ep80 · release "EP80 — Hubble Gir Raha Hai"
-Assets: master, short1–3, thumbnail (5). Verification: range GET → 206 on
-every asset.
-Repo copies of the text kits live in ur_repo/ur_studio/.
+Repo: amaniimtuniversity-ux/v2 · tag ep80 (commit b2e7dd4)
+Release: "EP80 — Hubble Gir Raha Hai" · release id 497679467
+Assets uploaded (5), all HTTP 201:
+  942520617  ep80_hubble_gir_raha_hai.mp4
+  942520897  ep80_short1.mp4
+  942521003  ep80_short2.mp4
+  942521255  ep80_short3.mp4
+  942521383  ep80_thumbnail.jpg
+Verification: range GET (bytes 0-1023) on
+releases/download/ep80/<file> → 206 for all five assets.
+Repo copies of the text kits and specs live in ur_repo/ur_studio/.
