@@ -1,0 +1,187 @@
+UNSEEN REALITY — EPISODE 80
+FACT CHECK AND SOURCES
+"Hubble Gir Raha Hai" (English: "Hubble Is Falling") · checked 2026-11-24
+
+Legend: [V] verified from the named source · [C] careful phrasing used in VO/on screen
+Every number spoken in the narration appears below with its source.
+
+====================================================================
+A. THE SOLICITATION (the news hook of the episode)
+====================================================================
+1. On 29 October 2026 NASA/Goddard posted a Request for Information on
+   SAM.gov, solicitation number 80GSFC27RFIHSTS; NASA's own announcement
+   followed on 30 October 2026. [V] SAM.gov notice
+   https://sam.gov/opp/2ecd9dbf4a3946b4968cc0ebaa75d0b3/view
+2. It is a sources-sought notice, explicitly "NOT A REQUEST FOR PROPOSAL";
+   responses are capped at 25 pages PDF, no export-controlled information,
+   and "the Government will not pay for the information submitted in
+   response." [V] SAM.gov notice.
+3. Three mission options are named verbatim: (1) capture HST in low Earth
+   orbit and boost it to at least 600 km, (2) an on-orbit servicing mission
+   to "enhance its ongoing performance and increase its resilience", (3) a
+   "controlled reentry disposal". [V] SAM.gov notice.
+4. Requirement wording: the boost/servicing mission "must not harm the HST"
+   and the mission "is expected to occur by 2032". [V] SAM.gov notice.
+5. Who supplies what: GSFC offers HST technical data, expert consultation
+   and coordinated HST operations; the contractor brings "all other
+   resources (including the launch vehicle, spacecraft, crew if applicable,
+   and servicing vehicle mission operations)". [V] SAM.gov notice.
+6. Response deadline: 3 p.m. EST, Monday 30 November 2026, by e-mail to the
+   GSFC contracting contact. [V] SAM.gov notice. A later posting shows an
+   amended deadline of 7 December 2026 (notice still lists 30 November in
+   the response instructions). [V] SAM.gov / aggregator copy of the notice
+   https://www.hillsignal.com/sam-notice/4e2e9c0b-2962-4d5c-b939-aa249298ffee
+   [C] VO says "responses end-November 2026" and does not commit to either
+   date; the upload-kit description carries both.
+7. NASA's public framing: Hubble is "likely to re-enter the atmosphere in
+   the 2033 to 2034 timeframe". [V] NASA announcement, 30 Oct 2026.
+8. Earlier RFI for the same idea: 22 December 2022, open to 24 January 2023,
+   drew eight responses; NASA said on 4 June 2024 that after "exploring the
+   current commercial capabilities, we are not going to pursue a reboost
+   right now". [V] The Space Review (eight responses), NPR (4 June 2024
+   quote) as reported in Daybreak Wire's summary
+   https://daybreakwire.com/science/hubble-orbit-decay-nasa-rescue-request/
+9. STScI's planning documents state that a boost "would require planning and
+   funding to start in FY27". [V] STScI Hubble roadmap, quoted ibid.
+
+====================================================================
+B. THE ORBIT
+====================================================================
+10. HST has no propulsion system of its own. [V] SAM.gov notice: "HST does
+    not have a propulsion system and, without a servicing action, will
+    ultimately experience an uncontrolled reentry."
+11. Lifetime analysis performed July 2026: 10% probability of reentry by
+    September 2032, 50% probability by December 2033. [V] SAM.gov notice
+    (spelled out verbatim in the same paragraph as B10).
+12. Altitude today ~470 km; ~583 km after the STS-109 (Columbia) servicing
+    mission of March 2002, the last reboost Hubble ever received. [V] NASA
+    HST orbital data / Ars Technica orbital-dynamics analysis, reported in
+    the October 2026 coverage (same figure across Ars Technica,
+    NASASpaceflight and Daybreak Wire).
+    [C] VO says "saat sau bais se chaar sau sattar" and "aakhri baar do
+    hazaar do mein upar uthaya gaya" — both from this figure.
+13. The 2009 servicing mission STS-125 did NOT reboost Hubble; it left the
+    orbit where it was. [V] NASA STS-125 mission summary.
+14. Decay ≈113 km over ~24 years ≈ 4.7 km/year average. [C] Derived from
+    the two published altitudes above; spoken as "dheere-dheere neeche",
+    the per-year rate is not voiced.
+15. 200,000th orbit: 19 September 2026. [V] NASA HST 200,000-orbit
+    anniversary material.
+16. Launch: 24 April 1990, STS-31, Space Shuttle Discovery (OV-103).
+    [V] NASA; image record s31-04-027 dated 1990-04-25 for the deployment
+    photography.
+17. 2.4 m primary mirror, ~12 metric tons. [V] NASA HST fact sheet.
+18. Solar activity inflates the upper atmosphere and increases drag at
+    Hubble's altitude. [V] NASA; this is the mechanism NASA cites for the
+    accelerated decay in the July 2026 analysis.
+    [C] The episode says "sooraj active ho, toh atmosphere phoolta hai" —
+    standard explanation, no numeric claim attached.
+
+====================================================================
+C. GYROSCOPES AND SCIENCE OUTPUT
+====================================================================
+19. Six gyroscopes built; after failures Hubble has been flying on a single
+    gyro since 4 June 2024 (announced together with the decision not to
+    pursue a commercial reboost). [V] NASA, 4 June 2024 media telecon and
+    release.
+20. Cost of one-gyro mode: roughly 12% less observing time and no ability to
+    track targets closer to the Sun than Mars. [V] NASA HST project
+    statements at the same 4 June 2024 briefing.
+21. 1,073 peer-reviewed papers based on Hubble data in the last reporting
+    year. [V] NASA/STScI annual reporting as quoted in the Hubble budget
+    coverage of 2026.
+22. Hubble observing proposals are oversubscribed roughly 6:1. [V] STScI
+    Cycle proposal statistics.
+23. Ultraviolet capability is unique until the Habitable Worlds Observatory,
+    currently planned for the 2040s. [V] NASA astrophysics programme
+    documentation; SAM.gov notice itself says a servicing activity "will
+    help minimize or eliminate the time gap between the existence of the
+    HST capabilities and those of HWO".
+24. Soft Capture Mechanism: a passive ring installed on Hubble's aft bulkhead
+    by the STS-125 crew in May 2009 so a future vehicle could capture the
+    telescope for disposal. [V] NASA SM4/STS-125 hardware documentation.
+25. STS-125 (May 2009) installed WFC3 and COS, replaced gyroscopes, batteries
+    and other hardware. [V] NASA STS-125 mission summary.
+
+====================================================================
+D. THE SWIFT / LINK PRECEDENT (short #3 is built on this)
+====================================================================
+26. NASA's Neil Gehrels Swift Observatory had no propulsion; increased solar
+    drag was bringing it down faster than predicted. [V] NASA; Spaceflight
+    Now, 4 Nov 2026.
+27. NASA contracted Katalyst Space Technologies (Flagstaff, Arizona) with
+    $30 million in September 2025 to build and launch LINK and boost Swift
+    to ~600 km, on a nine-month schedule. [V] SpacePolicyOnline, 23 Sep 2026
+    https://spacepolicyonline.com/news/swift-rescue-mission-may-not-have-succeeded-but-no-regrets/
+28. LINK launched 3 July 2026 on a Northrop Grumman Pegasus XL released from
+    the Stargazer L-1011. [V] Ars Technica
+    https://arstechnica.com/space/2026/08/nasa-calls-off-mission-to-rescue-swift-gamma-ray-observatory/
+29. Failure mode: an unresponsive RCS valve spun the spacecraft up and a
+    power-circuit switch failure took out reaction wheels — two of three
+    wheels were unavailable, leaving too little propellant for a safe
+    capture and boost. [V] Katalyst PI Kieran Wilson, National Academies
+    CAA briefing, reported by SpacePolicyOnline; Ars Technica.
+    [C] VO: "do reaction wheels kharab ho gaye, aur spacecraft ghoomne lagi"
+    — matches this reporting.
+30. 19 August 2026: NASA and Katalyst jointly concluded the mission "will not
+    include the capture and boost"; the capture attempt was called off.
+    [V] Joint statement, reported by Reuters/Ars Technica/Scientific
+    American on 19–20 August 2026.
+31. LINK still flew a rendezvous demonstration, closing to 12–15 km
+    (7.5–9 miles) of Swift on 4 September 2026, deploying all three robotic
+    arms and test-firing its electric thrusters. [V] NASA update, reported
+    by NeoTeo
+    https://www.neoteo.com/en/link-reentered-after-failed-attempt-to-raise-swifts-orbit
+32. LINK reentered 25 September 2026 (Katalyst); Jonathan McDowell's tracking
+    puts reentry at 24 September 2026, 14:38 UTC. [V] ibid; SpacePolicyOnline.
+    [C] The VO does not state a LINK reentry date — the date was removed at
+    the accuracy pass because the two sources disagree by one day. It says
+    only "wapas jal gayi".
+33. Swift reentered 4 November 2026 at 7:39 a.m. EST (12:39 UTC) over
+    Indonesia's North Sumatra region, ~3.4°N 98.6°E, per U.S. Space Force
+    tracking confirmed by NASA. [V] Spaceflight Now
+    https://spaceflightnow.com/2026/11/04/nasas-neil-gehrels-swift-observatory-reenters-over-western-indonesia/
+34. Swift: launched 20 November 2004, designed for two years, ~2,000
+    gamma-ray bursts, ~7,000 papers. [V] Spaceflight Now, ibid.
+    [C] Not voiced in EP80 except as context; kept for the description.
+
+====================================================================
+E. MONEY AND THE DECISION-MAKERS
+====================================================================
+35. FY2026 enacted appropriations (PL 119-74, signed 23 January 2026): NASA
+    $24.4 B; Science Mission Directorate $7.25 B; astrophysics $1.6 B
+    including Hubble $98 M, JWST $208 M, Roman $300 M, HWO $150 M.
+    [V] Consolidated Appropriations Act, 2026, as analysed by AAS and
+    SpaceNews.
+36. NASA spent $98.8 M on Hubble in FY2025. [V] NASA budget documents.
+37. STScI planning for FY29–30 shows Hubble operations falling to
+    $64.7 M/year, a cut of more than 40%, with "no new grant awards in
+    FY29-30" and loss of ACS/WFC, WFC3/IR and STIS/CCD modes. [V] STScI
+    planning material reported in the 2026 Hubble budget coverage.
+38. Administrator Jared Isaacman (confirmed 2026) has said an uncontrolled
+    reentry is "not acceptable" and that "you might as well boost it", and
+    is open to an eventual recovery for museum display. [V] Isaacman public
+    remarks, October–November 2026.
+    [C] The VO paraphrases this without quoting a dollar figure; NASA has
+    allocated no mission funding to date — the RFI explicitly says the
+    Government will not pay for the information submitted, and no
+    acquisition has been funded. [V] SAM.gov notice.
+39. Hubble is not the only flagship at risk: 2022 SpaceX unfunded Space Act
+    Agreement study (Polaris/Dragon reboost concept) found a boost feasible;
+    NASA declined in 2024. [V] NASA 2022 SAA announcement; NPR, 4 June 2024.
+
+====================================================================
+F. WHAT THE EPISODE DOES NOT CLAIM
+====================================================================
+· No claim that a specific company has bid, been selected, or been funded.
+  The RFI is a sources-sought notice; responses were not public as of
+  recording.
+· No claim about where Hubble would come down in a controlled reentry. NASA
+  has not published a target area; the VO says only "samundar ke upar".
+· No claim that the boost would add exactly 25 years. Ars Technica's orbital
+  analysis estimates "at least 25 more years" at 600 km; the on-screen stat
+  reads "+25 years" and the VO says "dobara pachaas saal ka aasman" as an
+  aspiration, not a guarantee. [C]
+· No reentry date is stated. NASA's own materials give "2033 to 2034"; the
+  July 2026 model gives 10% by Sep 2032 and 50% by Dec 2033. Both are given
+  in the VO; the thumbnail asks "2033 tak reentry ka khatra?" as a question.

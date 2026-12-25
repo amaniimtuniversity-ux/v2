@@ -1,0 +1,139 @@
+UNSEEN REALITY — EPISODE 80
+NARRATION — HINGLISH, voice-00
+Title: "Hubble Gir Raha Hai" (English: "Hubble Is Falling")
+Hook: 36 saal se duniya ka sabse mashhoor telescope dheere-dheere neeche
+      aa raha hai — aur October 2026 mein NASA ne industry se madad maangi.
+Rule: 10 spoken beats. Shorts use S02 (kyun girta hai), S05 (NASA ka sawaal)
+      and S03 (ek gyroscope).
+
+NOTE: the recorded audio of S07 has no LINK reentry date — the two tracking
+sources disagree by one day (Katalyst 25 Sep 2026; McDowell 24 Sep 2026),
+so that sentence was cut at the accuracy pass.
+
+====================================================================
+S00 — HOOK (target 22 s)
+====================================================================
+Unnees sau nabbe se ek telescope dharti ke chaaron taraf ghoom raha hai.
+Chhabbis saal. Do lakh baar dharti ka chakkar.
+
+Lekin ab woh dheere-dheere neeche aa raha hai — aur do hazaar tettis tak
+gir sakta hai.
+
+October do hazaar chhabbis mein NASA ne duniya se madad maangi: Hubble ko
+bachao.
+
+====================================================================
+S01 — KYA HAI (target 28 s)
+====================================================================
+Hubble Space Telescope. Chaubees April, unnees sau nabbe — Discovery
+shuttle ki payload bay se chhoda gaya.
+
+Do point chaar meter ka mirror. Baarah ton ka telescope. Aur ek baat jo
+aksar bhool jaati hai: isme apna engine nahi hai.
+
+Saat sau bais kilometre ki unchai se aaj yeh sirf chaar sau sattar
+kilometre par hai. Aakhri baar use upar uthaya gaya tha do hazaar do mein,
+Columbia shuttle se.
+
+====================================================================
+S02 — SHORT 1: KYUN GIRTA HAI (target 26 s)  [SHORT-SAFE]
+====================================================================
+Kyun? Kyunki chaar sau sattar kilometre par bhi hawa hai — bahut patli,
+lekin hai. Har chakkar mein woh thoda-thoda drag karti hai.
+
+Aur suraj ka mausam? Jab sooraj active hota hai, atmosphere phoolta hai,
+aur drag badh jaata hai.
+
+July do hazaar chhabbis ka analysis: September do hazaar battis tak giraane
+ka chance dus percent, aur December do hazaar tettis tak — pachaas percent.
+
+====================================================================
+S03 — GYROSCOPE (target 27 s)
+====================================================================
+Aur andar ek doosri ghadi bhi chal rahi hai.
+
+Hubble ke paas chhe gyroscopes the. Do hazaar chaubis tak teen kharab ho
+gaye. June do hazaar chaubis se telescope ek hi gyro par chal raha hai.
+
+Iska matlab: target lock karne mein zyada waqt, aasman ka kam hissa ek
+saath, aur takreeban baarah percent observing time kam. Mars se aage koi
+cheez track nahi kar sakta.
+
+====================================================================
+S04 — SCIENCE (target 26 s)
+====================================================================
+Aur phir bhi?
+
+Do hazaar chaubis mein Hubble data se ek hazaar tihत्तर research papers
+aaye. Jo log time maangte hain, unhe milta hai — chhe guna zyada maang.
+
+Sabse badi baat: ultraviolet. Woh Hubble ki aankh hai, aur uske baad koi
+bada ultraviolet telescope — Habitable Worlds Observatory — do hazaar
+chalees ke dashak se pehle nahi aayega.
+
+====================================================================
+S05 — SHORT 2: NASA KA SAWAAL (target 26 s)  [SHORT-SAFE]
+====================================================================
+Isliye untees October, do hazaar chhabbis ko NASA ne ek request nikaali —
+kisi company ko, kisi ko bhi.
+
+Teen option: Hubble ko pakad kar kam se kam chhe sau kilometre tak upar
+uthao. Ya service karo — naye parts, nayi zindagi. Ya phir usse samundar
+mein controlled reentry karwao.
+
+Shart: Hubble ko nuksan nahi pahunchna chahiye, aur mission do hazaar
+battis tak udna chahiye.
+
+====================================================================
+S06 — RING (target 27 s)
+====================================================================
+Aur ek chhoti si baat, jo do hazaar nau mein hi soch li gayi thi.
+
+Aakhri servicing mission — STS one two five — mein astronauts ne Wide
+Field Camera Three aur Cosmic Origins Spectrograph lagaaye, gyros aur
+batteries badle.
+
+Aur Hubble ke aakhri hisse par ek ring lagayi: soft capture mechanism.
+Ek grappling point — jise koi aane wala spacecraft pakad sake. Us waqt
+uska naam tha "disposal". Aaj uska kaam ho sakta hai "bachav".
+
+====================================================================
+S07 — SHORT 3: SWIFT KA SABAK (target 28 s)  [SHORT-SAFE]
+====================================================================
+Aur yeh pehli koshish nahi thi. Isi saal ek dress rehearsal hua — Swift
+telescope par.
+
+NASA ne Katalyst Space ko tees million dollar diye, sirf nau mahine ka
+waqt. LINK spacecraft tees July ko uda.
+
+Phir kya hua? Do reaction wheels kharab ho gaye, aur spacecraft ghoomne
+lagi. Unnees August ko NASA ne capture cancel kar diya. LINK barah-pandrah
+kilometre tak aayi, pakad nahi paayi. Swift khud chaar November ko
+Indonesia ke upar gira.
+
+S08 — MUSHKIL (target 27 s)
+====================================================================
+Toh Hubble kitna mushkil target hai?
+
+Yeh baarah ton ka hai, aur iska optics ekdum saaf chahiye. Kisi bhi
+spacecraft ke thruster ka dhuan mirror par ek patli film bana sakta hai —
+aur ultraviolet wahi sabse pehle kharab hota hai.
+
+Capture ke waqt Hubble kis raftaar se ghoom raha hai, yeh bhi ek
+constraint hai. Aur paisa? NASA ne abhi tak ek mission ke liye budget
+allocate nahi kiya.
+
+====================================================================
+S09 — OUTRO (target 24 s)
+====================================================================
+Toh aage kya?
+
+Agar kuch na kiya, Hubble ka reentry uncontrolled hoga — aur NASA
+administrator ke shabdon mein, woh acceptable nahi hai. Plan hai: koi
+spacecraft pakde, aur samundar ke upar controlled reentry karwaaye.
+
+Aur agar boost ho jaaye — chhe sau kilometre? Chandrama se aage, dobara
+pachaas saal ka aasman.
+
+Sawaal aapke liye: Hubble ko bachana chahiye, ya usse izzat se vida karna
+chahiye? Comments mein likhiye.

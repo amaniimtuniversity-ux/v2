@@ -1,0 +1,97 @@
+UNSEEN REALITY — EPISODE 80
+COMPLETION RECORD
+"Hubble Gir Raha Hai" (English: "Hubble Is Falling")
+Completed: 2026-11-24 · Published: tag ep80, GitHub release ep80
+
+====================================================================
+1. DELIVERABLES
+====================================================================
+MASTER   ep80_hubble_gir_raha_hai.mp4
+         655.50 s (10:55) · 1920×1080 · 30 fps · H.264 CRF 35 · AAC 128k
+         39,370,802 bytes · −17.2 LUFS integrated (−7.6 dBTP peak)
+SHORT 1  ep80_short1.mp4   30.4 s · 1080×1920 · CRF 38 · 1,436,150 bytes
+         from S02 "Kyun girta hai: drag aur sooraj"
+SHORT 2  ep80_short2.mp4   28.1 s · 1080×1920 · CRF 38 · 1,457,257 bytes
+         from S05 "NASA ka sawaal: teen option"
+SHORT 3  ep80_short3.mp4   27.5 s · 1080×1920 · CRF 38 · 1,312,749 bytes
+         from S03 "Ek gyroscope, chhe ki jagah"
+THUMB    ep80_thumbnail.jpg  1280×720 · 146,387 bytes
+KITS     ep80_fact_check_and_sources.txt · ep80_CREDITS_AND_LICENSES.txt
+         ep80_duplicate_check.txt · ep80_youtube_upload_kit.txt
+         ep80_shorts_reels_kit.txt · ep80_narration_hinglish.txt
+         ep80_RELEASE_NOTES.md · EP80_COMPLETION_RECORD.txt (this file)
+SPECS    ur_studio/ep80_spec.json · ur_studio/ep80_short_spec.json
+
+====================================================================
+2. STRUCTURE
+====================================================================
+14 chapters · 42 shots · 12 plates · opener 11 s · outro 34 s
+Lead 11.0 · gap 5.5 · shot fade 0.45 · silences 71 s each at X1–X4
+
+00:11  S00  Chhabbis saal, do lakh chakkar
+00:35  S01  Hubble kya hai — aur engine kyun nahi
+01:06  X1   interlude (71 s)
+02:23  S02  Kyun girta hai: drag aur sooraj
+02:55  S03  Ek gyroscope, chhe ki jagah
+03:23  S04  Phir bhi: 1,073 papers
+03:50  X2   interlude (71 s)
+05:07  S05  NASA ka sawaal: teen option
+05:36  S06  Do hazaar nau: woh ring
+06:10  S07  Swift ka sabak: LINK
+06:45  X3   interlude (71 s)
+08:02  S08  Hubble kitna mushkil target hai
+08:31  S09  Bachana ya vida karna
+09:04  X4   interlude (71 s)
+10:21  outro
+
+====================================================================
+3. SOURCES AND ACCURACY
+====================================================================
+Primary: SAM.gov notice 80GSFC27RFIHSTS (postponed 29 Oct 2026) — three
+mission options, ≥600 km, "must not harm the HST", "expected to occur by
+2032", 10%/50% reentry probabilities, "the Government will not pay".
+Secondary: NASA 30 Oct 2026 announcement; NASA 4 Jun 2024 gyro and reboost
+briefing; NASA STS-125 summary; STScI Hubble planning; Ars Technica,
+Scientific American, New Scientist, Spaceflight Now, SpacePolicyOnline,
+Daybreak Wire (Swift/LINK reporting, Aug–Nov 2026).
+Every spoken number is listed with its source in
+ep80_fact_check_and_sources.txt (41 items, sections A–F).
+
+Corrections made during the build:
+ · LINK reentry date removed from the VO — sources disagree by one day
+   (Katalyst 25 Sep 2026; McDowell 24 Sep 2026). Audio spliced and S07
+   re-rendered; master re-encoded.
+ · Caption "Ek payload bay." did not match the graded deploy90 crop →
+   "Ek din, chaubees April."
+
+====================================================================
+4. QC RESULTS
+====================================================================
+Loudness ......... −17.2 LUFS (target ~−17) · peak −7.6 dBTP
+Duration ......... 655.50 s (10:55), target band 9:30–11:00
+Frame checks ..... 10 master frames + 3 short frames + 3 S07 frames reviewed
+Caption accuracy . all 42 captions checked against the plate and the VO line
+Duplicate check .. 0 collisions vs 3,405 strings / 34 archived specs;
+                   0 repeated plates; 0 narration overlap; 0 image reuse
+Image licence .... 11 NASA public domain + 1 ESA/Hubble CC BY 4.0 (attributed)
+Artist concepts .. none used
+Shorts size ...... all three under 1.5 MB (vertical CRF 38)
+
+====================================================================
+5. KNOWN LIMITATIONS
+====================================================================
+· The RFI response deadline is shown as 30 November 2026 in the notice's
+  response instructions while a later posting shows an amended 7 December
+  2026; the VO avoids both dates and the upload kit carries both.
+· No bidder responses are public, so the episode does not speculate on who
+  might answer the RFI.
+· The "+25 years at 600 km" figure is Ars Technica's orbital estimate and is
+  presented on screen as a stat, in the VO as an aspiration.
+
+====================================================================
+6. RELEASE
+====================================================================
+Repo: amaniimtuniversity-ux/v2 · tag ep80 · release "EP80 — Hubble Gir Raha Hai"
+Assets: master, short1–3, thumbnail (5). Verification: range GET → 206 on
+every asset.
+Repo copies of the text kits live in ur_repo/ur_studio/.

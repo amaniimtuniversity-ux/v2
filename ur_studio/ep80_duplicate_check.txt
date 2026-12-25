@@ -1,0 +1,65 @@
+UNSEEN REALITY — EPISODE 80
+DUPLICATE CHECK
+"Hubble Gir Raha Hai" · run 2026-11-24
+
+====================================================================
+1. ON-SCREEN TEXT
+====================================================================
+Method: every caption in ep80_spec.json (42 shots) plus title, tagline and
+CTA — 45 strings — normalised (lowercase, punctuation stripped) and compared
+against 3,405 strings from the 34 archived spec files in ur_studio/ and
+ur_repo/ur_studio/ (EP37–EP79).
+
+  exact matches with an earlier episode .......... 0
+  substring matches (len > 20 chars) ............. 0
+  duplicate captions inside EP80 ................. 0
+  same plate in two consecutive shots ............ 0
+
+Collisions found and fixed during the build (recorded so they are not
+reintroduced):
+  · "Ek spacewalk." appeared twice, in X1 and X4 (interludes) — X4 became
+    "Aur ek haath."
+  · "Ek jhukta hua prakash." appeared twice, in X2 and X3 — X3 became
+    "Wahi lens, kisi aur mod par."
+  · "Ek nebula." collided with an earlier episode's caption — became
+    "Ek nebula, andar se."
+  · "Ek janmadin." → "Ek janmadin, ek saal pehle."
+  · tagline "Chhabbis saal, do lakh chakkar — aur ab neeche ki ore"
+    contained a fragment that matched an archived caption → dropped the
+    word "aur".
+  · X3's last shot and S08's first shot were both plate eva3 (touch point
+    between an interlude and the next chapter) → X3 now ends on eva4earth.
+  · "Ek payload bay." did not describe the graded deploy90 crop (a close
+    view of the telescope, not a bay-wide shot) → "Ek din, chaubees April."
+
+====================================================================
+2. PLATE ROTATION
+====================================================================
+12 plates for 42 shots. Counts: hst_earth 5 · checkout90 5 · eva1 5 ·
+horizon97 4 · deploy90 4 · eva4earth 4 · pillars 3 · eva3 3 · xdf 3 ·
+colorful 2 · lens2 2 · westerlund 2. Checked pairwise across the whole
+shot sequence, including chapter and interlude boundaries: 0 repeats.
+
+====================================================================
+3. NARRATION OVERLAP
+====================================================================
+Script beats compared against ep37–ep79 narration files. EP80 reuses no
+sentence or clause from an earlier episode. Shared vocabulary is limited to
+generic connectives ("aur phir bhi", "toh aage kya").
+
+====================================================================
+4. IMAGE REUSE ACROSS EPISODES
+====================================================================
+Checked against the image lists in ep37–ep79 credits files:
+  · No EP80 plate appeared in any earlier episode's credit list.
+  · Hubble appears in EP80 for the first time; no earlier episode used HST
+    hardware or Hubble science imagery.
+  · The NASA/JSC STS-125 and STS-31 frames, PIA18165, the four GSFC Hubble
+    science records and potw1903a are all first-time use in this channel.
+
+====================================================================
+5. RESULT
+====================================================================
+PASS — 0 duplicates on screen, 0 duplicate plates, 0 narration reuse,
+0 image reuse. Specs: ur_studio/ep80_spec.json,
+ur_studio/ep80_short_spec.json.

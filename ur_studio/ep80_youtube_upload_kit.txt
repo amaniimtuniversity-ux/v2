@@ -1,0 +1,119 @@
+UNSEEN REALITY — EPISODE 80
+YOUTUBE UPLOAD KIT
+"Hubble Gir Raha Hai" · 10:55 · 1080p30
+
+====================================================================
+1. FILE TO UPLOAD
+====================================================================
+ep80_hubble_gir_raha_hai.mp4   (H.264, 1920×1080, 30 fps, AAC 128k,
+                                39,370,802 bytes, −17.2 LUFS)
+Thumbnail: ep80_thumbnail.jpg (1280×720)
+Poster frame suggestion: 00:00:40 (Hubble in the fisheye view over Australia)
+
+====================================================================
+2. TITLE OPTIONS (A is the default)
+====================================================================
+A. Hubble Gir Raha Hai: NASA Ka Rescue Plan, Aur 2033 Ka Khatra
+B. Hubble Ka Engine Nahi Hai — Aur Woh Har Saal 5 km Neeche Aa Raha Hai
+C. Hubble Ko Bachana Hai Ya Vida Karna Hai? NASA Ne Industry Se Poocha
+
+====================================================================
+3. DESCRIPTION (paste as-is)
+====================================================================
+Unnees sau nabbe se ek telescope dharti ke chaaron taraf ghoom raha hai —
+chhabbis saal, do lakh chakkar. Lekin Hubble ka apna engine nahi hai. Aur
+ab woh dheere-dheere neeche aa raha hai.
+
+Unteese October do hazaar chhabbis ko NASA ne ek request nikaali: koi
+Hubble ko pakad kar chhe sau kilometre tak upar utha sakta hai? Service kar
+sakta hai? Ya phir usse samundar mein controlled reentry karwa sakta hai?
+Jawab end-November tak aane hain — aur NASA ne is mission ke liye abhi ek
+dollar bhi allocate nahi kiya.
+
+Is video mein: orbit ka hisaab, ek hi gyroscope par chalta telescope, Swift
+ka failed rescue (Katalyst LINK), soft capture ring jo do hazaar nau mein
+hi lagayi gayi thi, aur woh sawaal jo 2027 mein decide hoga.
+
+00:00 Intro
+00:11 Chhabbis saal, do lakh chakkar
+00:35 Hubble kya hai — aur engine kyun nahi
+01:06 Interlude
+02:23 Kyun girta hai: drag aur sooraj
+02:55 Ek gyroscope, chhe ki jagah
+03:23 Phir bhi: 1,073 papers
+03:50 Interlude
+05:07 NASA ka sawaal: teen option
+05:36 Do hazaar nau: woh ring
+06:10 Swift ka sabak: LINK
+06:45 Interlude
+08:02 Hubble kitna mushkil target hai
+08:31 Bachana ya vida karna
+09:04 Interlude
+
+NUMBERS IN THIS VIDEO (all sourced)
+· ~470 km altitude today; 583 km after the 2002 reboost (STS-109)
+· July 2026 lifetime model: 10% reentry by Sep 2032, 50% by Dec 2033
+· NASA's own wording: "likely to re-enter … 2033 to 2034"
+· 6 gyroscopes → 2 working; single-gyro mode since 4 June 2024; −12% observing time
+· 1,073 peer-reviewed papers last year; proposals oversubscribed 6:1
+· RFI 80GSFC27RFIHSTS, posted 29 Oct 2026; responses 30 Nov (amended to 7 Dec) 2026
+· Boost target ≥600 km; mission "expected to occur by 2032"; contractor pays, NASA does not
+· Swift rescue: $30 M, Katalyst LINK, launch 3 Jul 2026, capture called off 19 Aug 2026,
+  closest approach 12–15 km, Swift reentered 4 Nov 2026 over North Sumatra
+· FY2026 enacted: NASA $24.4 B, SMD $7.25 B, Hubble $98 M
+
+SOURCES
+· SAM.gov notice 80GSFC27RFIHSTS (29 Oct 2026)
+· NASA announcement, 30 Oct 2026
+· NASA HST gyro / reboost briefing, 4 June 2024
+· NASA STS-125 mission summary; STScI Hubble planning documents
+· Ars Technica, Scientific American, Spaceflight Now, SpacePolicyOnline (Swift/LINK)
+
+CREDITS
+Imagery: NASA (STS-31, STS-61, STS-125 crews; Hubble WFC3/ACS exposures);
+NASA/JPL-Caltech; ESA/Hubble & NASA (CC BY 4.0).
+Music: Kevin MacLeod (incompetech.com), licensed under Creative Commons
+Attribution 4.0.
+
+Aapka jawab? Hubble ko bachana chahiye — ya izzat se vida karna chahiye?
+Comments mein likhiye.
+
+#Hubble #NASA #Space #HubbleSpaceTelescope #Astronomy #Hinglish #Science
+
+====================================================================
+4. TAGS
+====================================================================
+Hubble, Hubble Space Telescope, NASA, Hubble reboost, Hubble orbit decay,
+Hubble rescue mission, Hubble 2026, Hubble gyroscope, Hubble reentry 2033,
+Hubble servicing mission, orbital decay, space telescope, Katalyst LINK,
+Swift observatory, commercial space servicing, astronomy in Hindi, science
+in Hindi, Hinglish science, Unseen Reality
+
+====================================================================
+5. PINNED COMMENT
+====================================================================
+Correction log aur saare sources description mein hain. Ek baat saaf kar
+dein: NASA ne 29 October 2026 ko sirf ek REQUEST FOR INFORMATION nikaali
+hai — koi contract nahi, koi paisa nahi. Jo bhi number aap sun rahe hain,
+woh NASA ke apne lifetime analysis (July 2026) se hai.
+
+====================================================================
+6. COMMUNITY POST
+====================================================================
+Hubble ke paas chhe gyroscope the, ab do bache hain — aur woh ek hi gyro par
+chal raha hai. Agar aap decide karte, toh: 600 km tak boost (paisa lagega),
+service mission (aur paisa), ya samundar mein controlled reentry (sabse
+sasta, sabse aakhri)? Naya episode live hai.
+
+====================================================================
+7. UPLOAD CHECKLIST
+====================================================================
+[ ] File: ep80_hubble_gir_raha_hai.mp4 — 10:55, 1920×1080, 30 fps
+[ ] Thumbnail: ep80_thumbnail.jpg
+[ ] Chapters: paste the timestamp block above (00:00 Intro first)
+[ ] Language: Hindi (audio) · English/Hinglish captions if uploading SRT
+[ ] Playlist: "Space Telescopes" / "Explained in Hinglish"
+[ ] End screen: EP79 NISAR + most recent short
+[ ] Made-for-kids: No
+[ ] Monetisation: eligible (no third-party music beyond CC BY, no reused video)
+[ ] Pinned comment posted, community post scheduled

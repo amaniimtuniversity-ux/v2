@@ -1,0 +1,101 @@
+UNSEEN REALITY — EPISODE 80
+SHORTS / REELS KIT
+"Hubble Gir Raha Hai" — three vertical cuts (1080×1920, 30 fps)
+
+Each short is a self-contained beat from the master with its own hook and a
+2 s brand outro. Post order: SHORT 1 (why it falls) → SHORT 2 (NASA's three
+options) → SHORT 3 (one gyroscope).
+
+====================================================================
+SHORT 1 — "Kyun girta hai"  (ep80_short1.mp4, from S02)
+====================================================================
+Runtime: 30.4 s · 1,436,150 bytes
+Hook frame: Hubble against the Earth's limb.
+
+CAPTION
+470 km par bhi hawa hai — bahut patli, lekin hai. Har chakkar mein thoda
+drag. July 2026 ka NASA model: Sep 2032 tak reentry ka 10% chance, Dec 2033
+tak 50%. #Hubble #NASA
+
+TITLE
+Hubble 470 km par hai — aur hawa use neeche kheench rahi hai 🌍
+
+DESCRIPTION
+Hubble ka apna engine nahi hai. 470 km par atmosphere bilkul khatam nahi
+hoti — solar activity badhne par woh phoolti hai aur drag badh jaata hai.
+NASA ke July 2026 lifetime analysis ke mutabik 10% chance hai ki Hubble
+September 2032 tak gira de, aur 50% chance December 2033 tak. Poora
+episode: (link)
+
+HASHTAGS
+#Hubble #NASA #Space #Satellite #Orbit #Astronomy #Hinglish #Science
+#UnseenReality
+
+PINNED COMMENT
+Numbers NASA ke apne lifetime analysis se hain, jo 29 October 2026 ki RFI
+mein chhape hain — koi estimate nahi.
+
+====================================================================
+SHORT 2 — "NASA ka sawaal"  (ep80_short2.mp4, from S05)
+====================================================================
+Runtime: 28.1 s · 1,457,257 bytes
+Hook frame: fisheye Hubble over Australia.
+
+CAPTION
+Unteese October 2026: NASA ne poocha — koi Hubble ko 600 km tak utha sakta
+hai? Service kar sakta hai? Ya samundar mein gira sakta hai? Kharcha
+contractor ka. #Hubble #NASA
+
+TITLE
+NASA ne industry se madad maangi — par ek dollar nahi diya 🛰️
+
+DESCRIPTION
+Request for Information 80GSFC27RFIHSTS, 29 October 2026: teen option —
+600 km tak boost, servicing mission, ya controlled reentry. Mission do
+hazaar battis tak, Hubble ko nuksan bina. NASA ne paisa allocate nahi kiya;
+jawab 30 November (amended: 7 December) 2026 tak. Poora episode: (link)
+
+HASHTAGS
+#Hubble #NASA #SpaceNews #Space #Satellite #Hinglish #Science
+#UnseenReality
+
+PINNED COMMENT
+Yeh RFI hai — request for information, tender nahi. NASA ke documents mein
+saaf likha hai: "the Government will not pay for the information submitted
+in response."
+
+====================================================================
+SHORT 3 — "Ek gyroscope"  (ep80_short3.mp4, from S03)
+====================================================================
+Runtime: 27.5 s · 1,312,749 bytes
+Hook frame: spacewalking astronaut at Hubble's aft bulkhead.
+
+CAPTION
+Chhe gyroscope the. Aaj do bache hain — aur Hubble ek hi par chal raha hai.
+Keemat: takreeban 12% observing time. #Hubble #NASA #Space
+
+TITLE
+Hubble ek gyroscope par chal raha hai 🌀
+
+DESCRIPTION
+June 2024 se Hubble single-gyro mode mein hai: target lock dheere hota
+hai, aasman ka kam hissa ek saath dikhta hai, aur takreeban 12% observing
+time kam milta hai. Mars se aage ke targets track nahi ho sakte.
+Poora episode: (link)
+
+HASHTAGS
+#Hubble #NASA #Gyroscope #Space #Astronomy #Hinglish #Science
+#UnseenReality
+
+PINNED COMMENT
+Gyroscope pointing ke liye hote hain, camera ke liye nahi — Hubble inke
+bina itna steady nahi reh sakta.
+
+====================================================================
+POSTING NOTES
+====================================================================
+· All three are 1080×1920, H.264 CRF 38, AAC 112k, +faststart.
+· First frame is already a full-frame photo with caption — no dead air.
+· Text sits inside the top 12% / bottom 20% safe area for Reels and Shorts.
+· Cross-post order for TikTok/Reels: Short 1 → Short 3 → Short 2 (hook,
+  surprise, then news).

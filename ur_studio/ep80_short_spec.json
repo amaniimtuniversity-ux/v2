@@ -1,0 +1,151 @@
+{
+ "ep": 80,
+ "title": "Hubble Gir Raha Hai",
+ "tagline": "Chhabbis saal, do lakh chakkar \u2014 ab neeche ki ore",
+ "cta": "Hubble ko bachana chahiye, ya izzat se vida karna chahiye? Comments mein likhiye.",
+ "outro_sub": "Sources and image credits: description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep80",
+ "music": "/home/user/.cache/ep80/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 2.0,
+ "outro": 2.0,
+ "gap": 1.2,
+ "out": "/tmp/ep80_short_master.mp4",
+ "short_prefix": "/home/user/ep80_short",
+ "short_chapters": [
+  "S02",
+  "S05",
+  "S03"
+ ],
+ "chapters": [
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep80/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/hst_earth.jpg",
+     "caption": "Chaar sau sattar kilometre par bhi hawa hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "470 km",
+      "altitude today"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/checkout90.jpg",
+     "caption": "Sooraj active ho, toh atmosphere phoolta hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "solar activity",
+      "more drag"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/horizon97.jpg",
+     "caption": "Dus percent do hazaar battis tak. Pachaas percent tettis tak.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "10% / 50%",
+      "jul 2026 model"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/home/user/.cache/ep80/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/eva3.jpg",
+     "caption": "Chhe gyroscopes the. Chaubis tak teen kharab ho gaye.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "6 -> 2",
+      "gyroscopes"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/eva1.jpg",
+     "caption": "June chaubis se: ek gyro mode.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Jun 2024",
+      "one-gyro mode"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/deploy90.jpg",
+     "caption": "Baarah percent observing time kam.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "-12%",
+      "observing time"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep80/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/hst_earth.jpg",
+     "caption": "Unteese October: NASA ne industry se poocha.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "29 Oct 2026",
+      "RFI"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/eva4earth.jpg",
+     "caption": "Chhe sau kilometre upar, ya service, ya controlled reentry.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      ">=600 km",
+      "three options"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/deploy90.jpg",
+     "caption": "Do hazaar battis tak. Aur Hubble ko nuksan nahi.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "by 2032",
+      "requirement"
+     ],
+     "dim": null
+    }
+   ]
+  }
+ ]
+}

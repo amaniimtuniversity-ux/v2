@@ -1,0 +1,574 @@
+{
+ "ep": 80,
+ "title": "Hubble Gir Raha Hai",
+ "tagline": "Chhabbis saal, do lakh chakkar \u2014 ab neeche ki ore",
+ "cta": "Hubble ko bachana chahiye, ya izzat se vida karna chahiye? Comments mein likhiye.",
+ "outro_sub": "Sources and image credits: description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep80",
+ "music": "/home/user/.cache/ep80/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 34.0,
+ "gap": 5.5,
+ "out": "/tmp/ep80_hubble.mp4",
+ "short_prefix": "/home/user/ep80_short",
+ "short_chapters": [
+  "S02",
+  "S05",
+  "S07"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/home/user/.cache/ep80/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/horizon97.jpg",
+     "caption": "Unnees sau nabbe se ek telescope dharti ke chaaron taraf.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "1990",
+      "36 years"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/hst_earth.jpg",
+     "caption": "Chhabbis saal. Do lakh dharti ke chakkar.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "200,000",
+      "orbits, Sep 2026"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/deploy90.jpg",
+     "caption": "Ab woh dheere-dheere neeche aa raha hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2033-34",
+      "reentry window"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/home/user/.cache/ep80/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/checkout90.jpg",
+     "caption": "Chaubees April, unnees sau nabbe: Discovery se chhoda gaya.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "24 Apr 1990",
+      "STS-31"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/eva1.jpg",
+     "caption": "Do point chaar meter ka mirror, baarah ton ka telescope.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2.4 m",
+      "mirror"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/eva4earth.jpg",
+     "caption": "Aur isme apna engine nahi hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "no propulsion",
+      "drag only"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "audio": "/home/user/.cache/ep80/audio/X1.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/pillars.jpg",
+     "caption": "Ek nebula, andar se.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/horizon97.jpg",
+     "caption": "Ek orbit.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/eva1.jpg",
+     "caption": "Aur ek EVA.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep80/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/hst_earth.jpg",
+     "caption": "Chaar sau sattar kilometre par bhi hawa hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "470 km",
+      "altitude today"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/checkout90.jpg",
+     "caption": "Sooraj active ho, toh atmosphere phoolta hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "solar activity",
+      "more drag"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/horizon97.jpg",
+     "caption": "Dus percent do hazaar battis tak. Pachaas percent tettis tak.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "10% / 50%",
+      "jul 2026 model"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/home/user/.cache/ep80/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/eva3.jpg",
+     "caption": "Chhe gyroscopes the. Chaubis tak teen kharab ho gaye.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "6 -> 2",
+      "gyroscopes"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/eva1.jpg",
+     "caption": "June chaubis se: ek gyro mode.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Jun 2024",
+      "one-gyro mode"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/deploy90.jpg",
+     "caption": "Baarah percent observing time kam.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "-12%",
+      "observing time"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep80/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/pillars.jpg",
+     "caption": "Do hazaar chaubis: ek hazaar tih\u0924\u094d\u0924\u0930 research papers.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "1,073",
+      "papers in 2024"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/xdf.jpg",
+     "caption": "Time maangne walon ko milta hai \u2014 chhe guna zyada.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "6:1",
+      "oversubscribed"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/colorful.jpg",
+     "caption": "Ultraviolet Hubble ki aankh hai. Agla: HWO, chaalees ke dashak.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "UV",
+      "unique until HWO"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "audio": "/home/user/.cache/ep80/audio/X2.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/xdf.jpg",
+     "caption": "Ek deep field.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/lens2.jpg",
+     "caption": "Ek lens, aasman mein.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/colorful.jpg",
+     "caption": "Aur ek aur deep field.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep80/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/hst_earth.jpg",
+     "caption": "Unteese October: NASA ne industry se poocha.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "29 Oct 2026",
+      "RFI"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/eva4earth.jpg",
+     "caption": "Chhe sau kilometre upar, ya service, ya controlled reentry.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      ">=600 km",
+      "three options"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/deploy90.jpg",
+     "caption": "Do hazaar battis tak. Aur Hubble ko nuksan nahi.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "by 2032",
+      "requirement"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep80/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/eva1.jpg",
+     "caption": "Do hazaar nau: STS one two five, aakhri servicing mission.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "May 2009",
+      "STS-125"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/eva3.jpg",
+     "caption": "WFC3, COS, naye gyros, nayi batteries.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "SM4",
+      "upgrades"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/checkout90.jpg",
+     "caption": "Aur ek ring: soft capture mechanism.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2009",
+      "capture ring"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/home/user/.cache/ep80/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/horizon97.jpg",
+     "caption": "Isi saal ek dress rehearsal: Swift telescope.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2026",
+      "Swift"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/eva4earth.jpg",
+     "caption": "Katalyst ka LINK: tees July ko uda.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "3 Jul 2026",
+      "launch"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/hst_earth.jpg",
+     "caption": "Unnees August: rescue cancel. LINK wapas jal gayi.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "19 Aug 2026",
+      "rescue called off"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "audio": "/home/user/.cache/ep80/audio/X3.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/westerlund.jpg",
+     "caption": "Ek janmadin, ek saal pehle.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/lens2.jpg",
+     "caption": "Wahi lens, kisi aur mod par.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/eva4earth.jpg",
+     "caption": "Aur ek kinara.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/home/user/.cache/ep80/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/eva3.jpg",
+     "caption": "Baarah ton, aur optics ekdum saaf.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "12 t",
+      "mass"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/checkout90.jpg",
+     "caption": "Thruster ka dhuan mirror par patli film bana sakta hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "contamination",
+      "UV risk"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/hst_earth.jpg",
+     "caption": "Aur paisa? Abhi tak allocate nahi hua.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "$0",
+      "allocated"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/home/user/.cache/ep80/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/pillars.jpg",
+     "caption": "Agar boost ho jaaye: dobara pachaas saal ka aasman.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "600 km",
+      "+25 years"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/xdf.jpg",
+     "caption": "Warna: samundar ke upar controlled reentry.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "disposal",
+      "ocean"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/westerlund.jpg",
+     "caption": "Hubble: bachana ya vida karna?",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "audio": "/home/user/.cache/ep80/audio/X4.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/deploy90.jpg",
+     "caption": "Ek din, chaubees April.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/checkout90.jpg",
+     "caption": "Ek checkout.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep80/plate/eva1.jpg",
+     "caption": "Aur ek haath.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  }
+ ]
+}

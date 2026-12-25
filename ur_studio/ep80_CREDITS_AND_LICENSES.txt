@@ -1,0 +1,125 @@
+UNSEEN REALITY — EPISODE 80
+CREDITS AND LICENSES
+Title: "Hubble Gir Raha Hai" (English: "Hubble Is Falling")
+Runtime: 10:55 · 1080p30 · Hinglish narration (voice-00) · 42 shots / 14 chapters
+
+====================================================================
+1. IMAGERY — 12 PLATES
+====================================================================
+All images were downloaded from NASA's own distribution channel, the NASA
+Image and Video Library (images-api.nasa.gov), which serves NASA and NASA-
+partner records. No artist's concepts were used: every plate is a photograph
+taken by a camera — on the Shuttle, on Hubble itself, or Hubble's own science
+detectors. Where a record is a composite of Hubble exposures (the deep fields
+and the anniversary image), that is stated below.
+
+(a) NASA / Johnson Space Center — public domain  [6 plates]
+  s31-04-027   "Hubble Space Telescope above OV-103's payload bay during
+               STS-31 deployment"                    1990-04-25  NASA/JSC
+               → plate deploy90
+  s31-10-017   "STS-31 pre-deployment checkout of HST" 1990-04-25  NASA/JSC
+               → plate checkout90
+  sts061-65-015 "Fisheye view of HST, spherical Earth and Australian
+               landmass" (STS-61, SM1)                1993-12-09  NASA/JSC
+               → plate hst_earth
+  s125e007221  "STS-125 MS5 Feustel and MS3 Grunsfeld during EVA1"
+                                                      2009-05-14  NASA/JSC
+               → plate eva1
+  s125e007862  "STS-125 MS3 Grunsfeld during EVA3"     2009-05-16  NASA/JSC
+               → plate eva3
+  s125e008618  "Earth Observation taken by the STS-125 crew during EVA4"
+                                                      2009-05-17  NASA/JSC
+               → plate eva4earth
+
+(b) NASA / JPL-Caltech — public domain  [1 plate]
+  PIA18165     "Hubble Against Earth Horizon 1997"     1997-10-10  NASA
+               → plate horizon97
+
+(c) NASA / Goddard Space Flight Center — public domain  [4 plates]
+  GSFC_20171208_Archive_e000842
+               "Hubble Goes High Def to Revisit the Iconic 'Pillars of
+               Creation'" — Hubble WFC3 visible-light + infrared composite
+               → plate pillars
+  GSFC_20171208_Archive_e001651
+               "Hubble Goes to the eXtreme to Assemble Farthest-Ever View
+               of the Universe" (eXtreme Deep Field) — 10 years of Hubble
+               exposures combined          → plate xdf
+  GSFC_20171208_Archive_e001061
+               "Hubble Team Unveils Most Colorful View of Universe"
+               (2014 Hubble Ultra Deep Field, full-spectrum composite)
+                                           → plate colorful
+  GSFC_20171208_Archive_e000743
+               "NASA Unveils Celestial Fireworks as Official Image for
+               Hubble 25th Anniversary" (Westerlund 2) → plate westerlund
+
+(d) ESA/Hubble & NASA — CC BY 4.0, credit required  [1 plate]
+  potw1903a    "Peering into the past" (galaxy-cluster gravitational lens)
+               Picture of the Week 1903a · ESA/Hubble & NASA
+               → plate lens2
+               Credit line as published: "ESA/Hubble & NASA"
+
+Licence basis: NASA still images are not copyrighted in the United States
+(NASA Media Usage Guidelines); ESA/Hubble images are released under CC BY
+4.0 and are attributed above and in the video description. No ESA/Hubble
+image is presented as NASA-owned.
+
+Plate balance across 42 shots (no plate appears in two consecutive shots):
+  hst_earth 5 · checkout90 5 · eva1 5 · horizon97 4 · deploy90 4 ·
+  eva4earth 4 · pillars 3 · eva3 3 · xdf 3 · colorful 2 · lens2 2 ·
+  westerlund 2
+
+Grading applied to every plate (mkplates.py): 2800×1575 crop/fit, mild
+contrast and saturation lift, unsharp mask, 2.5% vignette. No content was
+added, removed or composited; no generative or AI imagery is used anywhere
+in this episode.
+
+====================================================================
+2. MUSIC
+====================================================================
+Three tracks by Kevin MacLeod (incompetech.com), licensed under Creative
+Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/),
+crossfaded and ducked under the narration:
+
+  · "Crypto"      — Kevin MacLeod (incompetech.com)
+  · "Fretless"    — Kevin MacLeod (incompetech.com)
+  · "Snowdrop"    — Kevin MacLeod (incompetech.com)
+
+Required attribution, as it appears in the description:
+  "Music: Kevin MacLeod (incompetech.com), licensed under Creative Commons
+  Attribution 4.0."
+
+Music sits at low level under the voice and is sidechain-ducked during
+narration; in the four silent interludes the bed is lifted (+8.5 dB).
+
+====================================================================
+3. VOICE
+====================================================================
+Hinglish narration synthesised with the studio's registered voice-00
+(Hindi/Hinglish, conversational documentary read). No third-party voice
+recording is used. Script: ep80_narration_hinglish.txt.
+
+====================================================================
+4. GRAPHICS
+====================================================================
+All titles, caption cards, stat badges, the channel logo animation, the
+opener, the outro and the thumbnail were generated in-house
+(ur_studio/brand.py, mkthumb80.py) from the base fonts DejaVu Sans Bold and
+DejaVu Sans. No stock templates, no external graphics, no AI-generated
+imagery.
+
+====================================================================
+5. DATA AND FACTUAL SOURCES
+====================================================================
+See ep80_fact_check_and_sources.txt — every spoken number is listed there
+with its source document, including the SAM.gov notice
+80GSFC27RFIHSTS, NASA's 30 October 2026 announcement, NASA's 4 June 2024
+gyro/reboost briefing, ESA/Hubble and the Swift/LINK reporting of
+19 August – 9 November 2026.
+
+====================================================================
+6. ATTRIBUTION TEXT FOR THE VIDEO DESCRIPTION (copy-paste)
+====================================================================
+Imagery: NASA (STS-31, STS-61, STS-125 crews; Hubble WFC3/ACS exposures);
+NASA/JPL-Caltech; ESA/Hubble & NASA (CC BY 4.0).
+Music: Kevin MacLeod (incompetech.com), CC BY 4.0.
+Narration and graphics: Unseen Reality Studio.
