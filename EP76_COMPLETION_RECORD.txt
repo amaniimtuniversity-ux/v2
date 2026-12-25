@@ -57,7 +57,9 @@ KIT FILES
 
 PUBLISHING
   Repo        amaniimtuniversity-ux/v2
-  Release     tag ep76
+  Release     tag ep76 (release id 497083853)
+  URL         https://github.com/amaniimtuniversity-ux/v2/releases/tag/ep76
+  Commit      50e4f42
   Assets      ep76_curiosity.mp4, ep76_short1.mp4, ep76_short2.mp4,
               ep76_short3.mp4
   Verified    range GET 206 on all four assets
