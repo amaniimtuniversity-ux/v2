@@ -1,0 +1,91 @@
+UNSEEN REALITY — EPISODE 78 COMPLETION RECORD
+Title: "Artemis II: Behind the Moon" (Hindi card: ARTEMIS II — CHAAND KE PEECHHE)
+Completed: 2026-11-25 (Asia/Calcutta)
+
+====================================================================
+1. WHAT WAS SHIPPED
+====================================================================
+MASTER   ep78_artemis_ii_behind_the_moon.mp4
+         642.66 s (10:42) · 1920x1080 · 30 fps · H.264 High CRF 33
+         AAC 192 kbps 48 kHz · -17.2 LUFS · true peak -1.6 dBFS
+         35,097,371 B (33.5 MiB) · 14 chapters / 42 shots / 4 interludes
+
+SHORTS   ep78_short1.mp4  25.20 s   809,231 B   (S02 · photos: Earthset/Earthrise/eclipse)
+         ep78_short2.mp4  28.10 s   795,973 B   (S04 · 252,756 mi record)
+         ep78_short3.mp4  27.49 s 1,338,566 B   (S06 · splashdown / 9 vs 103)
+         All 1080x1920, CRF 37, AAC 112k
+
+THUMB    ep78_thumbnail.jpg  1280x720  170,211 B
+         Earthset (art002e021278) full-bleed, "CHAAND KE PEECHHE / KYA THA?"
+
+TEXT     ep78_fact_check_and_sources.txt
+         ep78_CREDITS_AND_LICENSES.txt
+         ep78_duplicate_check.txt
+         ep78_youtube_upload_kit.txt
+         ep78_shorts_reels_kit.txt
+         ep78_RELEASE_NOTES.md
+         ep78_narration_hinglish.txt
+         EP78_COMPLETION_RECORD.txt (this file)
+SPEC     ur_studio/ep78_spec.json, ur_studio/ep78_short_spec.json
+
+====================================================================
+2. RESEARCH AND FACT BASE
+====================================================================
+Topic chosen: Artemis II retrospective (launch 1 Apr 2026, far-side flyby
+6 Apr, splashdown 10 Apr, heat-shield verdict 15 Oct 2026, Artemis III
+summer 2027). 32 numbered facts, each with a named source, in
+ep78_fact_check_and_sources.txt. Key figures: 4,067 mi closest approach;
+252,756 mi max distance (Apollo 13's 248,655 mi record broken); 695,081 mi
+flown; Mach 39 / 24,664 mph entry; 9 vs 103 char-loss locations; 0.59 mi
+splashdown accuracy.
+
+Imagery: 14 official NASA photographs pulled by nasa_id from the NASA
+Images API (art002e… Orion frames + KSC/MSFC ground & recovery frames).
+All public domain. 13 used in the final cut (art002e009284 not used).
+No ESA imagery this episode, so no CC BY-SA attribution obligation
+(contrast EP77). No artist's concepts, no CGI, no generated pixels.
+
+====================================================================
+3. QUALITY GATES PASSED
+====================================================================
+[x] Every spoken number traced to a named source (fact check §A–D).
+[x] Claims deliberately withheld listed in fact check §E.
+[x] Captions: 45 strings vs 1,451 strings from 30 archived specs —
+    0 exact, 0 substring, 0 internal duplicates.
+[x] No identical image in consecutive shots; no plate used more than 4x.
+[x] Vertical-safety pass: brightness measured on the 9:16 centre strip;
+    limb.jpg (mean 1.0) dropped, earthset2 substituted; eclipse caption
+    moved onto eclipse.jpg.
+[x] Master re-rendered once after that pass, re-encoded and re-verified.
+[x] Loudness -17.2 LUFS (channel standard), true peak -1.6 dBFS.
+[x] Shorts re-rendered from the corrected plates (seg_short cache cleared).
+[x] QC frame sheets inspected for master and all three shorts.
+[x] Duplicate/shape check vs EP70–EP77 (no Artemis II imagery used before).
+
+====================================================================
+4. REPO / RELEASE
+====================================================================
+Repo:  https://github.com/amaniimtuniversity-ux/v2
+Tag:   ep78
+Kits committed into ur_repo/ur_studio/ (text kits stay in workspace).
+Release assets: master, 3 shorts, thumbnail — each verified with a
+range GET returning HTTP 206.
+
+Commit:        (filled after push)
+Release id:    (filled after upload)
+Release URL:   https://github.com/amaniimtuniversity-ux/v2/releases/tag/ep78
+
+====================================================================
+5. NOTES FOR NEXT EPISODE (EP79)
+====================================================================
+· bin/ffmpeg + bin/ffprobe vanish on container reset — `pip install
+  imageio-ffmpeg` and chmod +x both wrappers before any render.
+· build_ep.py needs ffmpeg/ffprobe on PATH (export ur_studio/bin).
+· The short spec MUST carry workdir, music, music_vol, duck, tagline, cta,
+  outro_sub, motion and short_chapters — a missing key silently produces
+  no shorts or a KeyError.
+· seg_short/ is cached; delete it if plates change or shorts will re-encode
+  the old frames.
+· Vertical cuts punish wide, mostly-black frames: check the 9:16 centre
+  strip mean luma before choosing short chapters.
+· history: EP73–EP78 masters all live only in their GitHub releases.

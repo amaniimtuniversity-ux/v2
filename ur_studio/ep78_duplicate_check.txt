@@ -1,0 +1,79 @@
+UNSEEN REALITY — EPISODE 78
+DUPLICATE CHECK
+"Artemis II: Behind the Moon" · run 2026-11-24
+
+====================================================================
+1. CAPTION / ON-SCREEN TEXT DUPLICATES
+====================================================================
+Method: every caption in ep78_spec.json (42 shots) plus title, tagline
+and CTA (45 strings total) was normalised (lowercase, strip punctuation)
+and compared against all 1,451 caption strings from the 30 archived spec
+files in ur_repo/ur_studio/ (EP37–EP77).
+
+  exact matches with any earlier episode ......... 0
+  substring matches (len > 14 chars) ............. 0
+  duplicate captions inside EP78 ................. 0
+  identical image in two consecutive shots ....... 0
+  (fixed during build: X2→S05 both opened on
+   shield.jpg; S05 had recovery.jpg twice in a row)
+
+Image balance across the 42 shots (13 plates used of 14 downloaded):
+  earthset 4 · farside 4 · launch 4 · eclipse 4 · earthset2 4 · splash 3 ·
+  crew 3 · rollout 3 · earthrise 3 · peek 3 · recovery 3 · window 2 ·
+  shield 2    (limb.jpg downloaded but NOT used — see below)
+No plate appears more than 4 times in 42 shots.
+
+Darkness check (vertical-safety): every plate was measured for mean luma in
+the 9:16 centre strip (what a vertical crop shows). Two plates were pulled
+from the cut because they read as empty black in that crop: limb.jpg
+(centre mean 1.0) and, as a hero frame, earthrise.jpg (mean 9.2 — kept only
+as a short interlude beat). earthset2 was swapped in for limb everywhere.
+Also fixed during this pass: the solar-eclipse caption in S02 was sitting
+over the "peek" plate; eclipse.jpg now carries that beat and peek moved to
+the S03 flyby opening.
+
+====================================================================
+2. NARRATION / FACT DUPLICATES
+====================================================================
+EP74 covered the Artemis I heat-shield anomaly and the Artemis II delay.
+EP78 re-tells the heat-shield story only as the resolution ("9 vs 103
+char-loss locations") and explicitly frames it as the answer, not a repeat
+of the earlier diagnosis. Beats that overlap with EP74:
+  · Artemis I char-loss figure (103) — repeated by design, restated with
+    the new Artemis II figure for comparison.
+  · Avcoat/186 blocks — first time on this channel (EP74 used the earlier,
+    pre-flight block count discussion in text only).
+Everything else (crew, flyby, far-side photography, eclipse, distance
+record, splashdown, Artemis III/IV plan) is new to the channel.
+
+====================================================================
+3. IMAGE DUPLICATE CHECK (cross-episode)
+====================================================================
+EP78 uses 14 NASA ids, all dated 2025-12-20 or later (Artemis II CDDT,
+rollout, launch, flight, recovery). No earlier episode used any Artemis II
+imagery — EP70–EP73 were DART/LICIACube, EP74–EP75 Hera, EP76–EP77
+Curiosity/Hera. Zero image overlap.
+
+Specific trap avoided: NASA's search for "Orion far side Moon" returns
+Artemis I (art001e…) frames from 2022. All frames in EP78 are art002e…
+(Artemis II, April 2026). Verified id-by-id via images-api.nasa.gov; every
+one returns date_created 2026-04-06/07 except the four ground/recovery
+images (2025-12-20, 2026-01-17, 2026-04-10, 2026-04-11, 2026-04-30).
+
+====================================================================
+4. TITLE / THUMBNAIL CHECK
+====================================================================
+Earlier titles containing "Artemis": EP74 ("...Artemis II...") — see
+ep74 spec title. EP78 title is "Artemis II: Behind the Moon" / card
+"ARTEMIS II — CHAAND KE PEECHHE". No earlier episode used the phrase
+"Behind the Moon", "Chaand ke peechhe" or the thumbnail headline
+"PEECHHE KYA THA?" (checked against every thumbnail text kit in
+ep7*_youtube_upload_kit.txt).
+
+====================================================================
+5. SHORTS CHECK
+====================================================================
+SHORT 1 (S02, Earthset/Earthrise/eclipse) · SHORT 2 (S04, distance record)
+· SHORT 3 (S06, splashdown) — three distinct topics, three distinct hooks.
+None of the three short hooks repeat an EP70–EP77 short hook ("Do saal baad",
+"DART ki yaad", "Hera kaise udta hai", etc.).

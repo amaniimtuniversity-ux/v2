@@ -1,0 +1,574 @@
+{
+ "ep": 78,
+ "title": "Artemis II: Behind the Moon",
+ "tagline": "Chaar log, chaand ke peechhe \u2014 aur ek heat shield ka sawaal",
+ "cta": "Agar aap us khidki se ek minute dekh sakein \u2014 far side ya earthset? Comments mein likhiye.",
+ "outro_sub": "Sources and image credits: description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep78",
+ "music": "/home/user/.cache/ep78/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 34.0,
+ "gap": 5.5,
+ "out": "/tmp/ep78_artemis.mp4",
+ "short_prefix": "/home/user/ep78_short",
+ "short_chapters": [
+  "S02",
+  "S04",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/home/user/.cache/ep78/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/earthset.jpg",
+     "caption": "Dus April, do hazaar chhabbis. Chaar log chaand ke peechhe se laute.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "10 Apr 2026",
+      "splashdown"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/farside.jpg",
+     "caption": "Woh duniya se chaar lakh do kilometre door gaye the.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "252,756 mi",
+      "farthest ever"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/splash.jpg",
+     "caption": "Aur pehli baar, kisi insaan ne far side apni aankhon se dekha.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "10 days",
+      "4 crew"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/home/user/.cache/ep78/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/crew.jpg",
+     "caption": "Wiseman, Glover, Koch, Hansen. Spacecraft ka naam: Integrity.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "4",
+      "astronauts"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/rollout.jpg",
+     "caption": "Pehli April, Kennedy Space Center, pad unchaalis-B.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "1 Apr 2026",
+      "launch"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/launch.jpg",
+     "caption": "SLS: aath point aath million pound ka dhakka.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "8.8 M lbf",
+      "thrust"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "audio": "/home/user/.cache/ep78/audio/X1.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/earthrise.jpg",
+     "caption": "Ek earthrise.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/earthset2.jpg",
+     "caption": "Ek doori.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/window.jpg",
+     "caption": "Aur ek khidki.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep78/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/earthset.jpg",
+     "caption": "Earthset: dharti chaand ke kinare se neeche ja rahi hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "6 Apr 2026",
+      "far side"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/earthrise.jpg",
+     "caption": "Earthrise: wapas upar aate hue.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "earthrise",
+      "from Orion"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/eclipse.jpg",
+     "caption": "Aur ek poora sooraj grahan, khidki se.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "7,000+",
+      "images captured"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/home/user/.cache/ep78/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/peek.jpg",
+     "caption": "Chhe April: chaand ke peeche, sirf chaar hazaar sattar mile upar.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "4,067 mi",
+      "closest approach"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/farside.jpg",
+     "caption": "Chaalis minute radio chup \u2014 chaand khud signal rok raha tha.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "40 min",
+      "comms blackout"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/earthset2.jpg",
+     "caption": "Crew ne chhe meteoroid chamak dekhe. Do craters ke naam propose hue.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "6",
+      "impact flashes"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep78/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/farside.jpg",
+     "caption": "Do lakh baavan hazaar saat sau chhappan mile.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "252,756 mi",
+      "record"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/earthset.jpg",
+     "caption": "Apollo terah ka record, unnis sau sattar se, toot gaya.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "248,655 mi",
+      "Apollo 13, 1970"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/eclipse.jpg",
+     "caption": "Poori mission: chhah lakh pachanwe hazaarein asi mile.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "695,081 mi",
+      "total flown"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "audio": "/home/user/.cache/ep78/audio/X2.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/launch.jpg",
+     "caption": "Ek SLS, 2026.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/earthset.jpg",
+     "caption": "Ek chaand.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/earthset2.jpg",
+     "caption": "Aur ek naya nazara.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep78/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/shield.jpg",
+     "caption": "Orion ka heat shield: Avcoat, ek sau chhiyasi blocks.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "186",
+      "Avcoat blocks"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/recovery.jpg",
+     "caption": "Artemis One par ek sau teen jagah charring hui thi.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "103",
+      "char-loss spots, 2022"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/splash.jpg",
+     "caption": "Is baar entry ka raasta badla: skip hata kar seedha.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "lofted",
+      "entry profile"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep78/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/crew.jpg",
+     "caption": "Dus April: Pacific Ocean, san Diego ke bahar.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "5:07 p.m. PDT",
+      "splashdown"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/splash.jpg",
+     "caption": "Bahar char hazaar degree, cabin mein sattar degree.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "4,000 F",
+      "outside"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/recovery.jpg",
+     "caption": "Target se sirf zero point paanch nau mile door.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "0.59 mi",
+      "from predicted"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/home/user/.cache/ep78/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/shield.jpg",
+     "caption": "Shield ko Marshall bheja gaya: samples, aur andar se x-ray.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Aug 2026",
+      "X-ray scans"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/recovery.jpg",
+     "caption": "October ka jawab: nau jagah charring, ek sau teen ke muqable.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "9 vs 103",
+      "char loss"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/launch.jpg",
+     "caption": "Artemis Three ke shield mein blocks ki uniformity badhi.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2027",
+      "Artemis III"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "audio": "/home/user/.cache/ep78/audio/X3.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/eclipse.jpg",
+     "caption": "Ek grahan.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/rollout.jpg",
+     "caption": "Ek rollout.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/peek.jpg",
+     "caption": "Aur ek far side.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/home/user/.cache/ep78/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/launch.jpg",
+     "caption": "Artemis Three: agle saal, chaudah din, Earth orbit mein.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "summer 2027",
+      "14 days"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/rollout.jpg",
+     "caption": "Crew: Bresnik, Rubio, Douglas, Parmitano.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "4",
+      "new crew"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/crew.jpg",
+     "caption": "Do landers ka test: Blue Moon aur Starship.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "day 3 & day 8",
+      "dockings"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/home/user/.cache/ep78/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/earthset2.jpg",
+     "caption": "Artemis Two ne dikhaya: jaana aur lautna, dono mumkin hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2026",
+      "mission complete"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/farside.jpg",
+     "caption": "Usne chaand ka woh chehra dikhaya jo dharti se nahi dikhta.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "far side",
+      "first human eyes"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/peek.jpg",
+     "caption": "Aap us khidki se kya dekhna chahenge?",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "audio": "/home/user/.cache/ep78/audio/X4.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/window.jpg",
+     "caption": "Ek khidki.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/earthrise.jpg",
+     "caption": "Ek ubharta hua gola.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/eclipse.jpg",
+     "caption": "Aur ek minute.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  }
+ ]
+}

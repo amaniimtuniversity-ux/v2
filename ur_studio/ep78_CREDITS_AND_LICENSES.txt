@@ -1,0 +1,79 @@
+UNSEEN REALITY — EPISODE 78
+CREDITS AND LICENSES
+Title: "Artemis II: Behind the Moon" (Hindi title card: "ARTEMIS II / CHAAND KE PEECHHE")
+Runtime: ~10:42 · 1080p30 · Hinglish narration (voice-00) · 42 shots / 14 chapters
+
+====================================================================
+1. FOOTAGE AND STILLS — ALL NASA, PUBLIC DOMAIN
+====================================================================
+Thirteen of these fourteen images are used in the final cut (the fourteenth, art002e009284 "Earthset Over the Lunar Limb", was downloaded and reviewed but not used).
+
+Every image in this episode is an official NASA photograph from the NASA
+Image and Video Library (images.nasa.gov). NASA content is generally not
+protected by copyright in the United States (NASA Media Usage Guidelines,
+nasa.gov/multimedia/guidelines). No artist's concepts, no CGI renders, no
+AI-generated imagery were used. No ESA or other third-party imagery is
+used in this episode (unlike EP77), so no third-party licence attaches.
+
+14 source images (nasa_id | title | date | photographer):
+
+Orion / Artemis II crew photography (NASA JSC, art002e…)
+  1. art002e021278 | "A Breathtaking Earthset from Orion" | 2026-04-06 | NASA
+  2. art002e021007 | "Earthset Views" | 2026-04-06 | NASA
+  3. art002e009284 | "Earthset Over the Lunar Limb" | 2026-04-06 | NASA
+  4. art002e016299 | "Earthrise Captured by Orion" | 2026-04-06 | NASA
+  5. art002e009287 | "A New View of the Moon" | 2026-04-06 | NASA
+  6. art002e021283 | "Taking a Peek at Earth from the Far Side of the Moon" | 2026-04-06 | NASA
+  7. art002e016318 | "Orion and the Eclipse" | 2026-04-07 | NASA
+  8. art002e012279 | "A Room With a View" | 2026-04-06 | NASA
+
+Kennedy Space Center / Marshall (ground and recovery)
+  9. KSC-04012026-Artemis II_Launch-2 | "Artemis II Launch" | 2026-04-01 | NASA/Brandon Hancock
+ 10. KSC-01172026-Artemis II_Rollout-5 | "NASA's Artemis II SLS Rocket and Orion Spacecraft Rollout to Launch Pad" | 2026-01-17 | NASA/Brandon Hancock
+ 11. KSC-20260410-PH-JNV01_0001 | "Artemis II Splashdown" | 2026-04-10 | NASA/Josh Valcarcel
+ 12. KSC-20260411-NAVY01-0045 | "Artemis II Recovery Operations" | 2026-04-11 | U.S. Navy
+ 13. KSC-20260430-PH_KED01-0629 | "Artemis II Heat Shield Inspection" | 2026-04-30 | NASA/Kevin Davis
+ 14. KSC-20251220-PH-GEB01_0020 | "Artemis II CDDT - Suit Up and Walkout" | 2025-12-20 | NASA/Glenn Benson
+     (images 1-14 all reviewed; #3 art002e009284 not used in the final cut)
+
+Retrieved via the NASA Images API (images-api.nasa.gov), original-resolution
+JPEGs, downloaded 2026-11-24. Plates are 2800×1575 crops/letterbox-blur
+compositions of these originals; no content was added or synthesised.
+
+Attribution line used in the YouTube/Shorts descriptions:
+"Imagery: NASA (public domain). NASA does not endorse this video."
+
+====================================================================
+2. MUSIC
+====================================================================
+Kevin MacLeod (incompetech.com) — "Crypto", "Fretless", "Snowdrop"
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+Three tracks crossfaded into one continuous bed; volume automated (low
+under narration, lifted in the four instrumental interludes).
+
+====================================================================
+3. VOICE
+====================================================================
+Narration is synthetic (Unseen Reality Studio voice-00, Hinglish).
+No human voice performance is used. Script by Unseen Reality Studio.
+
+====================================================================
+4. EDITING, GRAPHICS, THUMBNAIL
+====================================================================
+Editing, title cards, lower-thirds, stat panels, captions, chapter
+structure, thumbnail and all text: Unseen Reality Studio, 2026.
+Thumbnail base image: art002e021278 "A Breathtaking Earthset from Orion"
+(NASA, public domain), brightened and cropped, with added typography.
+
+====================================================================
+5. FACT SOURCES (full list in ep78_fact_check_and_sources.txt)
+====================================================================
+NASA, "Rigorous Analysis Confirms Artemis II Heat Shield Performed as
+Predicted" (15 Oct 2026) · NASA Artemis II mission pages and post-flight
+releases · ScienceAlert flyby report (8 Apr 2026) · Arizona Daily Sun
+Artemis III/IV planning report (26 Oct 2026) · Yahoo News/AP analysis of
+the Artemis I skip-entry decision (23 Apr 2026).
+
+====================================================================
+If you reuse this video, credit: "Unseen Reality" + the NASA image IDs.

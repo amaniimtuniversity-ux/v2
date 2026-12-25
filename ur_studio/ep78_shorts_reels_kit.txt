@@ -1,0 +1,98 @@
+UNSEEN REALITY — EPISODE 78
+SHORTS / REELS KIT
+"Artemis II: Behind the Moon" — three vertical cuts (1080×1920, 30 fps)
+
+Every short is a self-contained beat lifted from the master, with its own
+hook line, its own ending and a 2 s brand outro. Post in this order over
+three days: Short 3 (splashdown) → Short 1 (photos) → Short 2 (record).
+Splashdown performs best cold; photos convert to the long video.
+
+====================================================================
+SHORT 1 — "NASA ne chaand ke peechhe se kya bheja"  (file ep78_short1.mp4)
+====================================================================
+Hook frame: Earthset (Earth half-set behind the lunar limb).
+Runtime: ~29 s
+
+CAPTION
+NASA ne chaand ke peechhe se yeh tasveerein bhejin. Pehli baar, insaanon
+ne far side apni aankhon se dekha. #ArtemisII #NASA #Moon #Hinglish
+
+TITLE
+Chaand ke peechhe se aayi sabse ajeeb tasveer 🌍🌑
+
+DESCRIPTION
+Artemis II ki crew ne 6 April 2026 ko chaand ke far side se Earthset,
+Earthrise aur ek poora sooraj grahan capture kiya — 7,000 se zyada
+tasveerein. Sab asli, NASA ki public-domain photography.
+Poora episode: (link)
+
+HASHTAGS
+#ArtemisII #Earthset #Earthrise #NASA #Moon #Space #Hinglish #Science
+#UnseenReality #Artemis2
+
+PINNED COMMENT
+Yeh Earthset Orion ki khidki se, 6 April 2026. Credit: NASA (public domain).
+
+====================================================================
+SHORT 2 — "Do lakh baawan hazaar mile"  (file ep78_short2.mp4)
+====================================================================
+Hook frame: Earthset Views plate, stat 252,756 mi.
+Runtime: ~29 s
+
+CAPTION
+252,756 mile. Insaan itihaas mein pehli baar itna door gaya. 55 saal purana
+Apollo 13 ka record toot gaya. #ArtemisII #NASA #Record #Moon #Hinglish
+
+TITLE
+Insaan ab tak itna door kabhi nahi gaya 🚀🌕
+
+DESCRIPTION
+10 April 2026: Artemis II ne Apollo 13 ka 1970 ka record toda —
+2,52,756 mile (4,06,771 km) dharti se. Poori mission: 6,95,081 mile.
+Sources: NASA Artemis II mission releases.
+Poora episode: (link)
+
+HASHTAGS
+#ArtemisII #NASA #SpaceRecord #Apollo13 #Moon #Hinglish #Science
+#UnseenReality #Artemis2 #Space
+
+PINNED COMMENT
+Numbers: NASA Artemis II mission summary. Apollo 13: 2,48,655 mile (1970).
+
+====================================================================
+SHORT 3 — "9 vs 103"  (file ep78_short3.mp4)
+====================================================================
+Hook frame: splashdown parachutes.
+Runtime: ~29 s
+
+CAPTION
+Artemis I ka heat shield phat gaya tha: 103 jagah. Artemis II par sirf 9.
+NASA ne material nahi, raasta badla. #ArtemisII #NASA #HeatShield #Moon
+
+TITLE
+Heat shield phat gaya tha — phir chaar log usme baith gaye 😳
+
+DESCRIPTION
+2022 mein Artemis I ka Avcoat shield 103 jagah char gaya. 2026 mein NASA ne
+entry profile badla (skip entry → lofted entry) aur Artemis II par sirf 9
+char-loss spots mile. Source: NASA heat-shield analysis, 15 Oct 2026.
+Poora episode: (link)
+
+HASHTAGS
+#ArtemisII #NASA #HeatShield #Avcoat #Moon #Hinglish #Science
+#UnseenReality #Artemis2 #Reentry
+
+PINNED COMMENT
+"9 vs 103" NASA ke 15 October 2026 ke analysis se. Shield design same,
+entry profile alag.
+
+====================================================================
+POSTING NOTES
+====================================================================
+· Thumbnail/first frame: keep the stat panel visible — the numbers are the hook.
+· Add the long-video link in the first comment within 10 minutes of posting.
+· Do not add trending audio over the narration; the bed is already mixed at
+  −17 LUFS and Shorts loudness-normalises.
+· Cross-post to Reels and Facebook Reels unchanged (9:16, < 60 s, safe areas clear).
+· Alt text for Short 1: "Half-lit Earth setting behind the cratered lunar
+  horizon, photographed from the Orion spacecraft, April 2026 (NASA)."

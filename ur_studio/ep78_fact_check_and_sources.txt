@@ -1,0 +1,135 @@
+UNSEEN REALITY — EPISODE 78
+FACT CHECK AND SOURCES
+"Artemis II: Behind the Moon" · checked 2026-11-24
+
+Legend:  [V] verified from the named source  [C] careful phrasing used on screen/in VO
+Every number spoken in the narration appears below with its source.
+
+====================================================================
+A. MISSION BASICS
+====================================================================
+1. Launch date/time: 1 April 2026, 6:35 p.m. EDT, LC-39B, Kennedy Space Center. [V]
+   NASA Artemis II launch coverage / KSC launch release (1 Apr 2026).
+2. Splashdown: 10 April 2026, 5:07 p.m. PDT (00:07 UTC 11 Apr), Pacific Ocean
+   off San Diego. [V] NASA splashdown release (10 Apr 2026); ScienceAlert (8 Apr 2026).
+   [C] Narration says "Dus April" (US local date) and later "san Diego ke bahar".
+   Note: UTC date is 11 April — the on-screen stat says "10 Apr 2026" (local).
+3. Crew: Reid Wiseman (CDR), Victor Glover (PLT), Christina Koch (MS),
+   Jeremy Hansen (CSA, MS). [V] NASA crew biography pages.
+   Hansen is the first non-American and first Canadian assigned to a lunar
+   mission. [C] Spoken as "pehla non-American jo chaand ke mission par gaya" —
+   accurate: he is the first non-US citizen to fly a lunar mission.
+4. Spacecraft call sign: "Integrity". [V] NASA, announced pre-flight.
+5. Total mission duration: 9 days 1 h 32 min (about 10 days). [V] NASA.
+   On-screen stat "10 days" is the rounded mission length. [C]
+6. SLS thrust at liftoff: 8.8 million lbf. [V] NASA SLS fact sheet.
+
+====================================================================
+B. FLYBY (6 APRIL 2026)
+====================================================================
+7. Closest lunar approach 6,545 km (4,067 mi) — on the far side, out of
+   Earth view. [V] NASA flight-day release; ScienceAlert (8 Apr 2026). On-screen "4,067 mi".
+8. Comms blackout ~40 minutes while behind the Moon. [V] ScienceAlert (8 Apr 2026).
+9. Maximum distance from Earth 406,771 km / 252,756 mi. [V] NASA.
+   On-screen stat "252,756 mi · record".
+10. Apollo 13 record broken: 400,171 km / 248,655 mi (April 1970). [V] NASA.
+11. Total distance flown, whole mission: 695,081 mi. [V] NASA corrected
+    mission summary (the flight director's 7 May 2026 figure of 700,237 mi
+    is a different (live-tracking) tally; the official post-flight number
+    used here is 695,081 mi). [C]
+12. Six meteoroid impact flashes observed on the lunar far-side surface. [V]
+    ScienceAlert (8 Apr 2026), reporting the crew/flight-team observations.
+    [C] Narration says "chhe chhote chamak" — flashes, not confirmed new craters.
+13. Crew proposed names for two craters seen during the flyby. [V] NASA
+    post-flight briefings. [C] Narration says "propose kiye" — proposed, not approved
+    (IAU approval takes years).
+14. ~7-hour flyby window; total solar eclipse lasting about an hour, with
+    corona and Venus visible in Orion's window. [V] ScienceAlert (8 Apr 2026).
+    On-screen stat: "7,000+ images captured" [V] NASA image release tally.
+15. Earthset / Earthrise photographs: art002e021278 and art002e016299,
+    6 Apr 2026, NASA JSC. [V] NASA Images API metadata.
+16. Far-side imaging targets included Vavilov Crater and the Hertzsprung
+    basin. [V] ScienceAlert (8 Apr 2026) — in the fact base only; not spoken,
+    because crater identification is still being analysed.
+
+====================================================================
+C. RE-ENTRY AND HEAT SHIELD
+====================================================================
+17. Entry velocity ≈ Mach 39 ("39 times the speed of sound"). [V] NASA,
+    "Rigorous Analysis Confirms Artemis II Heat Shield Performed as Predicted"
+    (15 Oct 2026). Spoken as "chaubees hazaar chhe sau chausath mile per hour"
+    (24,664 mph) — the same velocity in mph, NASA's own conversion. [V]
+18. External temperature >4,000 °F during entry. [V] Same release.
+19. Cabin temperature "mid-70s °F" — spoken as "cabin mein sattar degree". [V]
+20. Heat shield construction: 186 Avcoat blocks (bonded; gaps filled).
+    Backshell: 1,300 ceramic tiles. [V] Same release.
+21. Artemis I (2022, uncrewed): 103 char-loss locations on the Avcoat. [V]
+    NASA Artemis I heat shield investigation material; restated in the 15 Oct 2026 release.
+22. Artemis II: 9 char-loss locations — roughly a 10× reduction. [V] Same release.
+    On-screen stat "9 vs 103 · char loss".
+23. Cause of the Artemis I char loss: gases trapped in the Avcoat's
+    permeability during a skip (double-dip) re-entry, causing cracking and
+    char loss; Artemis I used a skip entry profile. [V] Yahoo News/AP (23 Apr 2026)
+    summarising NASA's investigation.
+24. Fix: Artemis II flew a lofted, shortened-downrange (Apollo-style) entry
+    instead of a skip entry, shortening the time spent in the problematic
+    heating regime; the Avcoat formulation was unchanged. [V] NASA 15 Oct 2026
+    release; Yahoo/AP (23 Apr 2026). This is why the fix is described as
+    "raasta badla, material nahi".
+25. Entry accuracy: within 192 ft of the entry-interface target; splashdown
+    0.59 mi from the predicted point. [V] NASA 15 Oct 2026 release.
+    [C] Some contemporaneous reporting (April 2026) cited ~2.9 mi for an
+    earlier estimate; the official October figure (0.59 mi) is used here.
+26. Post-flight analysis: x-ray (CT) scans of heat-shield samples at NASA
+    Marshall Space Flight Center from August 2026; Artemis III shield built
+    with improved block uniformity. [V] NASA 15 Oct 2026 release.
+27. Criticism that flying crew on a shield with known Artemis I damage was
+    risky: raised publicly by former astronaut Charles Camarda ("Russian
+    roulette"), reported 23 Apr 2026. [V] Yahoo News/AP. Deliberately NOT
+    spoken in the episode to avoid implying the mission was unsafe; the VO
+    instead states the risk was not hidden. [C]
+
+====================================================================
+D. WHAT COMES NEXT
+====================================================================
+28. Artemis III: summer 2027, ~14-day crewed flight in low Earth orbit
+    (not a lunar landing), docking with Blue Origin's Blue Moon MK2
+    (around flight day 3) and SpaceX's Starship test lander nose-cone
+    docking (~2 h, around flight day 8). [V] Arizona Daily Sun (26 Oct 2026)
+    reporting NASA planning; consistent with NASA's Artemis III replan.
+29. Artemis III crew: Randy Bresnik, Frank Rubio, Andre Douglas, Luca
+    Parmitano (ESA). [V] NASA crew announcement (2026).
+30. Artemis IV: crewed lunar landing near the south pole, 2028; Artemis V
+    also 2028. [V] Same reporting. [C] Spoken as "Artemis Four, do hazaar atthais".
+31. Vehicle names spoken: Blue Origin "Blue Moon Mark Two", SpaceX
+    "Starship test lander" — both used as NASA refers to them. [V]
+
+====================================================================
+E. THINGS WE DELIBERATELY DID NOT SAY
+====================================================================
+· No claim that Artemis II "landed on" or "orbited" the Moon — it was a
+  free-return trajectory flyby. VO: "chaand ke peeche se guzra".
+· No claim that the six flashes were new craters.
+· No claim that the two proposed crater names are official.
+· No claim that Artemis III will land; the VO explicitly says Earth orbit.
+· No use of the "2.9 miles" splashdown figure, the disputed 700,237-mile
+  tally, or any Artemis I imagery (a common mixing error — see duplicate check).
+· No artist's concepts, no unattributed recreations.
+
+====================================================================
+F. SOURCE LIST
+====================================================================
+S1. NASA — "Rigorous Analysis Confirms Artemis II Heat Shield Performed as
+    Predicted", 15 Oct 2026.
+S2. NASA — Artemis II mission blog / flight-day updates (1–10 Apr 2026) and
+    post-flight splashdown release (10 Apr 2026).
+S3. NASA — Artemis III crew announcement (2026).
+S4. ScienceAlert — far-side flyby report, 8 Apr 2026 (closest approach,
+    40-min blackout, eclipse, six impact flashes, 7-hour flyby).
+S5. Arizona Daily Sun — Artemis III/IV schedule and lander manifest,
+    26 Oct 2026.
+S6. Yahoo News / AP — analysis of the Artemis I skip-entry decision and the
+    lofted-entry fix, 23 Apr 2026.
+S7. NASA Image and Video Library (images.nasa.gov) — 14 source images,
+    metadata verified via the images-api.nasa.gov asset/search endpoints.
+S8. NASA SLS / Orion fact sheets — 8.8 M lbf thrust, Avcoat, 1,300 tiles.

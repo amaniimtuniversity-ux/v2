@@ -1,0 +1,151 @@
+{
+ "ep": 78,
+ "title": "Artemis II: Behind the Moon",
+ "lead": 2.0,
+ "outro": 2.0,
+ "gap": 1.2,
+ "chapters": [
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep78/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/earthset.jpg",
+     "caption": "Earthset: dharti chaand ke kinare se neeche ja rahi hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "6 Apr 2026",
+      "far side"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/earthrise.jpg",
+     "caption": "Earthrise: wapas upar aate hue.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "earthrise",
+      "from Orion"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/peek.jpg",
+     "caption": "Aur ek poora sooraj grahan, khidki se.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "7,000+",
+      "images captured"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep78/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/eclipse.jpg",
+     "caption": "Do lakh baavan hazaar saat sau chhappan mile.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "252,756 mi",
+      "record"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/limb.jpg",
+     "caption": "Apollo terah ka record, unnis sau sattar se, toot gaya.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "248,655 mi",
+      "Apollo 13, 1970"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/window.jpg",
+     "caption": "Poori mission: chhah lakh pachanwe hazaarein asi mile.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "695,081 mi",
+      "total flown"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep78/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/crew.jpg",
+     "caption": "Dus April: Pacific Ocean, san Diego ke bahar.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "5:07 p.m. PDT",
+      "splashdown"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/splash.jpg",
+     "caption": "Bahar char hazaar degree, cabin mein sattar degree.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "4,000 F",
+      "outside"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep78/plate/recovery.jpg",
+     "caption": "Target se sirf zero point paanch nau mile door.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "0.59 mi",
+      "from predicted"
+     ],
+     "dim": null
+    }
+   ]
+  }
+ ],
+ "out": "/tmp/ep78_short_master.mp4",
+ "short_prefix": "/home/user/ep78_short",
+ "short_chapters": [
+  "S02",
+  "S04",
+  "S06"
+ ],
+ "workdir": "/home/user/.cache/ep78",
+ "music": "/home/user/.cache/ep78/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "tagline": "Chaar log, chaand ke peechhe \u2014 aur ek heat shield ka sawaal",
+ "cta": "Agar aap us khidki se ek minute dekh sakein \u2014 far side ya earthset? Comments mein likhiye.",
+ "outro_sub": "Sources and image credits: description.",
+ "motion": true,
+ "chapter_cards": false
+}
