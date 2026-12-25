@@ -71,8 +71,14 @@ Kits committed into ur_repo/ur_studio/ (text kits stay in workspace).
 Release assets: master, 3 shorts, thumbnail — each verified with a
 range GET returning HTTP 206.
 
-Commit:        (filled after push)
-Release id:    (filled after upload)
+Commit:        33b53b4 (tag ep78 -> 33b53b4, pushed to main)
+Release id:    497255935
+Asset uploads (all HTTP 201) and range-GET verification (all HTTP 206):
+  ep78_artemis_ii_behind_the_moon.mp4  35,097,371 B  asset 940266107
+  ep78_short1.mp4                         809,231 B  asset 940266318
+  ep78_short2.mp4                         795,973 B  asset 940266499
+  ep78_short3.mp4                       1,338,566 B  asset 940266654
+  ep78_thumbnail.jpg                      170,211 B  asset 940266728
 Release URL:   https://github.com/amaniimtuniversity-ux/v2/releases/tag/ep78
 
 ====================================================================
