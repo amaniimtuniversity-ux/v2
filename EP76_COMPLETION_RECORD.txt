@@ -1,0 +1,70 @@
+UNSEEN REALITY — EPISODE 76 — COMPLETION RECORD
+====================================================================
+Episode        EP76
+Title          Curiosity: 5,112 Sols
+Subject        NASA's Curiosity rover becomes the longest-operating spacecraft
+               on another world's surface
+Peg            23 December 2026, sol 5,112 (NASA/JPL release 2026-102)
+Produced       2026-12-25
+Runtime        633.10 s = 10:33.1
+Structure      14 chapters (10 spoken beats + 4 music interludes), 42 shots
+Voice          Hinglish, voice-00, 10 narration clips (278.6 s of speech)
+Music          Kevin MacLeod — Snowdrop / Fretless / Crypto (CC BY 4.0),
+               crossfaded bed with -4 dB interlude lift
+Loudness       -17.0 LUFS integrated (measured with ebur128)
+
+MASTER
+  ep76_curiosity.mp4 — 38,258,582 B, 1080p30, H.264 crf 34, AAC 112k
+  (segment render at crf 27 produced 208.8 MB; delivered at crf 34)
+
+SHORTS (1080×1920, H.264 crf 37)
+  ep76_short1.mp4   31.00 s   1,931,658 B   "Selfie stick, 225 M km door"
+  ep76_short2.mp4   31.60 s   1,883,899 B   "Plutonium se bijli"
+  ep76_short3.mp4   31.00 s   1,798,276 B   "Chawal ke daane"
+
+THUMBNAIL
+  ep76_thumbnail.jpg  1280×720  "5,112 SOLS / EK DIN SE" over Curiosity's
+                      new selfie
+
+ASSETS — 12 plates, 42 shots (all NASA/JPL, public domain, no artist's
+concepts)
+  selfie ×7 · gale ×7 · boxwork ×6 · oppo ×4 · crystal ×3 · night ×3 ·
+  persev ×3 · power ×3 · hirise ×2 · yardang ×2 · nazca ×1 · launch ×1
+  PIA26844, PIA26809, PIA26808, PIA26691, PIA26680, PIA26553, PIA22222,
+  PIA26344, PIA23981, PIA26695, PIA10884, KSC-2011-8013
+
+CHECKS PASSED
+  [x] fact check — 15 claims, each sourced (ep76_fact_check_and_sources.txt)
+  [x] credits and licences (ep76_CREDITS_AND_LICENSES.txt)
+  [x] duplicate check against 1,514 prior captions from 33 earlier specs
+      (ep76_duplicate_check.txt) — 2 rewritten, 1 false positive kept
+  [x] no artist's concepts, no CGI rovers; dust-storm plate with data gaps cut
+  [x] no repeated caption inside the episode; no two adjacent shots share a plate
+  [x] audio integrated loudness -17.0 LUFS
+  [x] 11-frame visual QC across the timeline; 5-frame QC on short 1
+  [x] spec JSONs saved: ur_studio/ep76_spec.json, ep76_short_spec.json
+
+KIT FILES
+  ep76_youtube_upload_kit.txt   titles, description, chapters, tags, pinned
+                                comment, upload settings
+  ep76_shorts_reels_kit.txt     3 shorts: hooks, titles, descriptions, tags,
+                                3-day posting plan
+  ep76_fact_check_and_sources.txt
+  ep76_CREDITS_AND_LICENSES.txt
+  ep76_duplicate_check.txt
+  ep76_RELEASE_NOTES.md
+  ep76_production_notes/NARRATION_HINGLISH_voice00.txt  (full script, 10 beats)
+
+PUBLISHING
+  Repo        amaniimtuniversity-ux/v2
+  Release     tag ep76
+  Assets      ep76_curiosity.mp4, ep76_short1.mp4, ep76_short2.mp4,
+              ep76_short3.mp4
+  Verified    range GET 206 on all four assets
+
+NOTES
+  Toolchain hiccup this episode: the bundled ffmpeg wrapper pointed at an
+  imageio-ffmpeg binary that had vanished after a container reset. Fixed with
+  `pip install imageio-ffmpeg` plus chmod; nothing in the pipeline changed.
+  The local master will be removed after the release is verified, to stay
+  inside the workspace snapshot budget — as with EP73, EP74 and EP75.

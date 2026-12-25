@@ -1,0 +1,89 @@
+UNSEEN REALITY — EPISODE 76 — FACT CHECK AND SOURCES
+Title: "Curiosity: 5,112 Sols"
+Peg: Curiosity becomes the longest-operating spacecraft on another world's
+surface — 23 December 2026, sol 5,112.
+Checked 2026-12-25.
+
+CLAIM BY CLAIM
+--------------
+1. On 23 December 2026 Curiosity reached its 5,112th sol, one more than
+   Opportunity's 5,111, becoming the longest-operating mission on the surface
+   of another planet. — NASA/JPL, "NASA's Curiosity Mars Rover Becomes
+   Longest-Operating Surface Mission", 23 Dec 2026 (NASA release 2026-102).
+2. A sol is 24 hours 39 minutes (NASA's figure; 24h 39m 35s by measurement).
+   5,112 sols is about 5,252 Earth days, or roughly 14 years 4 months. — NASA;
+   arithmetic. (Earth-day conversion is ours, not NASA's.)
+3. Curiosity's prime mission was planned for 23 months (about one Mars year,
+   687 Earth days. It landed 6 August 2012 UTC (5 August, California). — NASA.
+4. Opportunity landed January 2004 on a 90-sol plan, drove 45.16 km (28.06 mi),
+   and last contacted Earth on 10 June 2018, sol 5,111, during a global dust
+   storm. NASA declared the mission over on 13 February 2019. — NASA/JPL.
+5. On 11 October 2026 Perseverance passed Opportunity's distance record:
+   45.22 km (28.10 mi) versus 45.16 km, reached in about 5½ years with
+   self-driving software handling more than 90% of the distance. — NASA/JPL,
+   8 Dec 2026 AGU briefing.
+6. Curiosity passed 1 km (3,281 ft) of elevation gain on Mount Sharp on
+   26 August 2026. Mount Sharp rises about 5 km (3 mi) above the crater floor.
+   — NASA.
+7. The new selfie: 57 MAHLI images on 11 December 2026 (sol 5,101), plus a
+   Mastcam series on 17 December (sol 5,106) for the skyline. It is the first
+   Curiosity selfie in five years, taken in a valley nicknamed "Valle Grande"
+   with a butte nicknamed "Cordillera" behind. — NASA/JPL.
+8. MAHLI sits on the end of a 2.5 m (7 ft) arm; each frame needs an arm move.
+   Rover driver Joseph Carsten choreographed the arm so brake demand stayed
+   about equal to a normal science day. — NASA/JPL.
+9. Curiosity drilled its 49th hole at a target called "Nazca" on 7 November
+   2026; nearby, at a boulder nicknamed "Chiu Chiu", the team saw rice-grain-
+   size flakes of crystallised sediment, interpreted as salt crystals like
+   those left by evaporating lakes on Earth. Project scientist Ashwin Vasavada
+   said the rover had not seen anything like it in more than 14 years. — NASA;
+   JPL AGU briefing; IFLScience interview.
+10. Curiosity is driving toward a band of wind-carved cliffs called yardangs,
+    expected within about 18 months; their origin is unknown, one idea being
+    ancient volcanic ash. — NASA/JPL.
+11. Power comes from a multi-mission radioisotope thermoelectric generator
+    (MMRTG) using plutonium-238; output falls every year and recharging takes
+    longer, so the team runs activities in parallel and lets the rover sleep
+    longer. Curiosity has measured surface radiation across a full 11-year
+    solar cycle. — NASA/JPL; mission health report in Space Science Reviews.
+12. Joint wear: the main brake release has failed on two arm joints, the
+    turret and the wrist; both now use backups, and drill hammering is limited
+    to level 2 of 6. — NASA/JPL mission health reporting.
+13. Perseverance's radio: the primary UHF relay radio stopped on 30 October
+    2026; the backup runs at about half power; science resumed 1 December at
+    roughly 70–80% of normal data volume, with a relay test via Mars
+    Reconnaissance Orbiter succeeding on 3 December. Five empty sample tubes
+    remain and three filled tubes are still unsealed. — NASA Science Mars
+    blog, 8 Dec 2026; JPL.
+14. NASA's Mars Odyssey orbiter ceased operations on 7 December 2026 after
+    arriving at Mars on 24 October 2001 — about 25 years. — NASA Science,
+    "NASA's 2001 Mars Odyssey Ceases Operations".
+15. Deputy project scientist Abigail Fraeman said operating well into the
+    2030s is very possible — an expectation, not a guarantee. — Space.com
+    interview reported through the AGU briefing coverage.
+
+WHAT THE EPISODE DOES NOT CLAIM
+-------------------------------
+- That Curiosity found life. The flakes indicate water, i.e. habitable
+  conditions, not biology.
+- That the record makes Curiosity the longest-lived Mars *mission* — an
+  orbiter (Mars Odyssey, 2001–2026) ran longer. The record is surface-only,
+  and Curiosity's count is measured in sols up to last contact.
+- That Curiosity's odometer (~39 km) beats Opportunity's: it does not.
+  Perseverance holds the distance record.
+
+SOURCES
+-------
+- NASA/JPL, "NASA's Curiosity Mars Rover Becomes Longest-Operating Surface
+  Mission", 23 Dec 2026 —
+  https://www.jpl.nasa.gov/news/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission
+- NASA/JPL, "NASA's Mars Rovers Close Out Year of Records, New Science",
+  8 Dec 2026 —
+  https://www.jpl.nasa.gov/news/nasas-mars-rovers-close-out-year-of-records-new-science/
+- NASA Science, Curiosity blog, sols 5111–5124 (Lucy Thompson, 21 Dec 2026).
+- NASA Science, "Curiosity Reaches 1 Kilometer Elevation Gain" (26 Aug 2026);
+  Photojournal PIA26691, PIA26808, PIA26809.
+- NASA Science, "NASA's 2001 Mars Odyssey Ceases Operations / Perseverance
+  Returns to Science", 8 Dec 2026.
+- IFLScience interview with Ashwin Vasavada; Space.com interview with
+  Abigail Fraeman (both via AGU briefing coverage).

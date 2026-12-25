@@ -1,0 +1,124 @@
+{
+ "ep": 76,
+ "title": "Curiosity: 5,112 Sols",
+ "tagline": "Mars par sabse lambi chalne wali machine \u2014 ek sol se jeeti",
+ "cta": "Agar aap ek rover ko chaudeh saal zinda rakh sakein, aap usse kya karwate? Comments mein likhiye.",
+ "outro_sub": "Sources and image credits: description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep76",
+ "music": ".cache/ep76/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 2.0,
+ "outro": 2.0,
+ "gap": 1.2,
+ "out": "/home/user/ep76_short.mp4",
+ "short_prefix": "/home/user/ep76_short",
+ "short_chapters": [
+  "S02",
+  "S04",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep76/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/selfie.jpg",
+     "caption": "Paanch saal mein pehli selfie.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/boxwork.jpg",
+     "caption": "Do point paanch metre ka haath \u2014 khud ka selfie stick.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/selfie.jpg",
+     "caption": "Valle Grande, aur peeche Cordillera.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep76/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/power.jpg",
+     "caption": "Plutonium se bijli \u2014 MMRTG.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/night.jpg",
+     "caption": "Dhool ki aandhi isse band nahi kar sakti.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/selfie.jpg",
+     "caption": "Lekin power har saal girti hai.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep76/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/crystal.jpg",
+     "caption": "Nazca: chawal ke daane jitne crystal.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/nazca.jpg",
+     "caption": "Namak ke crystal = sookhti hui jheel.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/boxwork.jpg",
+     "caption": "Matlab: sookhne ke daur mein bhi paani tha.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  }
+ ]
+}

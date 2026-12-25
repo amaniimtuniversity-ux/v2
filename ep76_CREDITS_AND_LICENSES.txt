@@ -1,0 +1,54 @@
+UNSEEN REALITY — EPISODE 76 — CREDITS AND LICENSES
+"Curiosity: 5,112 Sols"
+
+IMAGES — all NASA/JPL-Caltech, public domain. No artist's concepts, no
+renders, no CGI.
+-------------------------------------------------------------------------------
+selfie    Curiosity's selfie marking sol 5,112, taken in Valle Grande
+          (57 MAHLI frames, 11 Dec 2026 + Mastcam skyline 17 Dec 2026)
+          NASA/JPL-Caltech/MSSS — PIA26844
+boxwork   Curiosity's postcard from Mount Sharp's boxwork region, with the
+          rover's wheel in frame — NASA/JPL-Caltech/MSSS — PIA26680
+gale      View of Gale Crater's floor from Valle Grande at the 1 km milestone
+          NASA/JPL-Caltech/MSSS — PIA26691
+nazca     Close-up of Curiosity's 49th drill hole, target "Nazca"
+          NASA/JPL-Caltech/MSSS — PIA26809
+crystal   Crystal-form flakes on the "Nazca" target
+          NASA/JPL-Caltech/MSSS — PIA26808
+hirise    HiRISE view of Curiosity during a drive (rover tracks from orbit)
+          NASA/JPL-Caltech/University of Arizona — PIA26553
+yardang   Yardang terrain on Mars — NASA/JPL-Caltech — PIA10884
+oppo      Opportunity's first selfie (archival, black and white)
+          NASA/JPL-Caltech/Cornell/ASU — PIA22222
+persev    Perseverance's selfie at "Cheyava Falls"
+          NASA/JPL-Caltech/MSSS — PIA26344
+power     Multi-mission radioisotope thermoelectric generator (MMRTG)
+          hardware for a Mars rover — NASA/JPL-Caltech — PIA23981
+night     Curiosity's LED-lit night view at "Nevado Sajama"
+          NASA/JPL-Caltech/MSSS — PIA26695
+launch    Atlas V carrying the Mars Science Laboratory (Curiosity) on the pad
+          at Cape Canaveral, 26 Nov 2011 — NASA/KSC — KSC-2011-8013
+
+Plates cropped, colour-graded, vignetted and lettered by the Unseen Reality
+plate pipeline. Rover selfies are NASA composites; some are colour-balanced
+by NASA to approximate Earth daylight, and the episode says so.
+
+MUSIC
+-----
+"Snowdrop", "Fretless", "Crypto" — Kevin MacLeod (incompetech.com)
+CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+
+NARRATION
+---------
+Synthetic voice (Hinglish), generated for this channel.
+
+FACTS
+-----
+NASA/JPL releases of 23 December and 8 December 2026, NASA Science Curiosity
+blog, NASA Photojournal. Full list in ep76_fact_check_and_sources.txt.
+
+ATTRIBUTION BLOCK FOR THE DESCRIPTION
+-------------------------------------
+Images: NASA/JPL-Caltech, NASA/JPL-Caltech/MSSS, NASA/JPL-Caltech/Univ. of
+Arizona, NASA/KSC (public domain). Music: Kevin MacLeod — incompetech.com
+(CC BY 4.0). Mission data: NASA/JPL.

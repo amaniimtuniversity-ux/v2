@@ -1,0 +1,577 @@
+{
+ "ep": 76,
+ "title": "Curiosity: 5,112 Sols",
+ "tagline": "Mars par sabse lambi chalne wali machine \u2014 ek sol se jeeti",
+ "cta": "Agar aap ek rover ko chaudeh saal zinda rakh sakein, aap usse kya karwate? Comments mein likhiye.",
+ "outro_sub": "Sources and image credits: description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep76",
+ "music": "/home/user/.cache/ep76/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 34.0,
+ "gap": 5.5,
+ "out": "/home/user/ep76_curiosity.mp4",
+ "short_prefix": "/home/user/ep76_short",
+ "short_chapters": [
+  "S02",
+  "S04",
+  "S06"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/home/user/.cache/ep76/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/selfie.jpg",
+     "caption": "Teyis December. Mars par ek record \u2014 sirf ek din se.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "23 Dec 2026",
+      "sol 5,112"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/gale.jpg",
+     "caption": "Curiosity ne paanch hazaar ek sau baarah sol poore kiye.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "14 yrs 4 mo",
+      "on Mars"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/oppo.jpg",
+     "caption": "Opportunity se theek ek sol zyada.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "+1",
+      "sol"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/home/user/.cache/ep76/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/night.jpg",
+     "caption": "Sol: chaubees ghante, unchaas minute, paintees second.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "24h 39m 35s",
+      "one sol"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/gale.jpg",
+     "caption": "Paanch hazaar ek sau baarah sol = paanch hazaar do sau baawan din.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "5,252",
+      "Earth days"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/boxwork.jpg",
+     "caption": "Plan tha teyis mahine.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "23 months",
+      "original mission"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "audio": "/home/user/.cache/ep76/audio/X1.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/crystal.jpg",
+     "caption": "Ek crystal.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/oppo.jpg",
+     "caption": "Ek purana rover.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/gale.jpg",
+     "caption": "Aur ek pahad.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep76/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/selfie.jpg",
+     "caption": "Paanch saal mein pehli selfie.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "57 frames",
+      "MAHLI, 11 Dec"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/boxwork.jpg",
+     "caption": "Do point paanch metre ka haath \u2014 khud ka selfie stick.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2.5 m",
+      "robotic arm"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/selfie.jpg",
+     "caption": "Valle Grande, aur peeche Cordillera.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "sol 5,101",
+      "11 Dec 2026"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/home/user/.cache/ep76/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/oppo.jpg",
+     "caption": "Opportunity: nabbe sol ka plan, paanch hazaar ek sau gyaarah sol.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2004-2018",
+      "14 yrs"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/persev.jpg",
+     "caption": "Paanch hazaar ek sau gyaarah \u2014 10 June 2018 ka dhool.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "5,111",
+      "final sol"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/hirise.jpg",
+     "caption": "Paintalis kilometre: ab Perseverance aage nikal gaya.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "45.22 km",
+      "Oct 2026"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep76/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/power.jpg",
+     "caption": "Plutonium se bijli \u2014 MMRTG.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Pu-238",
+      "power source"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/night.jpg",
+     "caption": "Dhool ki aandhi isse band nahi kar sakti.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "nuclear",
+      "not solar"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/selfie.jpg",
+     "caption": "Lekin power har saal girti hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "%",
+      "decay each year"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "audio": "/home/user/.cache/ep76/audio/X2.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/gale.jpg",
+     "caption": "Ek chadhai.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/crystal.jpg",
+     "caption": "Ek namak ka daana.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/boxwork.jpg",
+     "caption": "Aur ek thaali si satah.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep76/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/gale.jpg",
+     "caption": "Mount Sharp: paanch kilometre ooncha pahad.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "5 km",
+      "Gale Crater"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/boxwork.jpg",
+     "caption": "Chhabbis August: ek kilometre ki oonchai poori.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "1 km",
+      "26 Aug 2026"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/yardang.jpg",
+     "caption": "Neeche mud, upar ret \u2014 Mars ki climate history.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "mudstone",
+      "to sandstone"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep76/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/crystal.jpg",
+     "caption": "Nazca: chawal ke daane jitne crystal.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "49th",
+      "drill hole"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/nazca.jpg",
+     "caption": "Namak ke crystal = sookhti hui jheel.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "7 Nov 2026",
+      "Nazca target"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/boxwork.jpg",
+     "caption": "Matlab: sookhne ke daur mein bhi paani tha.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Chiu Chiu",
+      "boulder"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/home/user/.cache/ep76/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/selfie.jpg",
+     "caption": "Chaudeh saal purani machine ka hisaab.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "turret + wrist",
+      "backup brakes"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/power.jpg",
+     "caption": "Hammering sirf level do, chhe mein se.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "level 2/6",
+      "drill limit"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/hirise.jpg",
+     "caption": "Untalis kilometre, aur pahiye ghise hue.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "39 km",
+      "odometer"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "audio": "/home/user/.cache/ep76/audio/X3.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/oppo.jpg",
+     "caption": "Ek aakhri signal.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/persev.jpg",
+     "caption": "Ek naya record.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/gale.jpg",
+     "caption": "Aur ek pahad jo abhi baaki hai.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/home/user/.cache/ep76/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/persev.jpg",
+     "caption": "Perseverance ka main relay radio October tees ko chup hua.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "30 Oct 2026",
+      "UHF radio"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/power.jpg",
+     "caption": "Backup aadhi taqat par: science ek December se wapas.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "70-80%",
+      "normal data"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/night.jpg",
+     "caption": "Aur Mars Odyssey: pachees saal baad vida.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "7 Dec 2026",
+      "end of mission"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/home/user/.cache/ep76/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/yardang.jpg",
+     "caption": "Agla padav: yardang cliffs, athatrah mahine door.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "18 months",
+      "to yardangs"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/gale.jpg",
+     "caption": "Wahan ki parat kaise bani \u2014 koi nahi jaanta.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "volcanic ash?",
+      "one idea"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/selfie.jpg",
+     "caption": "Har naya sol ek naya record hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2030s",
+      "possible"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "audio": "/home/user/.cache/ep76/audio/X4.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/launch.jpg",
+     "caption": "Ek Atlas V, 2011.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/selfie.jpg",
+     "caption": "Ek selfie, 2026.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep76/plate/boxwork.jpg",
+     "caption": "Aur paanch hazaar sol.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  }
+ ]
+}

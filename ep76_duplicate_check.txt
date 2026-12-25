@@ -1,0 +1,45 @@
+UNSEEN REALITY — EPISODE 76 — DUPLICATE CHECK
+Run 2026-12-25, before render. Compared with all archived specs (ep37…ep75):
+1,514 prior captions and their plate references.
+
+1) TOPIC
+   No Mars-rover episode exists in the archive. Nearest neighbours:
+   - EP41 Mars Sample Return — the architecture for bringing samples home,
+     not a rover's operating life.
+   - EP64 2024 YR4 — asteroid risk, unrelated.
+   - EP70/EP62/EP65 history episodes — unrelated.
+   This is the channel's first episode about Curiosity, Opportunity or
+   Perseverance as machines, and the first Mars-surface story at all.
+
+2) CAPTIONS
+   Sonnet-style exact + substring scan of the 42 EP76 captions against 1,514
+   prior captions. Two collisions were found and rewritten before render:
+     X2 shot 2  "Ek crystal."      (duplicate inside the episode)
+     X4 shot 1  "Ek launch, 2011." (matched EP73's "Ek launch.")
+   Rewrites: "Ek crystal." → "Ek namak ka daana." ; X4 → "Ek Atlas V, 2011."
+   One residual match remains and is a false positive: EP72 contains the
+   two-word caption "Ek din.", which appears as a substring of EP76's opening
+   line "Teyis December. Mars par ek record — sirf ek din se." Different
+   caption, different episode, kept.
+   Re-scan result: 0 duplicate captions inside EP76, 0 genuine cross-episode
+   duplicates.
+
+3) PLATES
+   12 plates / 42 shots:
+     selfie 7 · gale 7 · boxwork 6 · oppo 4 · crystal 3 · night 3 · persev 3 ·
+     power 3 · hirise 2 · yardang 2 · nazca 1 · launch 1
+   No basename collides with an earlier episode's plate set (earlier episodes
+   used launch.jpg/fairing.jpg names under their own workdirs, but the images
+   themselves are different: KSC-2011-8013 Atlas V vs EP74's GSLV and EP75's
+   Falcon Heavy).
+
+4) POLICY CHECKS
+   - No artist's concepts, no CGI rovers, no Mars "art". Every plate is a real
+     NASA/JPL photograph or a real spacecraft image.
+   - Opportunity's selfie is a 2004-era black-and-white frame; it is presented
+     as archival, not colourised.
+   - The one image with visible data gaps (dust-storm panorama) was cut from
+     the edit rather than cleaned up, so nothing on screen pretends to be
+     complete data.
+
+RESULT: CLEAR TO RENDER.
