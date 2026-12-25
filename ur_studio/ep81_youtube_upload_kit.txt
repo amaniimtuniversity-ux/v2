@@ -1,0 +1,122 @@
+UNSEEN REALITY — EPISODE 81
+YOUTUBE UPLOAD KIT
+"Artemis: Chaand Par Nahi" · 11:00 · 1080p30
+
+====================================================================
+1. FILE TO UPLOAD
+====================================================================
+ep81_artemis_chaand_par_nahi.mp4   (H.264, 1920×1080, 30 fps, AAC 128k,
+                                    33,056,737 bytes, −17.4 LUFS)
+Thumbnail: ep81_thumbnail.jpg (1280×720)
+Poster frame suggestion: 00:00:22 (crescent Earth over the lunar limb)
+
+====================================================================
+2. TITLE OPTIONS (A is the default)
+====================================================================
+A. Artemis III Chaand Par Nahi Jaayega — NASA Ne Plan Kyun Badla?
+B. Pehli Landing Ab 2028 Mein: America vs China Ka Asli Hisaab
+C. Artemis II Ne Record Toda — Phir NASA Ne Apna Hi Plan Badal Diya
+
+====================================================================
+3. DESCRIPTION (paste as-is)
+====================================================================
+April do hazaar chhabbis mein chaar insaan chaand ke paas gaye — aur insaan
+itihaas mein sabse door pahunche: chaar lakh chh hazaar saat sau ikattar
+kilometre.
+
+Lekin uske baad NASA ne apna hi plan badal diya. Artemis three ab chaand par
+nahi utrega — woh Earth orbit mein ek chaudah din ka rehearsal hai, jahan
+Orion pehle Blue Origin ke Blue Moon lander se dock karega, phir SpaceX ke
+Starship se. Asli landing Artemis four par chali gayi: do hazaar attais,
+chaand ke south pole par.
+
+Is video mein: Artemis II ka poora hisaab, sattais February ka decision,
+Artemis III ki step-by-step mission, Starship aur New Glenn ki asli haalat,
+aur China ka pehli November ko dikhaya gaya plan — jo kehta hai landing do
+hazaar tees se pehle hogi.
+
+00:00 Intro
+00:11 Chaar insaan, sabse door
+00:34 Artemis II kya tha
+01:03 Interlude
+02:24 Sattais February: plan badla
+02:53 Mission kaise chalegi
+03:29 Kyun itna bada dig
+03:56 Interlude
+05:16 Starship ki shart
+05:47 Blue Origin ki shart
+06:22 China ki ghadi
+06:56 Interlude
+08:16 Do hazaar attais ka hisaab
+08:44 Sawaal aapke liye
+09:06 Interlude
+
+NUMBERS IN THIS VIDEO (all sourced)
+· Artemis II: launch 1 Apr 2026; 9d 1h 32m; max 406,771 km from Earth
+  (Apollo 13 record broken); splashdown 10 Apr 2026
+· 27 Feb 2026: Artemis III becomes an Earth-orbit test (2027); Artemis IV is
+  the first landing (2028); at least one landing per year after that
+· Artemis III: Blue Moon Mk2 pathfinder first (up to 30 days on orbit),
+  docking Day 3, 2 days docked, Starship V3 test article Day 8, 2-hour dock,
+  crew does not enter Starship, 14 days nominal (17 max)
+· Starship: first orbit 28 Sep 2026 (Flight 14); first ship catch 13 Nov 2026
+  (Flight 15, Ship 42, ~22.5 h, 14 orbits); refuel test early 2027
+· New Glenn exploded on LC-36 on 28 May 2026 (BE-4 main ox valve); return to
+  flight slipped to Jan 2027; Blue Moon Mk1 "Endurance" now Q1 2027
+· China (1 Nov 2026): two launches + lunar-orbit rendezvous; 2027 CZ-10A +
+  Mengzhou; 2028 uncrewed Lanyue landing/ascent; 2029 dress rehearsal;
+  crewed landing before 2030, 3 crew, 2 to the surface
+
+SOURCES
+· NASA release 26-022, 27 Feb 2026 (restructure)
+· NASA briefing, 23 Oct 2026 (Artemis III concept of operations)
+· NASA Artemis II mission data; NASA OIG, March 2026
+· Blue Origin statements, 28 May / 5 Aug / 5 Nov 2026
+· SpaceX flight reports, Flights 14–15 (Sep–Nov 2026)
+· Xinhua, 1 Nov and 24 Nov 2026; Ars Technica, 2 Nov 2026
+
+CREDITS
+Imagery: NASA (Artemis II ground and onboard photography; Artemis III crew
+portrait).
+Music: Kevin MacLeod (incompetech.com), licensed under Creative Commons
+Attribution 4.0.
+
+Kaun pehle utrega — America do hazaar attais mein, ya China do hazaar tees se
+pehle? Comments mein likhiye.
+
+#Artemis #NASA #Moon #China #Space #Hinglish #Science
+
+====================================================================
+4. TAGS
+====================================================================
+Artemis, Artemis II, Artemis III, Artemis IV, NASA, Moon landing 2028,
+lunar south pole, SLS, Orion spacecraft, Starship, Blue Moon lander,
+Blue Origin, New Glenn, SpaceX, China moon mission, Long March 10, Lanyue,
+Mengzhou, space race, moon base, Hinglish science, Unseen Reality
+
+====================================================================
+5. PINNED COMMENT
+====================================================================
+Ek baat saaf: Artemis III landing nahi hai — woh Earth orbit mein docking
+test hai. Aur Artemis IV (2028) ka lander abhi chuna nahi gaya. NASA kehta
+hai: jo lander ready hoga, wahi jaayega. Saare sources description mein hain.
+
+====================================================================
+6. COMMUNITY POST
+====================================================================
+America: pehli landing do hazaar attais, south pole par. China: do hazaar
+tees se pehle. Dono ke beech ek hi cheez hai — ek lander jo abhi udne ke
+liye taiyar nahi. Naya episode live hai: Artemis ka naya plan.
+
+====================================================================
+7. UPLOAD CHECKLIST
+====================================================================
+[ ] File: ep81_artemis_chaand_par_nahi.mp4 — 11:00, 1920×1080, 30 fps
+[ ] Thumbnail: ep81_thumbnail.jpg
+[ ] Chapters: paste the timestamp block above (00:00 Intro first)
+[ ] Language: Hindi (audio) · captions optional
+[ ] Playlist: "Moon & Artemis" / "Explained in Hinglish"
+[ ] End screen: EP80 Hubble + EP81 short 1
+[ ] Made-for-kids: No
+[ ] Monetisation: eligible (NASA imagery, CC BY music only, original VO)
+[ ] Pinned comment posted, community post scheduled

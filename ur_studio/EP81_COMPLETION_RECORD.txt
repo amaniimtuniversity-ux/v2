@@ -1,0 +1,97 @@
+UNSEEN REALITY — EPISODE 81
+COMPLETION RECORD
+"Artemis: Chaand Par Nahi" (English: "Artemis: Not To The Moon — Yet")
+Completed: 2026-11-24
+
+====================================================================
+1. DELIVERABLES
+====================================================================
+MASTER   ep81_artemis_chaand_par_nahi.mp4
+         660.58 s (11:00) · 1920×1080 · 30 fps · H.264 CRF 35 · AAC 128k
+         33,056,737 bytes · −17.4 LUFS integrated
+SHORT 1  ep81_short1.mp4   28.1 s · 1080×1920 · CRF 38 · 1,022,631 bytes
+         from S02 "Sattais February: plan badla"
+SHORT 2  ep81_short2.mp4   29.4 s · 1080×1920 · CRF 38 · 1,108,261 bytes
+         from S05 "Starship ki shart"
+SHORT 3  ep81_short3.mp4   25.9 s · 1080×1920 · CRF 38 · 1,049,600 bytes
+         from S08 "Do hazaar attais ka hisaab"
+THUMB    ep81_thumbnail.jpg  1280×720 · 152,980 bytes
+KITS     ep81_fact_check_and_sources.txt · ep81_CREDITS_AND_LICENSES.txt
+         ep81_duplicate_check.txt · ep81_youtube_upload_kit.txt
+         ep81_shorts_reels_kit.txt · ep81_narration_hinglish.txt
+         ep81_RELEASE_NOTES.md · EP81_COMPLETION_RECORD.txt (this file)
+SPECS    ur_studio/ep81_spec.json · ur_studio/ep81_short_spec.json
+
+====================================================================
+2. STRUCTURE
+====================================================================
+14 chapters · 42 shots · 12 plates · opener 11 s · outro 34 s
+Lead 11.0 · gap 5.5 · shot fade 0.45 · silences 74 s each at X1–X4
+
+00:11  S00  Chaar insaan, sabse door
+00:34  S01  Artemis II kya tha
+01:03  X1   interlude (74 s)
+02:24  S02  Sattais February: plan badla
+02:53  S03  Mission kaise chalegi
+03:29  S04  Kyun itna bada dig
+03:56  X2   interlude (74 s)
+05:16  S05  Starship ki shart
+05:47  S06  Blue Origin ki shart
+06:22  S07  China ki ghadi
+06:56  X3   interlude (74 s)
+08:16  S08  Do hazaar attais ka hisaab
+08:44  S09  Sawaal aapke liye
+09:06  X4   interlude (74 s)
+10:26  outro
+11:00  end
+
+====================================================================
+3. SOURCES AND ACCURACY
+====================================================================
+Primary: NASA release 26-022 (27 Feb 2026, Artemis restructure); NASA's
+Artemis III concept-of-operations briefing (23 Oct 2026); NASA Artemis II
+mission data; NASA OIG (March 2026); Blue Origin statements (28 May, 5 Aug,
+5 Nov 2026); SpaceX flight reports for Flights 14–15; Xinhua (1 and 24 Nov
+2026) and Ars Technica / Universe Today reporting of China's lunar plan.
+27 items with per-claim detail in ep81_fact_check_and_sources.txt.
+
+Accuracy notes:
+ · Artemis II splashdown dated 10 April 2026 (NASA's local convention;
+   11 April in UTC).
+ · The lunar flyby is never described as a lunar orbit.
+ · Artemis IV's lander is presented as unassigned, per NASA's 23 Oct 2026
+   statement.
+ · China's 2027/2028/2029 milestones come from the symposium slides as
+   reported by Ars Technica and Universe Today; Xinhua confirms the
+   architecture and the "before 2030" crewed target.
+ · No artist's concepts used; the landers are described in VO only.
+
+====================================================================
+4. QC RESULTS
+====================================================================
+Loudness ......... −17.4 LUFS (target ~−17)
+Duration ......... 660.58 s (11:00), inside the 9:30–11:00 band
+Frame checks ..... 9 master frames, 4 corrected-chapter frames, 2 short frames
+Caption accuracy . every caption checked against its plate; three caption /
+                   plate mismatches found and fixed (S04, S06, S08 re-rendered)
+Duplicate check .. 0 vs 3,529 archived strings; 0 repeated plates; 0 narration
+                   or image reuse
+Image licence .... 12 NASA public-domain photographs; no third-party material
+Shorts size ...... 1.0–1.1 MB each (CRF 38)
+
+====================================================================
+5. KNOWN LIMITATIONS
+====================================================================
+· No Starship or Blue Moon imagery exists in NASA's public-domain library
+  (only artwork), so chapters S05–S06 run on Artemis b-roll with the specific
+  numbers carried by on-screen stat badges and narration.
+· New Glenn's return date and Starship's refuel timing are the latest public
+  statements, not fixed schedules.
+· Artemis III's launch date is NASA's 2027 target; the Administrator's
+  September 2026 memo put the schedule ~90 days behind.
+
+====================================================================
+6. RELEASE
+====================================================================
+Repo: amaniimtuniversity-ux/v2 · tag ep81
+(to be filled after publish: release id, asset ids, verification codes)

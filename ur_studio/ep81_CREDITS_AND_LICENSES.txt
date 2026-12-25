@@ -1,0 +1,103 @@
+UNSEEN REALITY — EPISODE 81
+CREDITS AND LICENSES
+Title: "Artemis: Chaand Par Nahi" (English: "Artemis: Not To The Moon — Yet")
+Runtime: 11:00 · 1080p30 · Hinglish narration (voice-00) · 42 shots / 14 chapters
+
+====================================================================
+1. IMAGERY — 12 PLATES, ALL NASA, ALL REAL PHOTOGRAPHS
+====================================================================
+Source: NASA Image and Video Library (images-api.nasa.gov). Every plate is a
+photograph taken by a NASA camera — on the ground at Kennedy Space Center, or
+inside the Orion spacecraft by the Artemis II crew. No artist's concepts, no
+renders, no CGI, no generative imagery. The Blue Moon and Starship landers
+are described in narration and on-screen stats; they are deliberately NOT
+depicted, because the only imagery NASA distributes of them is artwork.
+
+(a) Artemis II — ground photography, NASA/KSC and NASA/AFRC  [5 plates]
+  AFRC2026-0017-65            "SLS on the Pad"                 2026-03-27
+                              NASA/Jim Ross            → plate pad65
+  KSC-01172026-Artemis II_Rollout-24
+                              "Artemis II SLS Rocket and Orion Spacecraft
+                              Rollout to Launch Complex 39B"   2026-01-17
+                              NASA/Brandon Hancock     → plate rollout
+  KSC-20260401-PH-KLS01_0244  "Artemis II Launch Day, Crew Suit-Up and
+                              Walkout"                         2026-04-01
+                              NASA/Kim Shiflett        → plate suitup
+  KSC-20260410-PH-JNV01_0001  "Artemis II Splashdown"          2026-04-10
+                              NASA/Josh Valcarcel      → plate splash
+  NHQ202604100057 / 0060      "Artemis II Recovery"            2026-04-10
+                              NASA/Bill Ingalls        → plates recovery,
+                                                          recovery2
+
+(b) Artemis II — crew photography from Orion, NASA/JSC  [6 plates]
+  art002e004441   "A Crescent Earth"                       2026-04-03
+                  NASA                                     → plate crescent
+  art002e009014   "NASA Astronauts Christina Koch and Reid Wiseman Take a
+                  Selfie in Orion"                          2026-04-04
+                  NASA                                     → plate selfie
+  art002e009282   "Shadows Across Vavilov Crater"           2026-04-06
+                  NASA                                     → plate vavilov
+  art002e009287   "A New View of the Moon"                  2026-04-06
+                  NASA                                     → plate newview
+  art002e012216   "Across the Moon's Near Side and Far Side" 2026-04-06
+                  NASA                                     → plate nearfar
+
+(c) Artemis III crew portrait  [1 plate]
+  jsc2026e391904_alt  Artemis III crew portrait         2026-06-04
+                  NASA/Bill Stafford                       → plate crew3
+
+Licence basis: NASA still images are not copyrighted in the United States
+(NASA Media Usage Guidelines). All 12 plates are NASA-originated; no ESA,
+JAXA, CNSA or commercial imagery is used, and nothing here is a SpaceX or
+Blue Origin photograph.
+
+Plate balance across 42 shots (no plate in two consecutive shots):
+  newview 7 · crescent 5 · vavilov 5 · pad65 4 · recovery 4 · nearfar 4 ·
+  crew3 3 · splash 3 · suitup 2 · rollout 2 · recovery2 2 · selfie 1
+
+Grading (mkplates.py): 2800×1575 crop/fit, mild contrast and saturation lift,
+unsharp mask, 2.5% vignette. No content added or removed, no compositing
+beyond the brand's caption bars drawn at render time.
+
+====================================================================
+2. MUSIC
+====================================================================
+Kevin MacLeod (incompetech.com), Creative Commons Attribution 4.0:
+  · "Crypto"   · "Fretless"   · "Snowdrop"
+Crossfaded into one bed, low under the voice, sidechain-ducked during
+narration, lifted (+8.5 dB) during the four silent interludes.
+
+Required attribution:
+  "Music: Kevin MacLeod (incompetech.com), licensed under Creative Commons
+  Attribution 4.0."
+
+====================================================================
+3. VOICE
+====================================================================
+Hinglish narration synthesised with the studio's registered voice-00.
+Script: ep81_narration_hinglish.txt.
+
+====================================================================
+4. GRAPHICS
+====================================================================
+Titles, caption cards, stat badges, logo animation, opener, outro and the
+thumbnail were generated in-house (ur_studio/brand.py, mkthumb81.py) with
+DejaVu Sans Bold / DejaVu Sans. No stock templates, no AI-generated imagery.
+
+====================================================================
+5. DATA SOURCES
+====================================================================
+See ep81_fact_check_and_sources.txt (27 items, sections A–F): NASA release
+26-022 (27 Feb 2026 restructure), NASA's Artemis III concept-of-operations
+briefing (23 Oct 2026), NASA Artemis II mission data, NASA OIG March 2026
+summary, Blue Origin statements (28 May / 5 Aug / 5 Nov 2026), SpaceX flight
+reports (Flights 14–15), Xinhua (1 and 24 Nov 2026) and Ars Technica /
+Universe Today reporting of China's 1 Nov 2026 lunar plan.
+
+====================================================================
+6. ATTRIBUTION TEXT FOR THE VIDEO DESCRIPTION (copy-paste)
+====================================================================
+Imagery: NASA (Artemis II ground and onboard photography; Artemis III crew
+portrait).
+Music: Kevin MacLeod (incompetech.com), CC BY 4.0.
+Narration and graphics: Unseen Reality Studio.

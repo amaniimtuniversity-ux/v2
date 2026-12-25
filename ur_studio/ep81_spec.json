@@ -1,0 +1,571 @@
+{
+ "ep": 81,
+ "title": "Artemis: Chaand Par Nahi",
+ "tagline": "Do hazaar attais ka plan, aur usse pehle ek rehearsal",
+ "cta": "America pehle utrega, ya China? Comments mein likhiye.",
+ "outro_sub": "Sources and image credits: description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep81",
+ "music": "/home/user/.cache/ep81/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 34.0,
+ "gap": 5.5,
+ "out": "/tmp/ep81_artemis.mp4",
+ "short_prefix": "/home/user/ep81_short",
+ "short_chapters": [
+  "S02",
+  "S05",
+  "S07"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/home/user/.cache/ep81/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/crescent.jpg",
+     "caption": "Chaar insaan chaand ke paas gaye.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Apr 2026",
+      "Artemis II"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/newview.jpg",
+     "caption": "Insaan itihaas mein sabse door pahunche.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "406,771 km",
+      "record distance"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/crew3.jpg",
+     "caption": "Phir NASA ne apna plan badal diya.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "27 Feb 2026",
+      "restructure"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/home/user/.cache/ep81/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/pad65.jpg",
+     "caption": "Pehli April: SLS, pad thirty-nine B.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "1 Apr 2026",
+      "launch"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/suitup.jpg",
+     "caption": "Nau din, chaand ke chaaron taraf.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "9d 1h 32m",
+      "flight time"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/splash.jpg",
+     "caption": "Das April: Pacific mein splashdown.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "10 Apr 2026",
+      "splashdown"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "audio": "/home/user/.cache/ep81/audio/X1.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/newview.jpg",
+     "caption": "Ek chaand, bahut door se.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/vavilov.jpg",
+     "caption": "Ek crater ka kinara.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/recovery.jpg",
+     "caption": "Aur ek crew, ghar wapas.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep81/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/crew3.jpg",
+     "caption": "Sattais February: NASA ne plan badal diya.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Artemis III",
+      "no landing"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/rollout.jpg",
+     "caption": "Artemis three ab Earth orbit ka test hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2027",
+      "LEO test"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/pad65.jpg",
+     "caption": "Landing Artemis four par: do hazaar attais.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2028",
+      "first landing"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/home/user/.cache/ep81/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/vavilov.jpg",
+     "caption": "Pehle Blue Origin ka lander pathfinder.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Blue Moon Mk2",
+      "up to 30 days"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/nearfar.jpg",
+     "caption": "Phir Orion: bina upper stage, sirf spacer.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "no ICPS",
+      "spacer"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/newview.jpg",
+     "caption": "Tees din baad docking. Do din andar.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Day 3",
+      "2 days docked"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep81/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/crescent.jpg",
+     "caption": "Dono landers abhi taiyar nahi hain.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2 landers",
+      "not ready"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/vavilov.jpg",
+     "caption": "Starship ko orbit mein refuel karna hoga.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "refuel",
+      "required"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/nearfar.jpg",
+     "caption": "NASA: schedule se nabbe din peeche.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "~90 days",
+      "behind"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "audio": "/home/user/.cache/ep81/audio/X2.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/selfie.jpg",
+     "caption": "Ek khidki, Orion ke andar se.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/crescent.jpg",
+     "caption": "Ek patli dharti.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/splash.jpg",
+     "caption": "Aur ek chhata.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep81/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/pad65.jpg",
+     "caption": "Do hazaar sattais: orbit refuel ka asli test.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "early 2027",
+      "refuel test"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/newview.jpg",
+     "caption": "Pehli baar ek orbital ship tower se pakdi gayi.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "13 Nov 2026",
+      "ship catch"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/rollout.jpg",
+     "caption": "Starship pehli baar poore orbit mein.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "28 Sep 2026",
+      "first orbit"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep81/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/recovery.jpg",
+     "caption": "Attais May: ek rocket pad par hi phat gaya.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "28 May 2026",
+      "New Glenn"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/recovery2.jpg",
+     "caption": "Wajah: BE-4 ka oxygen valve.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "BE-4 valve",
+      "cause"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/vavilov.jpg",
+     "caption": "Blue Moon Mark one: ab do hazaar sattais mein.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Q1 2027",
+      "Mk1 Endurance"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/home/user/.cache/ep81/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/newview.jpg",
+     "caption": "Pehli November: China ne plan dikhaya.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "1 Nov 2026",
+      "Beijing"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/nearfar.jpg",
+     "caption": "Do launch, lunar orbit mein docking.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2 launches",
+      "lunar orbit"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/crescent.jpg",
+     "caption": "Crewed landing: do hazaar tees se pehle.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "before 2030",
+      "3 crew"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "audio": "/home/user/.cache/ep81/audio/X3.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/suitup.jpg",
+     "caption": "Ek suit, ek helmet.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/recovery.jpg",
+     "caption": "Ek crew.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/vavilov.jpg",
+     "caption": "Aur ek rasta.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/home/user/.cache/ep81/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/crew3.jpg",
+     "caption": "Kaun utrega: Starship ya Blue Moon?",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "TBD",
+      "lander readiness"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/newview.jpg",
+     "caption": "Landing: do hazaar attais, south pole.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2028",
+      "south pole"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/recovery2.jpg",
+     "caption": "Uske baad: har saal ek landing.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "1 per year",
+      "after 2028"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/home/user/.cache/ep81/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/crescent.jpg",
+     "caption": "Do hazaar tees se pehle \u2014 ya do hazaar attais?",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2028 vs 2030",
+      "race"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/nearfar.jpg",
+     "caption": "Sawaal aapke liye.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/newview.jpg",
+     "caption": "America pehle, ya China?",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "audio": "/home/user/.cache/ep81/audio/X4.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/pad65.jpg",
+     "caption": "Ek rocket, raat ke andhere mein.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/suitup.jpg",
+     "caption": "Ek suit.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/recovery.jpg",
+     "caption": "Aur ek intezaar.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  }
+ ]
+}

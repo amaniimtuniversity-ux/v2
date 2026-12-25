@@ -1,0 +1,179 @@
+UNSEEN REALITY — EPISODE 81
+FACT CHECK AND SOURCES
+"Artemis: Chaand Par Nahi" (English: "Artemis: Not To The Moon — Yet")
+checked 2026-11-24
+
+Legend: [V] verified from the named source · [C] careful phrasing used in VO/on screen
+Every number spoken in the narration appears below with its source.
+
+====================================================================
+A. ARTEMIS II — WHAT ALREADY FLEW
+====================================================================
+1. Launch: 1 April 2026, 22:35 UTC (6:35 p.m. EDT), Space Launch System,
+   Launch Complex 39B, Kennedy Space Center. [V] NASA mission page; launch
+   logs.
+2. Crew: Reid Wiseman (commander), Victor Glover (pilot), Christina Koch
+   (NASA), Jeremy Hansen (CSA). [V] NASA.
+3. Mission duration 9 days 1 hour 32 minutes; spacecraft "Integrity"
+   (Orion). [V] NASA mission recap; Wikipedia mission infobox corroborated
+   by NASA's own mission page.
+4. Moon flyby: closest approach about 6,545 km (4,067 mi) from the far-side
+   surface on 6 April 2026; no lunar orbit insertion. [V] NASA.
+   [C] VO says only "chaand ke chaaron taraf, bina ruke" — deliberately not
+   calling it a lunar orbit, because it was not one.
+5. Maximum distance from Earth: 252,756 miles = 406,771 km, at 23:02 UTC on
+   6 April 2026, exceeding Apollo 13's 400,171 km crewed record. [V] NASA.
+   [C] VO: "chaar lakh chh hazaar saat sau ikattar kilometre".
+6. Splashdown: 10 April 2026 (5:07 p.m. PDT) in the Pacific southwest of
+   San Diego; recovered by USS John P. Murtha. [V] NASA.
+   [C] VO says "das April" (local US date). In UTC the splashdown was
+   11 April 00:07 — both are correct for their time zones; the episode uses
+   the NASA-published local date.
+7. October 2026: NASA's post-flight analysis confirmed Orion's heat shield
+   performed as expected, with less cracking and char loss than Artemis I.
+   [V] NASA engineering update, October 2026.
+
+====================================================================
+B. THE RESTRUCTURE (the news spine of the episode)
+====================================================================
+8. 27 February 2026: NASA announced the Artemis restructure — Artemis III
+   becomes a crewed Earth-orbit test in 2027; Artemis IV becomes the first
+   crewed landing, in 2028; "at least one surface landing every year
+   thereafter"; SLS standardised on Block 1. [V] NASA release 26-022
+   "NASA Adds Mission to Artemis Lunar Program, Updates Architecture"
+   (27 Feb 2026).
+   https://www.nasa.gov/news-release/nasa-adds-mission-to-artemis-lunar-program-updates-architecture/
+9. The stated reason: jumping straight from a lunar flyby to a crewed
+   landing was, in Administrator Jared Isaacman's words, "a bridge too far".
+   [V] Isaacman at the 27 Feb 2026 Kennedy Space Center press conference, as
+   reported by Space.com, Latin Times and SpaceNexus trackers.
+   [C] VO attributes it as "NASA ne khud kaha … ek bridge too far tha" —
+   attributed to the agency's own framing, not paraphrased further.
+10. 3 March 2026: NASA dropped the Exploration Upper Stage and Mobile
+    Launcher 2; a ULA Centaur V upper stage was selected for later
+    missions. [V] NASA, March 2026; SpaceNexus Artemis tracker.
+11. March 2026: NASA paused and then cancelled the Lunar Gateway and
+    announced a lunar south-pole "Moon Base" architecture. [V] NASA, March
+    2026; reported by Ars Technica and Space.com.
+    [C] VO mentions neither Gateway nor Moon Base by name; both stayed out
+    of the script to keep the episode on Artemis III–IV.
+
+====================================================================
+C. ARTEMIS III — THE MISSION AS BRIEFED
+====================================================================
+12. Crew (announced 9 June 2026): Randy Bresnik, Frank Rubio, Andre Douglas
+    (NASA) and Luca Parmitano (ESA). [V] NASA.
+13. Concept of operations, briefed 23 October 2026 at KSC:
+    · Blue Origin launches a Blue Moon Mark 2 HLS pathfinder to a circular
+      low Earth orbit; the vehicle can stay on orbit up to 30 days.
+    · Orion launches days later on SLS — with a non-propulsive "spacer" in
+      place of the Interim Cryogenic Propulsion Stage, which is preserved
+      for Artemis IV.
+    · Orion enters an 18 × 1,122 mile orbit, then circularises around
+      345 miles before rendezvous.
+    · Docking with Blue Moon on Flight Day 3 at about 273 miles; crew
+      ingress and spend about two days docked, checking ECLSS, avionics,
+      software and manual controls, and running emergency scenarios.
+    · Starship V3 test article launches around Flight Day 6, docks on
+      about Flight Day 8 at roughly 237 miles; demonstration lasts up to
+      two hours; crew do NOT enter Starship.
+    · Nominal mission 14 days, up to 17. [V] NASA, "NASA's Artemis III
+      Mission to Test Future Moon Lander Operations", 23 Oct 2026
+      https://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/
+      corroborated by Space.com (23 Oct 2026) and SpacePolicyOnline.
+    [C] VO rounds these to "tees din baad docking", "do din andar",
+    "do ghante ka test", "chaudah din"; the exact flight days and altitudes
+    are in the upload kit and this file.
+14. Isaacman's September 2026 note to the workforce: Artemis III is about
+    "90 days broken" against schedule; best case summer 2027. [V] Isaacman
+    internal memo, September 2026, quoted by Space.com and SpaceNexus.
+15. Why the dig: no lander is human-rated yet; Starship requires Earth-orbit
+    propellant transfer; Blue Origin has reworked its architecture (see D);
+    the AxEMU suits were still in test; NASA OIG flagged lander schedule
+    risk. [V] NASA OIG (March 2026) as summarised by SpaceNexus; NASA
+    statements of 23 Oct 2026.
+    [C] VO says "dono lander abhi taiyar nahi hain" and lists refuel, lander
+    delivery and suit testing — no OIG figure is quoted on screen.
+
+====================================================================
+D. THE TWO LANDERS
+====================================================================
+16. Artemis IV (2028) lander is not yet assigned: "lander readiness will
+    determine which provider." Both providers plan landing missions in
+    2028. [V] NASA, 23 Oct 2026 briefing (Parsons); SpacePolicyOnline,
+    23 Oct 2026.
+17. Starship path for a landing: refuel in Earth orbit, rendezvous with
+    Orion, then carry Orion toward the Moon rather than meeting it in lunar
+    orbit as originally planned. [V] NASA, 23 Oct 2026.
+18. Blue Origin path: propellant transfer deferred; three Blue Moon MK1
+    transfer stages push the MK2 lander toward the Moon, where it meets
+    Orion in lunar orbit. [V] NASA, 23 Oct 2026; NASASpaceflight,
+    29 Oct 2026.
+19. Starship milestones: first full orbit on Flight 14, 28 September 2026;
+    Flight 15 on 13 November 2026 — Ship 42 caught by the tower after about
+    22.5 hours and 14 orbits, the first catch of an orbital-class upper
+    stage; the booster was lost after an automated catch abort. [V] SpaceX
+    flight reports; NASASpaceflight; press coverage of 13–14 Nov 2026.
+    [C] VO says "pehli baar kisi orbital rocket ka upper stage zameen par
+    utara, na ki samundar mein" — matches the milestone as reported.
+20. SpaceX said on its Q3 2026 earnings webcast (20 Oct 2026) that it will
+    attempt on-orbit refuelling in early 2027; the uncrewed lunar landing
+    demonstration is projected for late 2027. [V] SpaceX webcast, 20 Oct
+    2026; NASA, 23 Oct 2026.
+21. New Glenn explosion: 28 May 2026, during a static-fire test at LC-36,
+    Cape Canaveral — vehicle destroyed, pad severely damaged, no injuries.
+    Cause traced (5 Aug 2026) to the main oxidiser valve of one BE-4 engine.
+    [V] Blue Origin statements; Space.com (1 Jun 2026); Wikipedia summary
+    of the incident with primary citations.
+22. Return to flight: Dave Limp said on 5 November 2026 that New Glenn's
+    return had slipped to January 2027. [V] Limp statement, 5 Nov 2026, as
+    reported. Blue Moon MK1 "Endurance" — the Moon Base I cargo lander —
+    slipped to Q1 2027 at the earliest. [V] Blue Origin, 6 Aug 2026.
+
+====================================================================
+E. CHINA'S PLAN (disclosed 1 November 2026)
+====================================================================
+23. At the 7th Manned Space Symposium in Beijing (31 Oct–1 Nov 2026), Wang
+    Xiang — deputy chief designer of China's crewed space programme and
+    chief designer of its lunar exploration programme — set out a
+    "two launches, lunar orbit rendezvous" architecture: two Long March 10
+    rockets send the Lanyue lander and the Mengzhou crewed spacecraft to
+    lunar orbit, where they dock. [V] Xinhua, 1 Nov 2026
+    https://english.news.cn/20261101/04c436b70e094974aaf38487a11ebc3a/c.html
+24. Mission sequence as presented: 2027 — Long March 10A (single-stick
+    variant) with Mengzhou to low Earth orbit; 2028 — Long March 10 with an
+    uncrewed Lanyue lander performing descent and ascent from the lunar
+    surface; 2029 — dual uncrewed launches rehearsing lunar-orbit
+    rendezvous and docking; crewed landing "before 2030". [V] Wang Xiang's
+    slides, reported by Ars Technica (2 Nov 2026) and Universe Today
+    (5 Nov 2026).
+    [C] The 2027/2028/2029 milestones come from the slides circulated at the
+    symposium; Xinhua's own text confirms the architecture and the
+    "before 2030" crewed target but does not enumerate every year. The VO
+    gives the years, which is how Ars Technica and Universe Today reported
+    the same slides.
+25. Crewed mission profile: 3 taikonauts, 2 descend to the surface, about a
+    three-day stay with daily EVAs. [V] CNSPACE summary of the same slides,
+    1 Nov 2026.
+26. China Manned Space Agency, 24 November 2026: Long March 10A and
+    Mengzhou will conduct joint exercises at Wenchang, followed by a
+    Long March 10 technical verification flight; Lanyue's first flight is
+    proceeding as planned. [V] Xinhua / People's Daily, 24 Nov 2026.
+27. Earlier Chinese milestones: Lanyue tethered landing-and-takeoff test
+    (August 2025); Mengzhou zero-height abort and max-Q escape tests
+    (June 2025); Long March 10 low-altitude demonstration flight
+    (11 February 2026). [V] Xinhua; Universe Today.
+
+====================================================================
+F. WHAT THE EPISODE DOES NOT CLAIM
+====================================================================
+· No claim that Artemis III will launch on a specific date. NASA says 2027,
+  the Administrator has said "summer 2027" as a best case, and NASA's own
+  memo says the schedule was ~90 days broken in September 2026.
+· No claim that Starship or Blue Moon has been chosen for Artemis IV.
+· No claim that China will land in 2030 or that it is ahead; the episode
+  presents both programmes' public dates and the open questions.
+· No artist's concepts or renders were used anywhere in the episode — the
+  landers are described in VO, not depicted.
+· The +/- sliding of the New Glenn return date (year-end 2026 → January
+  2027) is presented as the latest public statement, not as a fixed fact.

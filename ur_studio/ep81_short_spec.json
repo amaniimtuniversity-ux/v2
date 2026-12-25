@@ -1,0 +1,151 @@
+{
+ "ep": 81,
+ "title": "Artemis: Chaand Par Nahi",
+ "tagline": "Do hazaar attais ka plan, aur usse pehle ek rehearsal",
+ "cta": "America pehle utrega, ya China? Comments mein likhiye.",
+ "outro_sub": "Sources and image credits: description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep81",
+ "music": "/home/user/.cache/ep81/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 2.0,
+ "outro": 2.0,
+ "gap": 1.2,
+ "out": "/tmp/ep81_short_master.mp4",
+ "short_prefix": "/home/user/ep81_short",
+ "short_chapters": [
+  "S02",
+  "S05",
+  "S08"
+ ],
+ "chapters": [
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep81/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/crew3.jpg",
+     "caption": "Sattais February: NASA ne plan badal diya.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Artemis III",
+      "no landing"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/rollout.jpg",
+     "caption": "Artemis three ab Earth orbit ka test hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2027",
+      "LEO test"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/pad65.jpg",
+     "caption": "Landing Artemis four par: do hazaar attais.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2028",
+      "first landing"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep81/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/pad65.jpg",
+     "caption": "Do hazaar sattais: orbit refuel ka asli test.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "early 2027",
+      "refuel test"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/newview.jpg",
+     "caption": "Pehli baar ek orbital ship tower se pakdi gayi.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "13 Nov 2026",
+      "ship catch"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/rollout.jpg",
+     "caption": "Starship pehli baar poore orbit mein.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "28 Sep 2026",
+      "first orbit"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/home/user/.cache/ep81/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/crew3.jpg",
+     "caption": "Kaun utrega: Starship ya Blue Moon?",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "TBD",
+      "lander readiness"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/newview.jpg",
+     "caption": "Landing: do hazaar attais, south pole.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2028",
+      "south pole"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep81/plate/recovery2.jpg",
+     "caption": "Uske baad: har saal ek landing.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "1 per year",
+      "after 2028"
+     ],
+     "dim": null
+    }
+   ]
+  }
+ ]
+}

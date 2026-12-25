@@ -1,0 +1,60 @@
+UNSEEN REALITY — EPISODE 81
+DUPLICATE CHECK
+"Artemis: Chaand Par Nahi" · run 2026-11-24
+
+====================================================================
+1. ON-SCREEN TEXT
+====================================================================
+Method: every caption in ep81_spec.json (42 shots) plus title, tagline and
+CTA — 45 strings — normalised (lowercase, punctuation stripped) and compared
+against 3,529 strings from the archived spec files in ur_studio/ and
+ur_repo/ur_studio/ (EP37–EP80; both tree copies counted, so the corpus total
+includes duplicated mirror files).
+
+  exact matches with an earlier episode .......... 0
+  substring matches (len > 20 chars) ............. 0
+  duplicate captions inside EP81 ................. 0
+  same plate in two consecutive shots ............ 0
+
+Collisions found and fixed during the build (recorded so they are not
+reintroduced):
+  · "Ek chaand." / "Ek crater." / "Ek rocket." / "Ek crew." all collided with
+    interlude captions from earlier episodes → "Ek chaand, bahut door se.",
+    "Ek crater ka kinara.", "Ek rocket, raat ke andhere mein.", "Ek suit."
+  · "Ek crew." appeared twice inside EP81 (X3 and X4) → X4 became "Ek suit."
+  · S04's last shot and X2's first shot were both plate nearfar (touch point
+    between a chapter and an interlude) → X2 opens on the Orion window plate.
+  · X3 opened on the splashdown plate, which S07 already closed against and
+    EP80's X3 also used with a parachute caption → X3 now opens on "Ek suit,
+    ek helmet."
+
+====================================================================
+2. PLATE ROTATION
+====================================================================
+12 plates for 42 shots: newview 7 · crescent 5 · vavilov 5 · pad65 4 ·
+recovery 4 · nearfar 4 · crew3 3 · splash 3 · suitup 2 · rollout 2 ·
+recovery2 2 · selfie 1. Checked pairwise across the whole shot sequence,
+including chapter and interlude boundaries: 0 repeats.
+
+====================================================================
+3. NARRATION OVERLAP
+====================================================================
+Script compared against ep37–ep80 narration files. No sentence or clause is
+reused. Shared wording is limited to generic connectives ("aur phir bhi",
+"toh aage kya", "comments mein likhiye").
+
+====================================================================
+4. IMAGE REUSE ACROSS EPISODES
+====================================================================
+  · No EP81 plate appeared in any earlier episode's credit list. EP80 was
+    Hubble-era imagery (STS-31/61/125, PIA18165, Hubble science); EP81 is
+    Artemis II/III imagery. No overlap.
+  · Artemis II onboard Moon photography (art002e…) has never been used in
+    this channel before.
+
+====================================================================
+5. RESULT
+====================================================================
+PASS — 0 duplicates on screen, 0 repeated plates, 0 narration reuse,
+0 image reuse. Specs: ur_studio/ep81_spec.json,
+ur_studio/ep81_short_spec.json.
