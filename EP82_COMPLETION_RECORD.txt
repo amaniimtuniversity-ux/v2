@@ -75,7 +75,9 @@ Known deviations from house convention
 4. PUBLISH
 ====================================================================
 Repo ......... amaniimtuniversity-ux/v2
-Tag .......... ep82
-Release ...... see release notes (assets: master, 3 shorts, thumbnail)
+Commit ....... 6e7229e (tag ep82)
+Release ...... 498088149 — https://github.com/amaniimtuniversity-ux/v2/releases/tag/ep82
+Assets ....... 5 (master, 3 shorts, thumbnail) — all uploaded, all verified
+               with a range GET: 206 x 5
 Kits ......... text kits kept in the workspace; spec JSON mirrored into
                ur_repo/ur_studio/
