@@ -1,0 +1,110 @@
+UNSEEN REALITY — EPISODE 82
+YOUTUBE UPLOAD KIT
+"Hum Asteroid Rok Sakte Hain" (We Can Stop an Asteroid)
+Prepared 2026-11-24 · master: ep82_asteroid_rok_sakte_hain.mp4
+Runtime 10:53 · 1920×1080 · 30 fps · −17.3 LUFS · 40.3 MB
+
+====================================================================
+1. TITLE (pick one — A is the default)
+====================================================================
+A. Hum Asteroid Rok Sakte Hain | DART se Apophis 2029 tak
+B. 2022 mein NASA ne asteroid ko takkar mari — aur orbit badal gayi
+C. Apophis 2029: 32,000 km. Hum kya karenge?
+
+Character counts: A 52, B 59, C 33 — all inside YouTube's 100 limit, and the
+first 40 characters carry the hook on mobile.
+
+====================================================================
+2. DESCRIPTION (paste as-is)
+====================================================================
+2022 mein NASA ne ek asteroid ko jaan-boojh kar takkar mari — Dimorphos ki
+orbit 32 minute chhoti ho gayi. 2026 mein Europe ka Hera us crash site par
+pahunch gaya. Aur 2029 mein Apophis dharti ke sirf 32,000 km upar se guzrega.
+
+Yeh episode planetary defence ki asli kahani hai: kya hum sach mein asteroid
+rok sakte hain?
+
+Is episode mein:
+· DART ka 26 September 2022 ka impact — aur uski naapi hui orbit change
+· Hera: bina orbit ke, 20–30 km se, 12 cm/s par crash site ki jaanch
+· 2024 YR4: 3.1% se zero tak, aur phir chaand ka naya sawaal
+· James Webb ka sabse halka asteroid detection
+· 25,000 city-killers, sirf ~40% mile — aur NEO Surveyor (Sep 2027)
+· Apophis, 13 April 2029 — nange aankh se dikhne wala flyby
+· ESA Ramses aur OSIRIS-APEX: takkar se pehle pahunchne ki taiyari
+
+Chapters:
+0:00 Shuru
+0:11 Sawal
+0:36 Khatra kitna asli hai
+2:22 DART: 26 September 2022
+2:58 Hera: crash site par
+4:49 2024 YR4 ka dar
+5:24 Webb ka jawab
+5:57 Kitne bache hain
+7:42 Apophis, 13 April 2029
+8:18 Matlab kya hai
+8:41 Aapka sawal
+
+Agar ek hi mauka ho — aap kya karte? Comments mein likhiye.
+
+Sources: NASA DART/Hera/APL mission pages, ESA Hera aur Ramses pages, NASA
+JPL CNEOS aur ESA NEOCC (2024 YR4), NASA PDCO 2026 status, NEO Surveyor
+mission overviews, US Public Law 109-155 §321, NASA/JPL Apophis aur JWST
+releases. Poora fact-check video ke saath release notes mein hai.
+
+Images: NASA (JPL-Caltech, JSC, Bill Ingalls, Dave C. Bowman, E. Blumenfeld &
+J. Aebersold). NASA content is not copyrighted; credited as courtesy.
+Music: "Crypto", "Fretless", "Snowdrop" — Kevin MacLeod (incompetech.com),
+licensed under Creative Commons Attribution 4.0
+(https://creativecommons.org/licenses/by/4.0/).
+
+#Asteroid #Apophis #DART #NASA #PlanetaryDefence #Hinglish
+
+====================================================================
+3. TAGS (comma-separated, under 500 characters)
+====================================================================
+asteroid, apophis 2029, dart mission, dimorphos, hera mission, 2024 yr4,
+neo surveyor, planetary defence, planetary defense, NASA hindi, hinglish
+science, asteroid hindi, james webb asteroid, ramses esa, osiris-apex,
+asteroid impact, meteor crater, chelyabinsk, tunguska, space explained hindi,
+unseen reality, science explained hinglish, asteroid hit earth, neo surveyor
+launch 2027
+
+====================================================================
+4. THUMBNAIL
+====================================================================
+File: ep82_thumbnail.jpg — 1280×720, 220 KB.
+Composition: Meteor Crater from the ISS (NASA/JSC), zoomed so the 1.2 km
+crater sits right of the headline and is ringed in the channel's cyan;
+DART's night launch inset bottom-right; headline "ASTEROID ROK SAKTE
+HAIN?"; footer strip "2029: APOPHIS, 32,000 KM".
+Alt text: "Meteor Crater ka ISS se dikhne wala nazara, headline: Asteroid rok
+sakte hain?"
+
+====================================================================
+5. UPLOAD SETTINGS
+====================================================================
+Visibility ........... Public, published after the release tag is verified
+Category ............. Science & Technology
+Language ............. Hindi (audio: Hinglish)
+Captions ............. Upload ep82_narration_hinglish.txt as the subtitle
+                       source (auto-align), then publish
+End screen ........... Subscribe + the EP81 Artemis video
+Cards ................ At 0:45 → EP80 (Hubble), at 7:50 → EP79 (NISAR)
+Playlist ............. "Space, explained in Hinglish"
+Comments ............. On, hold potentially inappropriate for review
+Monetisation ......... Standard, no mid-rolls before 4:00
+Premiere ............. Not used; scheduled upload at 19:30 IST
+
+====================================================================
+6. PRE-PUBLISH CHECKLIST
+====================================================================
+[x] Master 653.54 s, −17.3 LUFS, true peak −0.8 dBTP
+[x] 42 shots, 4 wordless interludes, no plate twice in a row
+[x] Captions duplicate-checked vs 1,913 archived strings (0 collisions)
+[x] Every spoken number traced in ep82_fact_check_and_sources.txt
+[x] Image credits in ep82_CREDITS_AND_LICENSES.txt and in the description
+[x] Thumbnail under 2 MB, text legible at 168 px wide
+[ ] YouTube Content ID: expect a music claim on the MacLeod tracks — dispute
+    with the CC-BY link in the description if it appears (same as EP78–EP81)

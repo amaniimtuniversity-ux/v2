@@ -1,0 +1,82 @@
+UNSEEN REALITY — EPISODE 82
+SHORTS / REELS KIT
+Three vertical cuts lifted whole from the master, 1080×1920, 30 fps, CRF 38
+
+====================================================================
+SHORT 1 — "DART" (chapter S02)
+====================================================================
+File ....... ep82_short1.mp4 · 35.17 s · 1,378,667 B (1.38 MB)
+Hook line .. "Ek fridge jitna spacecraft. Ek 151 metre ka asteroid. Orbit
+              badal gayi."
+Story ...... 26 Sep 2022 · DART hits Dimorphos at 6.1 km/s · Dimorphos 151 m,
+             Didymos ~800 m · orbit 11 h 56 m → 11 h 23 m (−32 min) · first
+             deliberate, measured change of a Solar System object's motion.
+
+Caption (paste):
+2022: ek fridge jitna spacecraft, 6.1 km/s, aur ek asteroid ki orbit 32 minute
+chhoti. Insaan ne pehli baar aasman ki cheez ki chaal badli. Ab Hera wahan
+crash site par hai. Poora episode channel par. #DART #Asteroid #NASA #Hinglish
+
+On-screen text sequence: "Takkar se pehle: control room." → "Bahtees minute:
+orbit badal gayi." (−32 min) → "Chhabbis September: DART chala." (26 Sep 2022)
+
+Suggested posting slot: Day 1, 19:30 IST.
+
+====================================================================
+SHORT 2 — "2024 YR4" (chapter S04)
+====================================================================
+File ....... ep82_short2.mp4 · 33.57 s · 1,414,836 B (1.41 MB)
+Hook line .. "Ek asteroid ka dharti se takrane ka chance 3.1% pahunch gaya.
+              Torino 3."
+Story ...... discovered 27 Dec 2024 by ATLAS Chile · ~60 m · Feb 2025 peak
+             3.1% · Earth ruled out 23 Feb 2025 · then a ~4% Moon chance.
+
+Caption (paste):
+December 2024: ek naya asteroid. February 2025: dharti se takrane ka chance
+3.1% — Torino scale 3. Phir dharti ka khatra khatam, aur ek naya sawaal:
+chaand? #Asteroid #2024YR4 #NASA #Hinglish
+
+On-screen text sequence: "Sattais December: ek naya asteroid mila." (27 Dec
+2024) → "Teen point ek percent: dharti ka khatra." (3.1%) → "Phir chaar
+percent: chaand ka khatra." (4.3%)
+
+Suggested posting slot: Day 2, 19:30 IST.
+
+====================================================================
+SHORT 3 — "APOPHIS 2029" (chapter S07)
+====================================================================
+File ....... ep82_short3.mp4 · 34.50 s · 1,611,668 B (1.61 MB)
+Hook line .. "2029 mein ek 375 metre ka asteroid 32,000 km upar se guzrega —
+              nange aankh se dikhega."
+Story ...... 13 Apr 2029 · Apophis ~375 m · ~32,000 km (below geostationary) ·
+             naked-eye from Europe/Africa/Asia · once in thousands of years ·
+             ESA Ramses launches Apr 2028 to arrive first.
+
+Caption (paste):
+13 April 2029: Apophis, 375 metre, dharti se 32,000 km — geostationary
+satellites se bhi neeche. Europe, Africa aur Asia se nange aankh se. Ramses
+takkar se pehle pahunchega. #Apophis #2029 #ESA #NASA #Hinglish
+
+On-screen text sequence: "Terah April, untees: ek mulaqat." (13 Apr 2029) →
+"Sirf battis hazaar km upar se." (32,000 km) → "Ramses: takkar se pehle
+wahan." (Apr 2028)
+
+Suggested posting slot: Day 3, 19:30 IST (the strongest of the three — hold
+it back as the closer).
+
+====================================================================
+NOTES
+====================================================================
+· Runtime: all three run 33–35 s, slightly above the channel's usual 25–31 s
+  window. Reason: each beat's narration is 28–30 s of scripted fact and the
+  vertical build adds a fixed 1.2 s branded open and 3.0 s close. Nothing was
+  cut from the beats to fit the window — the numbers in these three shorts are
+  the episode's three biggest claims.
+· Every shot in all three shorts is also in the master; no new captions were
+  written for vertical, so the duplicate check on the master covers these too.
+· Audio: same mix as the master (ducked music bed), −17 LUFS.
+· Do not add a second music track on Instagram; the bed is already licensed
+  and Reels' library replacement would break the CC-BY attribution block.
+· Cross-post order: YouTube Shorts → Instagram Reels (same file, no re-cut) →
+  Facebook Reels. Keep the hashtag block as written; the channel's Hinglish
+  audience follows #Hinglish rather than #Hindi.

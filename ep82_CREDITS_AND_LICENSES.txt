@@ -1,0 +1,128 @@
+UNSEEN REALITY — EPISODE 82
+CREDITS AND LICENSES
+"Hum Asteroid Rok Sakte Hain" (English: "We Can Stop an Asteroid")
+
+====================================================================
+1. WHAT THIS EPISODE IS
+====================================================================
+Original production by Unseen Reality Studio. Narration written for this
+episode and spoken by a synthetic studio voice (Hinglish, voice-00). Every
+still frame in the episode is NASA-owned, public-domain imagery pulled from
+the NASA Image and Video Library on 2026-11-24 and cropped to 16:9. No
+artist's concepts, no AI-generated imagery, no stock footage, no third-party
+broadcaster material, and no ESA/JAXA/ISRO imagery is used.
+
+====================================================================
+2. IMAGE CREDITS (in order of first appearance)
+====================================================================
+S00.1  Asteroid 2020 QG as Seen Through ZTF Telescope (PIA24038)
+       NASA/JPL-Caltech / Zwicky Transient Facility (Palomar)
+S00.2  DART Launch (NHQ202111230020) — Falcon 9 with the DART spacecraft,
+       24 Nov 2021 · NASA/Bill Ingalls
+S00.3  Fabia Crater, asteroid Vesta (PIA15900) · NASA/JPL-Caltech / Dawn
+S01.1  Fireball Flash over Russia (PIA16829) — Chelyabinsk, 15 Feb 2013
+       · NASA/JPL-Caltech
+S01.2  Meteor Crater in Arizona (iss074e0208832) — ISS, Expedition 74,
+       26 Jan 2026 · NASA/JSC
+S02.1  DART Launch (NHQ202111230020) · NASA/Bill Ingalls
+S02.2  DART command team, Johns Hopkins APL (LRC-2022-0926-H1_P_DART-000382)
+       · NASA / Dave C. Bowman
+S02.3  DART command team, Johns Hopkins APL (LRC-2022-0926-H1_P_DART-000395)
+       · NASA / Dave C. Bowman
+X1.1   The Heart of NEO Surveyor: Its Infrared Detectors (PIA26666)
+       · NASA/JPL-Caltech
+X1.2   A "Fit Check" for NEO Surveyor's Sunshade (PIA26714)
+       · NASA/JPL-Caltech / BAE Systems
+X1.3   DART command team (LRC-2022-0926-H1_P_DART-000395) · NASA / D. C. Bowman
+S03.1  Meteor Crater in Arizona (iss074e0208832) · NASA/JSC
+S03.2  Asteroid 2020 QG as Seen Through ZTF Telescope (PIA24038) · NASA/JPL-Caltech
+X2.1   OSIRIS-REx sample canister with lid open (jsc2024e023024)
+       · NASA/Erika Blumenfeld & Joseph Aebersold
+X2.2   NEO Surveyor's Spacecraft Bus on the "Shaker Table" (PIA26713)
+       · NASA/JPL-Caltech / BAE Systems
+X2.3   Fabia Crater, asteroid Vesta (PIA15900) · NASA/JPL-Caltech / Dawn
+S04.1  Asteroid 2020 QG as Seen Through ZTF Telescope (PIA24038) · NASA/JPL-Caltech
+S04.2  Meteor Crater in Arizona (iss074e0208832) · NASA/JSC
+S04.3  Fabia Crater, asteroid Vesta (PIA15900) · NASA/JPL-Caltech / Dawn
+S05.1  The Heart of NEO Surveyor: Its Infrared Detectors (PIA26666)
+       · NASA/JPL-Caltech
+S05.2  A "Fit Check" for NEO Surveyor's Sunshade (PIA26714) · NASA/JPL-Caltech
+S05.3  OSIRIS-REx sample canister with lid open (jsc2024e023024)
+       · NASA/E. Blumenfeld & J. Aebersold
+S06.1  NEO Surveyor's Spacecraft Bus on the "Shaker Table" (PIA26713)
+       · NASA/JPL-Caltech
+S06.2  NEO Surveyor's Spacecraft Bus Undergoes Testing (PIA26711)
+       · NASA/JPL-Caltech
+S06.3  The Heart of NEO Surveyor: Its Infrared Detectors (PIA26666)
+       · NASA/JPL-Caltech
+X3.1   NEO Surveyor's Spacecraft Bus Undergoes Testing (PIA26711)
+       · NASA/JPL-Caltech
+X3.2   DART command team (LRC-2022-0926-H1_P_DART-000395) · NASA / D. C. Bowman
+X3.3   A "Fit Check" for NEO Surveyor's Sunshade (PIA26714) · NASA/JPL-Caltech
+S07.1  Fabia Crater, asteroid Vesta (PIA15900) · NASA/JPL-Caltech / Dawn
+S07.2  Asteroid 2020 QG as Seen Through ZTF Telescope (PIA24038) · NASA/JPL-Caltech
+S07.3  NEO Surveyor's Spacecraft Bus Undergoes Testing (PIA26711)
+       · NASA/JPL-Caltech
+S08.1  The Heart of NEO Surveyor: Its Infrared Detectors (PIA26666)
+       · NASA/JPL-Caltech
+S08.2  A "Fit Check" for NEO Surveyor's Sunshade (PIA26714) · NASA/JPL-Caltech
+S08.3  NEO Surveyor's Spacecraft Bus on the "Shaker Table" (PIA26713)
+       · NASA/JPL-Caltech
+S09.1  DART Launch (NHQ202111230020) · NASA/Bill Ingalls
+S09.2  Asteroid 2020 QG as Seen Through ZTF Telescope (PIA24038) · NASA/JPL-Caltech
+S09.3  Meteor Crater in Arizona (iss074e0208832) · NASA/JSC
+X4.1   DART command team (LRC-2022-0926-H1_P_DART-000382) · NASA / D. C. Bowman
+X4.2   NEO Surveyor's Spacecraft Bus Undergoes Testing (PIA26711)
+       · NASA/JPL-Caltech
+X4.3   A "Fit Check" for NEO Surveyor's Sunshade (PIA26714) · NASA/JPL-Caltech
+
+Twelve source stills were used. NASA content is not copyrighted in the United
+States; it is credited here as a matter of policy and courtesy, and the
+individual photographer credit is preserved wherever NASA published one.
+
+====================================================================
+3. IMAGE CREDITS FOR THE THUMBNAIL AND THE THREE SHORTS
+====================================================================
+Thumbnail: Meteor Crater in Arizona (iss074e0208832) · NASA/JSC, with the
+DART Launch frame (NHQ202111230020) · NASA/Bill Ingalls.
+Short 1 (S02, DART): DART Launch · NASA/Bill Ingalls; DART command team
+  frames LRC-2022-0926-H1_P_DART-000382 / -000395 · NASA / Dave C. Bowman.
+Short 2 (S04, 2024 YR4): 2020 QG ZTF image (PIA24038) · NASA/JPL-Caltech;
+  Meteor Crater · NASA/JSC; Fabia Crater, Vesta (PIA15900) · NASA/JPL-Caltech.
+Short 3 (S07, Apophis 2029): Fabia Crater (PIA15900) · NASA/JPL-Caltech;
+  2020 QG ZTF (PIA24038) · NASA/JPL-Caltech; NEO Surveyor bus (PIA26711)
+  · NASA/JPL-Caltech.
+
+====================================================================
+4. MUSIC
+====================================================================
+Score: three royalty-free instrumental tracks by Kevin MacLeod
+(incompetech.com), licensed under Creative Commons Attribution 4.0
+(https://creativecommons.org/licenses/by/4.0/):
+  · "Crypto" — Kevin MacLeod (incompetech.com)
+  · "Fretless" — Kevin MacLeod (incompetech.com)
+  · "Snowdrop" — Kevin MacLeod (incompetech.com)
+The three tracks are crossfaded into a single continuous bed, ducked under
+the narration, and lifted slightly during the four wordless interludes.
+Required attribution is reproduced in the video description.
+
+====================================================================
+5. VOICE
+====================================================================
+Narration performed by a synthetic Hinglish voice (studio voice-00) generated
+for this channel. No human voice actor's rights are involved. The script is
+original to this episode; source material is paraphrased, not quoted.
+
+====================================================================
+6. FONTS, GRAPHICS AND MOTION
+====================================================================
+Channel identity, lower-third typography, caption cards, transitions and the
+Ken-Burns style camera moves are original Unseen Reality Studio productions,
+built with PIL and ffmpeg. No licensed footage, template or stock graphic is
+used anywhere in the episode.
+
+====================================================================
+7. TAKEDOWN / CONTACT
+====================================================================
+If any rights holder believes a frame is misattributed, write to the channel
+and the shot will be replaced or removed in the next upload revision.

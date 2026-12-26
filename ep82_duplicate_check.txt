@@ -1,0 +1,69 @@
+UNSEEN REALITY — EPISODE 82
+DUPLICATE CHECK
+"Hum Asteroid Rok Sakte Hain" · run 2026-11-24
+
+====================================================================
+1. ON-SCREEN TEXT
+====================================================================
+Method: every string that appears on screen in ep82_spec.json — title,
+tagline, CTA, outro sub-line and all 42 shot captions — 46 strings — is
+normalised (lowercase, punctuation and digits stripped) and compared against
+1,913 unique normalised strings harvested from every archived spec file in
+both trees (ur_studio/ep*_spec.json and ur_repo/ur_studio/ep*_spec.json,
+EP37 onward): chapter titles, chapter sub-lines, shot captions, notes, openers,
+taglines and CTAs. The corpus is de-duplicated by normalised form, so a string
+that appears in five episodes counts once.
+
+  corpus strings compared ......................... 1,913
+  EP82 strings checked ............................ 46
+  exact matches with an earlier episode ........... 1  (intentional boilerplate)
+  substring matches (len > 20 chars) .............. 0
+  duplicate captions inside EP82 .................. 0
+  same plate in two consecutive shots ............. 0
+  same plate twice in one chapter ................. 0
+
+The single exact match is the standing outro sub-line
+"Sources and image credits: description.", which appears in EP63–EP81 by
+design: it is the channel's fixed sign-off, not episode content. It is kept.
+
+Collisions found and fixed during the build (recorded so they are not
+reintroduced):
+  · "Ek takkar." — collided with EP77 (interlude caption). → "Ek takkar, chaar
+    saal pehle."
+  · "Aur ek sawaal." — substring of an EP79 line (len > 20 rule). → "Aur ek
+    sawaal aapke liye."
+  · "Ek cleanroom." appeared twice inside EP82 (X3 and X4). → X4 became
+    "Ek saaf kamra."
+
+====================================================================
+2. PLATE REUSE INSIDE THE EPISODE
+====================================================================
+Twelve plates carry 42 shots. Distribution: qg 4, meteorcrater 4, vesta 5,
+chelyabinsk 1, dartlaunch 3, dartctl 2, dartctl2 3, neosbus 3, neosbus2 4,
+neosdetect 4, neossunshade 4, bennucan 2. The heavy rotation is deliberate:
+the deep-space/asteroid plates are the ones that can carry abstract captions,
+so they absorb the four wordless interludes where a repeated look reads as
+rhythm rather than as recycling. No plate ever appears in two consecutive
+shots, and the highest-use plate (vesta) appears at most once per chapter.
+
+====================================================================
+3. TITLE AND TOPIC OVERLAP
+====================================================================
+  · No earlier Unseen Reality episode is about planetary defence, DART, Hera,
+    2024 YR4, NEO Surveyor or Apophis. Topic-level overlap with EP82: none.
+  · Adjacent-episode check: EP79 (ISRO/US radar), EP80 (Hubble), EP81
+    (Artemis). EP82 shares no subject, no statistic and no caption with EP81;
+    the "Moon" of EP81 is the destination of a crewed programme, the "Moon" of
+    EP82 is a possible impact site for 2024 YR4 in 2032.
+  · Nearest historical collision risk was EP32/EP41 (Solar System survey
+    topics), which used Kepler and general asteroid-belt framing; no string or
+    plate overlaps with EP82.
+
+====================================================================
+4. SHORTS
+====================================================================
+Short 1 = chapter S02 (DART), Short 2 = S04 (2024 YR4), Short 3 = S07
+(Apophis 2029). Each is a single chapter lifted whole, so no short contains a
+caption that is not already in the master, and none repeats another short's
+captions. Verified after the build by comparing the three short specs'
+caption sets: 9 distinct captions, 0 overlaps between shorts.

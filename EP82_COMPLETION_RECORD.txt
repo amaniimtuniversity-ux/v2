@@ -1,0 +1,81 @@
+UNSEEN REALITY — COMPLETION RECORD
+EPISODE 82 — "Hum Asteroid Rok Sakte Hain" (We Can Stop an Asteroid)
+Built and published 2026-11-24
+
+====================================================================
+1. DELIVERABLES (all in /home/user)
+====================================================================
+ep82_asteroid_rok_sakte_hain.mp4   40,263,737 B   653.54 s   1080p30
+ep82_short1.mp4                     1,378,667 B    35.17 s   1080x1920
+ep82_short2.mp4                     1,414,836 B    33.57 s   1080x1920
+ep82_short3.mp4                     1,611,668 B    34.50 s   1080x1920
+ep82_thumbnail.jpg                    220,494 B   1280x720
+ep82_narration_hinglish.txt           6,250 B    10 beats, voice-00 script
+ep82_fact_check_and_sources.txt                   every spoken number sourced
+ep82_CREDITS_AND_LICENSES.txt                     12 NASA stills + CC-BY music
+ep82_duplicate_check.txt                          46 strings vs 1,913 archived
+ep82_youtube_upload_kit.txt                       title, description, chapters
+ep82_shorts_reels_kit.txt                         3 vertical cuts, captions
+ep82_RELEASE_NOTES.md                             build log and verification
+
+Also in ur_studio/ (and mirrored to the repo): ep82_spec.json,
+ep82_short_spec.json, ep82_production_notes/NARRATION_HINGLISH_voice00.txt.
+
+====================================================================
+2. SPEC
+====================================================================
+Chapters .......... 14 (10 narrated beats S00–S09 + 4 wordless interludes
+                    X1–X4)
+Shots ............. 42 (3 per chapter)
+Plates ............ 12 NASA stills, 2800x1575, cover-cropped, unsharp-masked
+Timing ............ lead 11 s · gap 5.5 s · shot fade 0.45 s · outro 34 s
+Interlude ......... 68 s of narration slot → 74.4 s of picture per interlude
+Music ............. Crypto / Fretless / Snowdrop (Kevin MacLeod, CC-BY 4.0),
+                    crossfaded to 659.54 s, sidechain-ducked, +4.4 dB lift in
+                    the four interludes
+Loudness .......... −17.3 LUFS integrated, true peak −0.8 dBTP
+
+====================================================================
+3. VERIFICATION
+====================================================================
+Master duration / size ....... 653.54 s / 40,263,737 B  (target 9:30–11:00)
+Video ........................ 1920x1080, 30 fps, H.264 high, level 4.1,
+                               CRF 35, yuv420p, faststart
+Audio ........................ AAC 128 kb/s, 48 kHz stereo
+Shots ........................ 42 rendered, none re-used back to back,
+                               no plate twice inside one chapter
+Captions ..................... 46 strings duplicate-checked against 1,913
+                               normalised archived strings — 0 collisions
+                               (1 intentional sign-off line)
+Facts ........................ every spoken number traced in
+                               ep82_fact_check_and_sources.txt; two
+                               corrections applied during the build (survey
+                               mandate 2005, not 2025; Dimorphos ΔP kept at
+                               "takreeban bahtees minute")
+Images ....................... NASA only, public domain, no artist's concepts,
+                               no ESA/JAXA/ISRO-owned frames, no AI imagery
+QC sheets .................... qc82_src.jpg (source candidates),
+                               qc82_plates.jpg (12 plates),
+                               qc82_master.jpg (27 master frames),
+                               qc82_tail.jpg (last 70 s), qc82_shorts.jpg
+                               (3 shorts x 3 frames), qc82_final.jpg
+Release ...................... 5 assets uploaded, all 5 re-downloaded with
+                               HTTP Range requests and returned 206
+
+Known deviations from house convention
+  · Shorts run 33.6–35.2 s instead of the usual 25–31 s. Each short is one
+    whole narrated beat (28–30 s of scripted facts) plus the vertical build's
+    fixed 1.2 s open and 3.0 s close. No facts were cut to fit the window —
+    the three chosen beats carry the episode's three biggest claims.
+  · Interludes are 74.4 s rather than 68 s because the builder adds the
+    standard gap and fade time to every chapter; the music bed was
+    regenerated to cover them (see release notes, fix 1).
+
+====================================================================
+4. PUBLISH
+====================================================================
+Repo ......... amaniimtuniversity-ux/v2
+Tag .......... ep82
+Release ...... see release notes (assets: master, 3 shorts, thumbnail)
+Kits ......... text kits kept in the workspace; spec JSON mirrored into
+               ur_repo/ur_studio/

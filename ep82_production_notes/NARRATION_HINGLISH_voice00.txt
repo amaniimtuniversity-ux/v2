@@ -1,0 +1,143 @@
+UNSEEN REALITY — EPISODE 82
+NARRATION — HINGLISH, voice-00
+Title: "Hum Asteroid Rok Sakte Hain" (English: "We Can Stop An Asteroid")
+Hook: 2022 mein NASA ne ek asteroid ko takkar mari aur uski orbit badal di.
+      2026 mein Europe ka Hera wahan pahunch gaya. Aur 2029 mein ek 375 metre
+      ka asteroid dharti ke bilkul paas se guzrega.
+Rule: 10 spoken beats. Shorts use S02 (DART), S04 (2024 YR4), S07 (Apophis).
+
+====================================================================
+S00 — HOOK (target 22 s)
+====================================================================
+Do hazaar bais mein NASA ne ek asteroid ko takkar mari — aur uski orbit badal
+di. Insaan ne pehli baar kisi aasman ki cheez ki chaal badli.
+
+Chaar saal baad Europe ka Hera wahan pahunch gaya, crash site dekhne.
+
+Aur ab asli sawaal: agar kal koi bada asteroid aaye, toh kya hum sach mein
+rok sakte hain?
+
+====================================================================
+S01 — KHATRA KITNA ASLI HAI (target 28 s)
+====================================================================
+Pehle yeh samajh lein: khatra asli hai, par roz-marra ka nahi.
+
+Unnees sau aath mein Siberia ke Tunguska par ek chhoti cheez phati — do
+hazaar kilometre se zyada jungle ek hi jhatke mein gir gaya.
+
+Do hazaar terah mein Chelyabinsk: bees meter ka pathar, hazaaron imaaraatein
+kharab, pandrah sau se zyada log ghayal.
+
+Aur chhasaṭh million saal pehle das kilometre ka ek pathar — dinosaurs ka
+ant.
+
+====================================================================
+S02 — SHORT 1: DART (target 30 s)  [SHORT-SAFE]
+====================================================================
+Chhabbis September, do hazaar bais.
+
+NASA ka DART spacecraft — ek fridge jitna chhota — Didymos ke chhote
+sathi Dimorphos se takraya. Speed: chhe point ek kilometre per second.
+
+Dimorphos: ek sau ikyavan meter. Didymos: takreeban aath sau meter.
+
+Takkar ke baad Dimorphos ki orbit gyaarah ghante chhappan minute se ghat kar
+gyaarah ghante teis minute ho gayi — takreeban bahtees minute kam.
+
+Yeh itihaas mein pehli baar tha ki insaan ne kisi Solar System object ki
+chaal naapi hui badli.
+
+====================================================================
+S03 — HERA (target 28 s)
+====================================================================
+Ab wahan Europe ka Hera hai.
+
+Launch: saat October, do hazaar chaubis. Pahuncha: November do hazaar
+chhabbis mein — schedule se ek mahina pehle.
+
+Hera orbit mein nahi ghoomta — dono asteroids ke chaaron taraf seedhi
+lakeerein khinchta hai, bees se tees kilometre door, sirf barah centimeter
+per second ki raftaar se.
+
+Uske saath do chhote CubeSats hain: Juventas, jo radar se andar dekhega,
+aur Milani, jo dhool aur surface rasayan padhega. Sabse bada sawaal:
+Dimorphos ka mass kitna hai?
+
+====================================================================
+S04 — SHORT 2: 2024 YR4 (target 30 s)  [SHORT-SAFE]
+====================================================================
+Aur ab woh case jo sach mein daraya.
+
+Sattais December, do hazaar chaubis: Chile ke ek telescope ne ek naya
+asteroid pakda — bees char Y R four. Size: takreeban saath meter.
+
+February do hazaar pachees tak iske dharti se takrane ka chance teen point
+ek percent pahunch gaya — Torino scale par level teen.
+
+Phir naye observations ne dharti ka khatra khatam kar diya. Lekin ek naya
+sawaal khada hua: kya yeh chaand se takrayega? Chance: chaar percent.
+
+====================================================================
+S05 — JWST KA JAWAB (target 28 s)
+====================================================================
+Chaar percent ka jawab dene ke liye James Webb Space Telescope ko kaam par
+lagaya gaya.
+
+February do hazaar chhabbis: Webb ne ek aisa object dekha jo nange aankh se
+chaar arab guna zyada dhundla tha — abhi tak ka sabse halka asteroid
+detection.
+
+Isse orbit ka hisaab barah guna behtar hua. Nateeja: bees December do
+hazaar battis ko yeh asteroid chaand se bais hazaar nau sau kilometer door
+se guzrega. Takkar nahi.
+
+====================================================================
+S06 — KITNE BACHE HAIN (target 28 s)
+====================================================================
+Lekin ek baat yaad rakhiye.
+
+Do hazaar pachees mein America ne apne space agency ko kaha tha: dharti ke
+aas-paas pachees hazaar asteroids hain jo ek poora shehar tabaah kar sakte
+hain. Inme se nabbe percent dhoondho.
+
+Aaj tak hum sirf takreeban chalees percent dhoondh paaye hain.
+
+Isi liye NASA ka NEO Surveyor telescope September do hazaar sattais mein
+jaayega — infrared mein, Sun ke paas se bhi dekhte hue.
+
+====================================================================
+S07 — SHORT 3: APOPHIS, 2029 (target 30 s)  [SHORT-SAFE]
+====================================================================
+Aur phir hai woh mulaqat jo hum pehle se jaante hain.
+
+Terah April, do hazaar untees. Asteroid Apophis — takreeban teen sau
+pachahtar meter — dharti ke surface se sirf battis hazaar kilometer upar se
+guzrega. Yeh geostationary satellites se bhi neeche hai.
+
+Europe, Africa aur Asia se yeh nange aankh se dikh sakta hai.
+
+Itna bada asteroid itni paas se hazaaron saal mein ek baar aata hai. Isliye
+ESA ka Ramses April do hazaar attais mein jaayega — takkar se pehle wahan
+pahunchne ke liye.
+
+====================================================================
+S08 — MATLAB (target 26 s)
+====================================================================
+Toh iska matlab kya hai?
+
+DART ne dikha diya ki takkar se asteroid hata sakte hain. Par asli shart
+hai waqt — hamein saal pehle pata hona chahiye.
+
+Isliye planetary defence ke teen hisse hain: pehle dhoondho, phir naapo,
+phir faisla karo. Aur teeno ka waqt alag-alag chalta hai.
+
+====================================================================
+S09 — OUTRO (target 24 s)
+====================================================================
+Do hazaar untees mein hum sirf dekhne wale hain — Apophis takrayega nahi.
+Lekin wahi ek rehearsal hai.
+
+Sawaal aapke liye: agar ek asteroid dharti ki taraf aa raha ho, aur use
+hataane ka ek hi mauka ho — aap kya karte?
+
+Comments mein likhiye. Sources aur image credits description mein.

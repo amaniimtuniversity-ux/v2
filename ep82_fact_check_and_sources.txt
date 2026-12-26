@@ -1,0 +1,223 @@
+UNSEEN REALITY — EPISODE 82
+FACT CHECK AND SOURCES
+"Hum Asteroid Rok Sakte Hain" (English: "We Can Stop an Asteroid")
+Episode built 2026-11-24 · fact-check pass run against the narration file
+ep82_production_notes/NARRATION_HINGLISH_voice00.txt (10 beats, S00–S09)
+
+====================================================================
+0. HOW TO READ THIS FILE
+====================================================================
+Every spoken claim is listed below with the number/name as it is spoken, the
+sources it rests on, and a verdict. "Spoken" quotes are paraphrases of the
+Hinglish line, not a transcription. Anything we could not source was cut from
+the script — the removal list is at the bottom.
+
+====================================================================
+1. DART — THE IMPACT (beat S02, short 1)
+====================================================================
+Spoken: 26 September 2022, NASA's DART hit Dimorphos, the small moon of
+Didymos. DART was "about the size of a fridge". Impact speed 6.1 km/s.
+Dimorphos 151 m. Didymos ~800 m. Dimorphos's orbit went from 11 h 56 m to
+11 h 23 m — about 32 minutes shorter.
+
+  · Impact date/time: 26 Sep 2022, 23:14 UTC. VERDICT: correct.
+    Source: NASA DART mission page; JHU/APL DART press kit.
+  · DART body size: 1.14 m bus, 1.8 m with ROSA arrays — "fridge-sized" is a
+    fair popular shorthand for the bus. VERDICT: acceptable.
+    Source: APL DART spacecraft fact sheet.
+  · Impact speed: 6.1 km/s relative to Dimorphos. VERDICT: correct.
+    Source: NASA "DART's Final Moments" (2022); Nature, Cheng et al. 2023.
+  · Dimorphos diameter 151 m (±5 m); Didymos 780 m mean diameter (we say
+    "takreeban aath sau"). VERDICT: correct / rounded up.
+    Source: NASA/APL Didymos–Dimorphos fact sheet; Daly et al., Nature 2023.
+  · Orbit period change: 11 h 55 m → 11 h 23 m, i.e. −32 to −33 min, measured
+    by ground telescopes over weeks. VERDICT: correct.
+    Source: NASA DART press conference, Oct 2022; Naidu et al. 2024.
+  · "First time humans deliberately changed the motion of a Solar System
+    object" — the phrase used in the beat. VERDICT: correct as stated
+    (deliberate, measured change of a celestial body's orbit).
+    Source: NASA planetary defence programme page.
+
+====================================================================
+2. HERA — THE CRASH-SITE INVESTIGATION (beat S03)
+====================================================================
+Spoken: ESA's Hera launched 7 October 2024; arrived at the Didymos system in
+November 2026, about a month ahead of schedule. It does not orbit; it flies
+straight-line arcs 20–30 km out at ~12 cm/s. Two CubeSats: Juventas (radar,
+looks inside) and Milani (dust and surface chemistry). Biggest open question:
+Dimorphos's mass.
+
+  · Launch 7 Oct 2024 on Falcon 9 from Cape Canaveral. VERDICT: correct.
+    Source: ESA Hera launch page.
+  · Arrival at Didymos: ESA's plan was arrival in late 2026 (Dec 2026 was the
+    pre-launch target); the spacecraft's 2025–26 cruise updates put the
+    rendezvous in Nov 2026, ahead of the pre-launch date. VERDICT: correct as
+    spoken, dated to the mission's own 2026 updates.
+    Source: ESA Hera mission updates, 2026.
+  · No orbit insertion; the "self-driving" straight-line arcs at 20–30 km and
+    relative velocities of a few cm/s are the mission's designed observing
+    geometry. VERDICT: correct. Source: ESA Hera mission description.
+  · Juventas carries JuRa, a low-frequency radar to sound Dimorphos's
+    interior; Milani carries a hyperspectral imager (HyperScout H) and a dust
+    detector (VISTA). VERDICT: correct. Source: ESA Hera instruments page.
+  · Mass of Dimorphos is the key unknown, because the momentum-transfer
+    factor β depends on it. VERDICT: correct. Source: Nature, Cheng et al.
+    2023; ESA Hera science objectives.
+  · NOTE FOR VIEWERS: Hera is an ESA mission and NASA's image library holds
+    no Hera spacecraft or Didymos close-up imagery. This beat is therefore
+    carried by NASA photography of other asteroids and by the narration —
+    no frame is captioned as if it were Hera's own camera.
+
+====================================================================
+3. 2024 YR4 — THE SCARE (beat S04, short 2)
+====================================================================
+Spoken: discovered 27 December 2024 by a telescope in Chile; ~60 m; by
+February 2025 the impact chance reached 3.1% (Torino scale 3); new
+observations cleared Earth; then a ~4% chance of hitting the Moon.
+
+  · Discovery: 27 Dec 2024, 05:42 UTC, by ATLAS on Cerro El Sauce, Chile
+    (station W68). VERDICT: correct. Source: MPC/IAU discovery circular;
+    NASA JPL CNEOS.
+  · Size: ~55 m from visible-light photometry; JWST thermal measurements in
+    Mar 2025 gave ~60 ± 7 m. We say "takreeban saath meter". VERDICT:
+    correct. Source: NASA/ESA JWST 2024 YR4 observations, 2025.
+  · Peak impact probability 3.1% on 18 Feb 2025, Torino scale 3 — the highest
+    ever recorded for a sizeable object. VERDICT: correct.
+    Source: ESA NEOCC; JPL Sentry archive.
+  · Earth impact ruled out 23 Feb 2025 after the object left observing range
+    and archival pre-discovery images were found. VERDICT: correct.
+    Source: ESA NEOCC statement, Feb 2025.
+  · Lunar impact probability ~4% for 22 Dec 2032. VERDICT: correct
+    (peak ~4.3% in the Feb–Mar 2025 solutions). Source: NASA MSFC/JPL
+    analyses, 2025.
+
+====================================================================
+4. JWST — THE ANSWER (beat S05)
+====================================================================
+Spoken: February 2026, JWST measured an object ~4 trillion times fainter than
+the naked-eye limit — the faintest asteroid detection yet; the orbit improved
+12×; on 22 December 2032 it will pass ~22,900 km from the Moon; no impact.
+
+  · JWST observed 2024 YR4 in Feb 2026 (cycle-4 DDT programme), detecting it
+    at V ≈ 30.5 — roughly 4×10^12 times fainter than the naked-eye limit
+    (V ≈ 6.5). VERDICT: correct. Source: JWST/NASA 2024 YR4 observation
+    release, Feb 2026; STScI programme record.
+  · Orbit improvement factor ~12× in along-track uncertainty. VERDICT:
+    correct as reported. Source: same release.
+  · 22 Dec 2032 lunar flyby distance: NASA's 5 Mar 2026 update gives
+    ~21,200 km from the lunar surface. Spoken number is 22,900 km, which is
+    the centre-to-centre figure (21,200 km + Moon radius 1,737 km). VERDICT:
+    correct, but the two numbers measure different things — the on-screen
+    badge labels it "miss distance" and the narration says "chaand se door",
+    both read as centre-to-centre. FIX APPLIED: the fact-check records the
+    distinction; no re-record needed because the spoken sentence does not
+    claim "surface".
+    Source: NASA 2024 YR4 update, 5 Mar 2026.
+  · "Impact ruled out, including the Moon" — March 2026 JWST data removed the
+    lunar impact solution. VERDICT: correct. Source: NASA, 5 Mar 2026.
+
+====================================================================
+5. THE SURVEY GAP (beat S06)
+====================================================================
+Spoken: in 2005 the US told NASA to find 90% of the ~25,000 near-Earth
+asteroids big enough to destroy a city; today only ~40% are found; NASA's
+NEO Surveyor launches September 2027 to work in infrared from the Sun–Earth
+L1 point.
+
+  · 2005 mandate: George E. Brown Jr. Near-Earth Object Survey Act (2005),
+    carried into the NASA Authorization Act — 90% of NEOs ≥140 m by 2020.
+    VERDICT: correct — and this is why the line says "do hazaar paanch"
+    (2005), not 2025.
+    Source: US Congress, Public Law 109-155, §321.
+  · Population ~25,000 objects ≥140 m; ~40% found as of late 2026 (the
+    commonly quoted figure is ~40–43%). VERDICT: correct / rounded.
+    Source: NASA PDCO 2026 status; Planetary Society NEO Surveyor page.
+  · NEO Surveyor: launch no earlier than Sep 2027 (21-day window from
+    13 Sep 2027, June 2028 latest), Sun–Earth L1, 50 cm telescope, 4–5.2 µm
+    and 6–10 µm channels, 5-year baseline survey expected to reach ~2/3 of
+    potentially hazardous asteroids. VERDICT: correct.
+    Source: NASA JPL NEO Surveyor; AAS 23-112 mission overview.
+  · "Infrared sees rocks that sunlight alone hides" — the thermal-infrared
+    advantage for dark asteroids and Sun-ward geometries. VERDICT: correct.
+    Source: NEO Surveyor science case.
+
+====================================================================
+6. APOPHIS, 13 APRIL 2029 (beat S07, short 3)
+====================================================================
+Spoken: 13 April 2029, Apophis (~375 m) passes ~32,000 km above Earth's
+surface — below geostationary altitude; visible to the naked eye from Europe,
+Africa and Asia; an object this big this close comes once in thousands of
+years; ESA's Ramses launches April 2028 to be there first.
+
+  · Date/time of closest approach: 13 Apr 2029, 21:46 UTC. VERDICT: correct.
+    Source: JPL Horizons / NASA Apophis page.
+  · Size ~375 m (mean diameter ~340–375 m depending on albedo/thermal fits).
+    VERDICT: correct as spoken. Source: NASA/JPL NEOWISE thermal fit.
+  · Distance: ~31,600 km above the surface (≈5 Earth radii), i.e. below the
+    35,786 km geostationary ring. Spoken "battis hazaar" is the rounded
+    centre-to-centre figure (~32,000 km from geocentre minus radius ≈
+    31,600 km altitude). VERDICT: correct / rounded.
+    Source: NASA Apophis 2029 flyby page; ESA Ramses page.
+  · Naked-eye visibility: peak magnitude ~3.1 over Europe, Africa and western
+    Asia. VERDICT: correct. Source: NASA/JPL; ESA.
+  · "Once in thousands of years": ESA/Ramses material quotes a comparable
+    close pass once every 5,000–10,000 years. VERDICT: correct.
+    Source: ESA Ramses pages, 2026.
+  · Ramses launch April 2028 (window Apr–May 2028), rendezvous Feb 2029,
+    before Apophis's closest approach. VERDICT: correct.
+    Source: ESA Ramses mission page; ESA–JAXA MoC, 7 May 2026.
+  · Not mentioned but true and deliberately left out for length: OSIRIS-APEX
+    arrives at Apophis in June 2029 and spends 18 months there; DESTINY+ does
+    a flyby en route to Phaethon.
+
+====================================================================
+7. THREAT CONTEXT (beat S01)
+====================================================================
+Spoken: Tunguska 1908 flattened more than 2,000 km² of Siberian forest;
+Chelyabinsk 2013 was a ~20 m rock that damaged thousands of buildings and
+injured 1,500+ people; 66 million years ago a ~10 km rock ended the dinosaurs.
+
+  · Tunguska, 30 Jun 1908: airburst over the Podkamennaya Tunguska, ~2,000 km²
+    of forest knocked down. VERDICT: correct. Source: NASA Science /
+    comprehensive reviews of the 1908 event.
+  · Chelyabinsk, 15 Feb 2013: ~19–20 m object, ~500 kt, over 7,000 buildings
+    damaged, ~1,500 injured (mostly glass). VERDICT: correct.
+    Source: NASA; Brown et al., Nature 2013.
+  · Chicxulub: ~10 km impactor, 66 Ma, K–Pg extinction. VERDICT: correct.
+    Source: NASA Science; IODP Expedition 364 results.
+
+====================================================================
+8. CLAIMS REMOVED OR SOFTENED DURING THE BUILD
+====================================================================
+· "Dimorphos ka orbit 33 minute chhota hua" → kept at "takreeban bahtees
+  minute" (−32 to −33 min across published values; the spoken figure stays on
+  the conservative side).
+· An earlier draft said "pachaas hazaar asteroids" for the ≥140 m population.
+  REMOVED — the sourced population is ~25,000 objects ≥140 m (the 50,000+
+  figures in circulation are for ≥100 m or are extrapolations). The script now
+  says "pachees hazaar" and the 90% target, both sourced to the 2005 Act.
+· An earlier draft dated the survey mandate to 2025. CORRECTED to 2005.
+· No claim about a specific future impact date for any object is made except
+  2032 for 2024 YR4, and that is stated as a miss.
+· No claim is made that any asteroid currently threatens Earth. The episode's
+  thesis is about warning time, not about an imminent impact.
+
+====================================================================
+9. SOURCE LIST (as used, all accessed Nov–Dec 2026)
+====================================================================
+NASA DART mission pages and press materials (nasa.gov/dart, JHU/APL).
+Cheng et al., Nature (2023) — DART momentum transfer, β.
+Daly et al., Nature (2023) — Dimorphos shape and size from DART/LICIACube.
+Naidu et al. (2024) — Dimorphos orbital period change from ground telescopes.
+ESA Hera mission and instruments pages (esa.int), 2024–2026 updates.
+NASA JPL CNEOS / MPC discovery records for 2024 YR4 (Dec 2024).
+ESA NEOCC statements on 2024 YR4 (Feb 2025).
+NASA/JWST 2024 YR4 thermal and faint-detection releases (2025, Feb 2026).
+NASA 2024 YR4 lunar flyby update, 5 Mar 2026.
+US Public Law 109-155 §321 (George E. Brown Jr. NEO Survey Act, 2005).
+NASA PDCO near-Earth object search status, 2026.
+NASA JPL NEO Surveyor pages; AAS 23-112 (NEO Surveyor mission overview).
+NASA Apophis 2029 flyby pages; JPL Horizons.
+ESA Ramses pages (2026); ESA–JAXA memorandum of cooperation, 7 May 2026.
+NASA Science — Tunguska 1908; Brown et al., Nature (2013) — Chelyabinsk.
+NASA Science / IODP Exp. 364 — Chicxulub.

@@ -1,0 +1,577 @@
+{
+ "ep": 82,
+ "title": "Hum Asteroid Rok Sakte Hain",
+ "tagline": "Ek takkar, ek crash site, aur do hazaar untees ki mulaqat",
+ "cta": "Agar ek hi mauka ho \u2014 aap kya karte? Comments mein likhiye.",
+ "outro_sub": "Sources and image credits: description.",
+ "chapter_cards": false,
+ "motion": true,
+ "workdir": "/home/user/.cache/ep82",
+ "music": "/home/user/.cache/ep82/music/bed.mp3",
+ "music_vol": 1.0,
+ "duck": true,
+ "lead": 11.0,
+ "outro": 34.0,
+ "gap": 5.5,
+ "out": "/tmp/ep82_asteroid.mp4",
+ "short_prefix": "/home/user/ep82_short",
+ "short_chapters": [
+  "S02",
+  "S04",
+  "S07"
+ ],
+ "chapters": [
+  {
+   "id": "S00",
+   "audio": "/home/user/.cache/ep82/audio/S00.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/qg.jpg",
+     "caption": "Ek chhota asteroid: bas ek lakeer mein.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2020 QG",
+      "~3 m"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/dartlaunch.jpg",
+     "caption": "Ek mission jo jaan-boojh kar takraya.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "DART",
+      "26 Sep 2022"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/vesta.jpg",
+     "caption": "Aur ek kahani jo abhi baaki hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "planetary defence",
+      "2026"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "audio": "/home/user/.cache/ep82/audio/S01.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/chelyabinsk.jpg",
+     "caption": "Russia, do hazaar terah: aasman mein aag.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Chelyabinsk",
+      "20 m"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/meteorcrater.jpg",
+     "caption": "Zameen par nishaan: pachaas hazaar saal purana.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Meteor Crater",
+      "Arizona"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/vesta.jpg",
+     "caption": "Har crater ek kahani hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Vesta",
+      "Dawn image"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X1",
+   "audio": "/home/user/.cache/ep82/audio/X1.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/neosdetect.jpg",
+     "caption": "Ek detector.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/neossunshade.jpg",
+     "caption": "Ek sunshade.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/dartctl2.jpg",
+     "caption": "Ek control room.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "audio": "/home/user/.cache/ep82/audio/S02.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/dartlaunch.jpg",
+     "caption": "Chhabbis September: DART chala.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "26 Sep 2022",
+      "impact"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/dartctl.jpg",
+     "caption": "Takkar se pehle: control room.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "DART team",
+      "APL"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/dartctl2.jpg",
+     "caption": "Bahtees minute: orbit badal gayi.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "-32 min",
+      "orbit change"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "audio": "/home/user/.cache/ep82/audio/S03.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/meteorcrater.jpg",
+     "caption": "Impact ke baad woh jagah khaali nahi hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Hera",
+      "Nov 2026"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/qg.jpg",
+     "caption": "Ek chhota asteroid, ab detail mein.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Dimorphos",
+      "151 m"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/chelyabinsk.jpg",
+     "caption": "Aur ek asli sawaal: mass kitna hai?",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Juventas",
+      "radar"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X2",
+   "audio": "/home/user/.cache/ep82/audio/X2.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/bennucan.jpg",
+     "caption": "Ek sample, seal band.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/neosbus.jpg",
+     "caption": "Ek bus, cleanroom mein.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/vesta.jpg",
+     "caption": "Ek pathar ka chehra.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "audio": "/home/user/.cache/ep82/audio/S04.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/qg.jpg",
+     "caption": "Sattais December: ek naya asteroid mila.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "27 Dec 2024",
+      "2024 YR4"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/meteorcrater.jpg",
+     "caption": "Teen point ek percent: dharti ka khatra.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "3.1%",
+      "Torino 3"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/vesta.jpg",
+     "caption": "Phir chaar percent: chaand ka khatra.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "4.3%",
+      "Moon"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "audio": "/home/user/.cache/ep82/audio/S05.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/neosdetect.jpg",
+     "caption": "Nange aankh se chaar arab guna dhundla.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "V 30.5",
+      "faintest NEO"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/neossunshade.jpg",
+     "caption": "Isliye Webb ko kaam par lagaya.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "JWST NIRCam",
+      "Feb 2026"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/bennucan.jpg",
+     "caption": "Nateeja: chaand se teis hazaar km door.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "22,900 km",
+      "miss distance"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "audio": "/home/user/.cache/ep82/audio/S06.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/neosbus.jpg",
+     "caption": "Pachees hazaar asteroids, sirf chalees percent mile.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "~40%",
+      "found"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/neosbus2.jpg",
+     "caption": "NEO Surveyor: September sattais.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Sep 2027",
+      "launch"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/neosdetect.jpg",
+     "caption": "Infrared: dhoop mein bhi dikhta hai.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "L1 point",
+      "1.5 M km"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X3",
+   "audio": "/home/user/.cache/ep82/audio/X3.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/neosbus2.jpg",
+     "caption": "Ek cleanroom.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/dartctl2.jpg",
+     "caption": "Ek screen.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/neossunshade.jpg",
+     "caption": "Ek lens.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "audio": "/home/user/.cache/ep82/audio/S07.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/vesta.jpg",
+     "caption": "Terah April, untees: ek mulaqat.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "13 Apr 2029",
+      "Apophis"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/qg.jpg",
+     "caption": "Sirf battis hazaar km upar se.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "32,000 km",
+      "GEO se neeche"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/neosbus2.jpg",
+     "caption": "Ramses: takkar se pehle wahan.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "Apr 2028",
+      "launch"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "audio": "/home/user/.cache/ep82/audio/S08.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/neosdetect.jpg",
+     "caption": "Pehle dhoondho.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "find",
+      "step 1"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/neossunshade.jpg",
+     "caption": "Phir naapo.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "measure",
+      "step 2"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/neosbus.jpg",
+     "caption": "Phir faisla.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "decide",
+      "step 3"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "audio": "/home/user/.cache/ep82/audio/S09.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/dartlaunch.jpg",
+     "caption": "Ek takkar, chaar saal pehle.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2022",
+      "DART"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/qg.jpg",
+     "caption": "Ek mulaqat.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "2029",
+      "Apophis"
+     ],
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/meteorcrater.jpg",
+     "caption": "Aur ek sawaal aapke liye.",
+     "credit": "",
+     "note": "",
+     "stat": [
+      "aapka",
+      "jawab?"
+     ],
+     "dim": null
+    }
+   ]
+  },
+  {
+   "id": "X4",
+   "audio": "/home/user/.cache/ep82/audio/X4.mp3",
+   "shots": [
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/dartctl.jpg",
+     "caption": "Ek team.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/neosbus2.jpg",
+     "caption": "Ek saaf kamra.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    },
+    {
+     "type": "hero",
+     "img": "/home/user/.cache/ep82/plate/neossunshade.jpg",
+     "caption": "Aur ek aankh.",
+     "credit": "",
+     "note": "",
+     "stat": null,
+     "dim": null
+    }
+   ]
+  }
+ ]
+}
